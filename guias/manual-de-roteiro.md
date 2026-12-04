@@ -6,6 +6,8 @@
 
 ## 1. O que cada vídeo precisa fazer
 
+**O objetivo final do canal:** criar enredos sensíveis e emotivos e adaptá-los ao formato acelerado dos aplicativos de vídeo curto (TikTok, Shorts, Kwai e Instagram). As 5 referências são exemplo, e não limite: a base deste manual é a teoria de cinema e os casos de sucesso.
+
 1. **Parar o dedo no primeiro segundo.** No Shorts ninguém escolhe o vídeo: a pessoa desliza. A medida que o YouTube mostra é quantos ficaram além dos primeiros segundos.
 2. **Levar até o fim.** O que manda é a retenção, e não a duração. O YouTube diz que não existe duração favorecida.
 3. **Emocionar e deixar um calor no fim.** É o que faz a pessoa comentar, mandar para alguém e querer o próximo.
@@ -82,7 +84,7 @@
 
 - **Para 60 s:** os mesmos 6 blocos, com o aperto e a escolha pela metade.
 - **Falas:** de 30 a 110 palavras no vídeo inteiro, como nas referências.
-- **Cenas:** de 28 a 34 num vídeo de 90 s (ver o Guia Visual).
+- **Cenas:** de 30 a 36 num vídeo de 90 s (ver o Guia Visual).
 
 ## 5. Regras de escrita
 

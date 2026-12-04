@@ -1,7 +1,8 @@
 # Guia Visual do canal (versão 1, a aprovar)
 
 > De 04/12/2026. Sai das medidas em `referencias/analise-das-referencias.md`.
-> Ainda falta: o método do tutorial do canal Labs (o vídeo não está no Drive) e o teste das 5 cenas.
+> Antes de planejar qualquer vídeo, confira a `referencias/biblioteca-visual.md`, que tem as referências plano a plano.
+> Ainda falta o teste das 5 cenas.
 > O que está marcado como **escolha** é proposta do Claude, não medida.
 
 ## 1. O estilo em 3 frases
@@ -20,10 +21,10 @@ Animação 3D com cara de cinema: personagens de olhos grandes e expressivos, pe
 
 - **Formato:** vertical, 9:16, 1080 × 1920. As referências são horizontais; o enquadramento é refeito (seção 3). **Escolha.**
 - **Duração:** de 60 a 120 s.
-- **Cena:** de 2 a 3 s na maior parte do vídeo. De 17 a 21 cortes por minuto.
+- **Cena:** de 2 a 3 s na maior parte do vídeo, perto de 21 cortes por minuto. Lembrança e ação aceleram para 1 s por cena; nunca um vídeo inteiro nesse passo.
 - **Abertura:** o conflito na tela no primeiro segundo, e o primeiro corte até 2,5 s.
 - **Clímax:** as cenas ficam mais longas, de 5 a 10 s. É o único momento em que o vídeo respira.
-- **Num vídeo de 90 s:** de 28 a 34 cenas.
+- **Num vídeo de 90 s:** de 30 a 36 cenas.
 
 ## 3. Enquadramento no vertical
 

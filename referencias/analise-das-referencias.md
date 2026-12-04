@@ -9,7 +9,7 @@
 - **Cortes:** detector automático do ffmpeg (limiar 0,28). É uma estimativa: ele perde fusões lentas e conta clarões como corte. Os números de ritmo abaixo têm essa margem.
 - **Falas:** transcrição automática (Whisper "small", local e grátis). Erra nomes e frases curtas.
 - **Não medido:** a música (gênero, andamento) e a voz. Só o volume: os 5 estão entre -13,8 e -14,5 LUFS.
-- **O vídeo do canal Labs não está na pasta.** A etapa do método ficou sem fazer.
+- O tutorial do canal Labs chegou depois, em outra pasta: ver `metodo-labs.md`. A desmontagem plano a plano, feita pelo método dele, está em `biblioteca-visual.md` e corrige os números de ritmo abaixo.
 - O arquivo 5 está cortado no fim (download incompleto na origem); os últimos segundos não foram vistos.
 
 ## Os 5 vídeos

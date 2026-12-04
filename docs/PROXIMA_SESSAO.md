@@ -8,8 +8,8 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 | Etapa | Estado |
 |---|---|
-| 1A, etapa 1: método do tutorial do Labs | **Não feita.** O vídeo não está no Drive. |
-| 1A, etapas 2 e 3: decupagem e padrões | Feitas: `referencias/analise-das-referencias.md` |
+| 1A, etapa 1: método do tutorial do Labs | Feita: `referencias/metodo-labs.md` |
+| 1A, etapas 2 e 3: decupagem e padrões | Feitas, plano a plano: `referencias/biblioteca-visual.md` |
 | 1A, etapa 4: Guia Visual | Versão 1: `guias/guia-visual.md` |
 | 1A, etapa 5: teste das 5 cenas | Não feita. Depende das decisões abaixo. |
 | 2A, etapa 1: técnicas | Feita, com fontes: `guias/manual-de-roteiro.md` |
@@ -20,7 +20,6 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 ## Próximos passos
 
 1. **[Você]** Ler o Guia Visual e o Manual de Roteiro e dizer o que muda.
-2. **[Você]** Pôr o vídeo do canal Labs na pasta do Drive.
 3. **[Você]** Dizer de que canais vieram as 5 referências, ou mandar links de Shorts que estouraram.
 4. **[Claude]** Comparar os Shorts que estouraram com os que não, canal por canal, e ajustar o manual.
 5. **[Claude]** Escrever 3 roteiros de prova e dar a nota pela ficha.
@@ -32,7 +31,7 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 2. **O estilo:** só o 3D de cinema, ou também o fotorrealista da toupeira? A recomendação é um só.
 3. **Os personagens:** as referências usam a Morte e o filho dela, que já existem em outros canais. A recomendação é criar os nossos.
 4. **Quem anima as imagens:** as imagens vêm do ChatGPT, mas o movimento precisa de um gerador de vídeo, que gasta crédito. Qual, e com que limite por vídeo?
-5. **As vozes e a música:** ElevenLabs para as vozes? Música só livre ou da Biblioteca de Áudio do YouTube.
+5. **As vozes:** ElevenLabs? A música já está decidida: livre ou trilha própria.
 6. **O nome do canal.**
 
 ## O que foi tentado e não deu
