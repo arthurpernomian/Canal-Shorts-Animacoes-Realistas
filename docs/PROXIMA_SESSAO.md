@@ -78,6 +78,16 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 - **Avó, mais jovem (Voice Design, não salvas):** opção 4 `9eVtHX279pVakuIIFTAI`, opção 5 `Tv5sFzdBwAdEhCBxCBii`, opção 6 `AaVHTeF5kjmHjcTEHTlk`. A escolher.
 - **Trilha do vídeo 1:** composta por programa (`producao/01-a-avo-que-esqueceu/trilha.py`), 91,5 s, enviada ao usuário. Precisa de `pip install mido` e `apt-get update && apt-get install -y fluidsynth fluid-soundfont-gm`. O Claude não ouve o áudio: conferiu só a curva de volume.
 
+## Estado em 04/12/2026, fim do dia
+
+- **Clipes animados:** as 42 cenas no Vivix W1 e 8 no Kling 3.0 (1, 2, 21, 24, 36, 37, 39, 40), todos concluídos. Ficam no scratchpad e somem com a sessão; os IDs de cada geração no OpenArt estão em `producao/01-a-avo-que-esqueceu/clipes-openart.txt`, para baixar de novo.
+- **Duas versões montadas e enviadas** (só Vivix e misturada), 90,5 s, com legenda e a trilha em valsa, **sem voz**. O usuário ainda não escolheu.
+- **Lia:** Graziella, tomada sem sopro, +1,5 semitom (`asetrate` + `atempo`).
+- **Avó, 40 anos (Voice Design, não salvas):** opção 7 `autEuMEb9Oq2IEFOibl0`, opção 8 `fR5QzkC9rNu76zGWp8Kg`, opção 9 `TSArFslTIBcEWEMPTddz`. A escolher entre as 9.
+- **Trilha:** `trilha.py` é a versão 2, em valsa; `trilha_v1.py` é a primeira. O timbre é o ponto fraco, a confirmar com o usuário.
+- **OpenArt:** saldo de 9.863 créditos. As nossas gerações somam 1.600 pelas cotações; outros 562 saíram em duas gerações que não foram desta sessão (um vídeo no Kling 3.0 e uma edição de imagem), provavelmente do próprio usuário. A confirmar.
+- **Falta:** gravar as 10 falas, mixar voz e música, e a legenda definitiva (fonte e tamanho).
+
 ## O que foi tentado e não deu
 
 - **Achar os Shorts do nicho pela busca do YouTube:** a busca devolveu curtas de animação de vários minutos e canais de quadrinhos dublados. A aba de Shorts de um canal funciona bem (`yt-dlp --flat-playlist URL_DO_CANAL/shorts`), mas é preciso saber o canal.

@@ -42,8 +42,12 @@ def main():
         clipe = next((os.path.join(c, f"cena-{n:02d}.mp4") for c in clipes
                       if os.path.exists(os.path.join(c, f"cena-{n:02d}.mp4"))), None)
         if clipe:
+            # o clipe é mais longo que a cena: acelera até 1,5x para o gesto caber no tempo da cena
+            dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                        "-of", "csv=p=0", clipe], capture_output=True, text=True).stdout)
+            vel = max(1.0, min(1.5, dur / d))
             ent = ["-i", clipe]
-            vf = f"fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
+            vf = f"setpts=PTS/{vel},fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
         else:
             ent = ["-loop", "1", "-i", os.path.join(pasta, "imagens", f"cena-{n:02d}.jpg")]
             vf = (f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
