@@ -53,6 +53,16 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 - O vídeo 1 tem 42 cenas: 1.050 créditos no mais barato, 7.350 no Kling 3.0. O saldo não cobre um vídeo inteiro.
 - Os preços mudam com a resolução e a duração. O ElevenLabs não foi consultado.
 
+## Teste de animação da cena 39 (04/12/2026, 125 créditos; saldo perto de 437)
+
+| Gerador | Custo | O que saiu |
+|---|---|---|
+| Vivix W1, 5 s, 720p | 25 | Rosto fiel à imagem. Pisca, o sorriso abre aos poucos, aproximação lenta. Atuação discreta. Sai em 720 × 1264 e com áudio, que é descartado. |
+| Kling 3.0, 4 s, std, sem som | 100 | Atuação maior: fecha os olhos, abre, arregala e sorri de boca aberta. A cor dos olhos escurece um pouco em relação à ficha. Sai em 720 × 1280. |
+
+- Avaliação do Claude, pelos quadros de meio em meio segundo; o usuário recebeu os dois vídeos e ainda não respondeu.
+- A imagem enviada ao OpenArt foi por `openart_upload_sign` + PUT. Projeto: Personal Project, sem pasta.
+
 ## O que foi tentado e não deu
 
 - **Achar os Shorts do nicho pela busca do YouTube:** a busca devolveu curtas de animação de vários minutos e canais de quadrinhos dublados. A aba de Shorts de um canal funciona bem (`yt-dlp --flat-playlist URL_DO_CANAL/shorts`), mas é preciso saber o canal.
