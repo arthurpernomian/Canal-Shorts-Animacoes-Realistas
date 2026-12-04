@@ -1,14 +1,14 @@
 # Próxima sessão: o estado do projeto
 
-> Atualizado em 04/12/2026. Leia no início da sessão e atualize antes de encerrar. As decisões e as regras estão no `CLAUDE.md`.
+> Atualizado em 04/12/2026. Leia no início da sessão e atualize antes de encerrar. As decisões e as regras estão no `CLAUDE.md`. Os textos na íntegra (pedido original, descrições de voz, prompts de fala, comandos do ffmpeg, planos e as 5 ideias de tema) estão em `docs/detalhes-tecnicos.md`.
 
 ## Próximos passos, em ordem
 
 1. **[Claude] Salvar a voz 4 da avó na biblioteca do ElevenLabs.** `creative_save_designed_voice` com `generated_voice_id` `9eVtHX279pVakuIIFTAI`. Se a prévia tiver expirado, releia com `creative_get_voice_design_previews`; se não existir mais, avise o usuário (ver "A confirmar", item 1).
 2. **[Claude] Gravar o teste da avó que ele pediu:** "Una a voz da avó mais jovem 4 com a expressividade colocada na voz avó 7 perguntas A e tire o aspecto soproso". Use a voz 4, o texto e as marcas da tomada A (seção "Vozes", abaixo), sem marcas de sussurro. Custo esperado: cerca de 430 créditos por 2 tomadas. É um teste que ele pediu: pode fazer e dizer o custo.
 3. **[Claude] Terminar o título "A dor do alzheimer" dentro da cena 1** (seção "Pela metade"). Mandar um quadro e o trecho do vídeo para ele ver.
-4. **[Você] Aprovar a voz da avó e o título, e dar o ok para gravar as 10 falas** (estimativa: de 1.000 a 1.500 créditos do ElevenLabs, com 2 tomadas por fala).
-5. **[Claude] Gravar as 10 falas,** cortar cada uma, pôr no tempo da cena, mixar com a valsa e entregar o vídeo 1 completo.
+4. **[Você] Aprovar a voz da avó e o título, e dar o ok para gravar as 10 falas** (estimativa: de 1.000 a 1.500 créditos do ElevenLabs, com 2 tomadas; medido até aqui: de 214 a 246 créditos por tomada de 4 falas).
+5. **[Claude] Gravar as 10 falas,** cortar cada uma, pôr no tempo da cena, mixar com a valsa e entregar o vídeo 1 completo, com 90,5 s (o último quadro congela 3,5 s para a valsa terminar; comando em `docs/detalhes-tecnicos.md`).
 6. **[Você] Aprovar o vídeo 1 e publicar.**
 7. **[Você] Pôr no Drive as referências novas do estilo 2.** **[Claude]** desmontar e atualizar `referencias/estilo-2/analise.md`.
 8. **[Você] Ler o Guia Visual, o Manual de Roteiro e o passo a passo do estilo 2,** e dizer o que muda.
@@ -19,7 +19,7 @@
 
 - **Guias, versão 1:** Guia Visual, Manual de Roteiro (com fontes), guia de música, passo a passo do estilo 2. O usuário ainda não disse se leu.
 - **Prompt de imagem (v1.1), testado no ChatGPT:** `guias/prompt-de-imagem.md`. O estilo funcionou nas 42 cenas.
-- **Vídeo 1:** roteiro aprovado; fichas da Lia e da avó; 42 imagens (941 × 1672, JPEG); 42 clipes no Vivix W1 e 8 no Kling 3.0 (cenas 1, 2, 21, 24, 36, 37, 39 e 40; não serão usados); a valsa aprovada; a montagem só Vivix, sem legendas, com a valsa (87 s).
+- **Vídeo 1:** roteiro aprovado; fichas da Lia e da avó; 42 imagens (941 × 1672, JPEG); 42 clipes no Vivix W1 e 8 no Kling 3.0 (cenas 1, 2, 21, 24, 36, 37, 39 e 40; não serão usados); a valsa aprovada; a montagem só Vivix, sem legendas, com a valsa (87 s; a valsa é cortada no fim, e a versão final deve ter 90,5 s).
 - **Enviado ao usuário pelo chat:** o vídeo só Vivix sem legendas, com a valsa e um título 3D de exemplo ("ESQUECIDA", estilo antigo); as amostras de voz; a trilha.
 
 ## Pela metade
@@ -76,7 +76,7 @@
 - **Vivix W1, imagem para vídeo:** `{prompt, duration 5, resolution "720p", aspectRatio "9:16", startFrame}` = 25 créditos. Sai em 720 × 1264, com áudio, que é descartado.
 - **Kling 3.0 (`kling-v3`):** `{duration 3 ou 4, resolution "std", generateSound false, multiShot false}` = 75 (3 s) ou 100 (4 s).
 - **Em lote:** `openart_generate_video_batch`, 4 por chamada (o Plus roda 4 ao mesmo tempo). Acompanhe com `openart_creation_get`. Nunca reenvie uma geração aceita: cobra de novo.
-- **O prompt de movimento de cada cena** é a coluna "Movimento" da tabela do `plano-de-cenas.md`, em inglês.
+- **O prompt de movimento de cada cena**, em inglês, com os parâmetros: `producao/01-a-avo-que-esqueceu/prompts-de-movimento-openart.txt`. A coluna "Movimento" do `plano-de-cenas.md` é a versão em português.
 - **Os IDs dos 50 clipes** estão em `producao/01-a-avo-que-esqueceu/clipes-openart.txt`. Os arquivos ficaram no scratchpad e somem com a sessão.
 - **Outros preços consultados (5 s):** MiniMax H3 Swift 40; PixVerse V6 50; Wan 3.0 100; Kling 3.0 175; Kling 4.0 375.
 - **Teste da cena 39:** o Vivix é fiel à imagem, com atuação discreta; o Kling atua mais, e escurece um pouco a cor dos olhos.
@@ -85,6 +85,7 @@
 
 - `ferramentas/montar.py`: lê a tabela de cenas; usa o `cena-NN.mp4` de cada cena, acelerado em até 1,5x para caber no tempo; sai em 1080 × 1920, 30 fps, sem som. Com `--sem-legenda`, não escreve as falas.
 - Juntar com a trilha: `ffmpeg -i video.mp4 -i trilha.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest saida.mp4`.
+- Versão misturada (descartada): `python3 ferramentas/montar.py PASTA saida.mp4 clipes/kling clipes/vivix` (a primeira pasta tem prioridade).
 - A trilha tem 91,5 s; o vídeo, 87 s. A valsa tem silêncios em 39,9–41,5 s e em 70–72,5 s, e resolve em dó maior aos 78 s ("Lia?").
 
 ## O que foi tentado e descartado
@@ -114,4 +115,6 @@
 8. **Os guias (Guia Visual, Manual de Roteiro, passo a passo do estilo 2):** você leu? O que muda?
 9. **O nome do canal.**
 10. **De que canais vieram as 5 referências do Drive?** Preciso disso para comparar os Shorts que estouraram com os que não.
-11. **O timbre do piano** é sintetizado. Como a trilha foi aprovada, entendo que serve; se não, dá para trocar por um piano gratuito melhor.
+11. **Sem legendas vale só para o vídeo 1 ou para o canal inteiro?** O roteiro 1 (linha "Todas vão em legenda"), o `guias/guia-visual.md` e o `guias/estilo-2-passo-a-passo.md` ainda falam em legenda das falas. Não mudei esses arquivos.
+12. **As ideias de tema 2 a 5** (em `docs/detalhes-tecnicos.md`): alguma serve para o vídeo 2?
+13. **O timbre do piano** é sintetizado. Como a trilha foi aprovada, entendo que serve; se não, dá para trocar por um piano gratuito melhor.

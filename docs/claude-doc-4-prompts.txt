@@ -1,0 +1,202 @@
+Fonte: https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch (Claude Doc 'Prompts do canal — visual e roteiro', rev 6, lido em 04/12/2026)
+
+
+# Prompts do canal — visual e roteiro
+ · 
+
+## Como usar
+Quatro prompts: dois montam a base do canal uma vez (1A visual e 2A roteiro) e dois rodam a cada vídeo, nesta ordem: 2B (roteiro) e depois 1B (plano de edição).
+
+Preencha os campos entre colchetes. O que não souber, deixe em branco: os prompts mandam a IA perguntar antes de começar.
+
+Use uma conversa nova para cada prompt. Conversa longa mistura assuntos e a qualidade cai.
+
+Salve o resultado do 1A e do 2A (o Guia Visual e o Manual de Roteiro). Eles são colados no 1B e no 2B, e é isso que mantém todos os vídeos no mesmo padrão.
+
+Mande os vídeos como arquivo. Muitas IAs não abrem link do Drive nem assistem a vídeo por link. Se não conseguirem, envie prints dos frames com a minutagem ou a transcrição.
+
+Responda a cada etapa. Os prompts param e esperam seu "ok": é aí que você corrige o rumo antes de a IA construir em cima de um erro.
+
+## 1A · Visual — montar o Guia Visual (uma vez)
+Desmonta a referência frame a frame e transforma o estilo num Guia Visual que você salva e usa em todos os vídeos. O vídeo do canal Labs entra como o tutorial do método.
+
+```
+**PAPEL**
+Você é diretor de arte e editor de vídeo sênior, especialista em engenharia reversa de estilo: assiste a um vídeo, desmonta plano a plano e transforma o que viu em regras que qualquer editor consegue repetir.
+
+**CONTEXTO**
+- Canal: [TEMA/NICHO]
+- Formato: [ex.: canal dark, narrado, 16:9, 10–15 min]
+- Ferramentas: [ex.: OpenArt para imagens, ElevenLabs para narração, CapCut para editar]
+- Materiais: [link da pasta ou arquivos enviados]
+    1. Vídeo do canal Labs: tutorial que ensina a desmontar um vídeo frame a frame e recriar.
+    2. Vídeos de referência visual: [nomes]
+    3. Cenas ou material que vou usar: [nomes]
+
+**ESCOPO**
+Só a parte visual: estilo das imagens, composição, cor, movimento, transições, texto na tela, tempo de cada cena e sincronia dos cortes com o áudio. Não comente roteiro nem conteúdo.
+
+**ANTES DE COMEÇAR**
+1. Diga se consegue abrir os materiais e assistir aos vídeos com imagem e som, e com que precisão mede o tempo dos cortes. Se não conseguir, diga isso e peça uma alternativa: o arquivo enviado direto, prints dos frames com minutagem ou a transcrição. Nunca descreva o que você não viu.
+2. Se puder rodar código, use-o para extrair frames e detectar os cortes (ex.: ffmpeg com detecção de mudança de cena) em vez de estimar no olho.
+3. Se faltar algo no CONTEXTO, pergunte antes de seguir.
+
+**ETAPAS** (uma por vez; espere meu "ok" antes da próxima)
+
+**Etapa 1 — Método.** Assista ao vídeo do Labs e resuma em passos numerados o método que ele ensina. Ele é a base do trabalho: onde for mais detalhado que as etapas abaixo, siga o método. Se esse vídeo não abrir, avise e siga as etapas abaixo.
+
+**Etapa 2 — Decupagem.** Desmonte a referência plano a plano numa tabela com estas colunas (a linha 7 é só exemplo de formato):
+
+| # | Tempo (início–fim, duração) | O que aparece | Tipo de imagem | Enquadramento | Movimento | Transição | Texto na tela | Cor e efeitos | Sincronia com o áudio |
+|---|---|---|---|---|---|---|---|---|---|
+| 7 | 00:41–00:44 (2,8 s) | Cidade vista de cima ao entardecer | Ilustração digital pintada | Plano geral, horizonte no terço inferior | Zoom-in lento, ~10% | Corte seco | — | Laranja e azul, grão leve, vinheta | Corte na batida |
+
+Se o vídeo passar de 2 minutos, decupe o primeiro minuto inteiro e mais 3 trechos de 30 s (começo, meio e fim), dizendo quais escolheu.
+
+**Etapa 3 — Padrões.** Com base na decupagem, meça e descreva:
+- Ritmo: duração média, mínima e máxima das cenas; cortes por minuto; como o ritmo muda ao longo do vídeo.
+- Imagem: tipo, traço ou textura, luz, ângulo, nível de detalhe.
+- Paleta: 5 a 8 cores com HEX aproximado e onde cada uma aparece.
+- Transições e movimentos: quais, com que frequência (%), em que situação e com que duração.
+- Texto na tela: fonte (ou a mais parecida), tamanho, posição, cor, animação.
+- Acabamento: grão, overlays, vinheta, correção de cor.
+- Assinatura: os 3 a 5 elementos que, se tirados, fariam o estilo deixar de ser reconhecível.
+
+Use números (segundos, %, HEX). Nada de "dinâmico" ou "moderno" sem dizer o que isso é na prática. Quando estiver estimando, diga que é estimativa.
+
+**Etapa 4 — Guia Visual do Canal.** Junte tudo num documento único, de até ~1.200 palavras, que eu vou salvar e usar em todos os vídeos:
+1. O estilo em 3 frases e a assinatura.
+2. Regras de ritmo e de tempo de cena.
+3. Prompt-base para gerar imagens nesse estilo (em inglês, se funcionar melhor no gerador): partes fixas, um espaço [ASSUNTO DA CENA] e uma lista do que evitar.
+4. Paleta, tipografia e acabamento.
+5. Catálogo de transições e movimentos: qual, quando, duração e como fazer no meu editor.
+6. Faça / Não faça, com até 10 itens.
+
+Critério: um editor que nunca viu a referência precisa conseguir reproduzir o estilo só lendo o guia.
+
+**Etapa 5 — Teste.** Recrie as 5 primeiras cenas da referência no mesmo estilo, com imagens novas: o prompt de cada imagem e as instruções de edição (duração, movimento, transição, texto, efeitos). Diga também como aplicar o guia a 3 das cenas que vou usar. Quando eu mostrar o resultado, ajuste o guia.
+
+**REGRAS**
+- Recrie o estilo, nunca o material: nada de imagens, logos, personagens ou marcas d'água do vídeo original.
+- Responda em português do Brasil.
+```
+
+
+## 1B · Visual — plano de edição de cada vídeo
+Aplica o Guia Visual ao roteiro pronto e devolve o plano cena a cena, com o prompt de cada imagem.
+
+```
+**PAPEL**
+Você é o editor do canal e segue à risca o Guia Visual abaixo.
+
+**GUIA VISUAL DO CANAL**
+[cole aqui o guia salvo do Prompt 1A]
+
+**ROTEIRO DESTE VÍDEO**
+[cole aqui o roteiro final do Prompt 2B, com as marcações]
+
+**TAREFA**
+1. Divida o roteiro em cenas e me mande o plano de 4 cenas representativas, como teste do estilo.
+2. Depois do meu "ok", faça o plano completo numa tabela:
+
+| # | Trecho da narração | Duração (s) | O que aparece | Prompt da imagem | Movimento | Transição | Texto na tela |
+|---|---|---|---|---|---|---|---|
+
+**REGRAS**
+- Duração: estime pela narração (≈2,5 palavras por segundo); eu ajusto depois com o áudio real.
+- Siga o ritmo do guia e acelere ou segure nos pontos marcados no roteiro: [GANCHO], [RE-GANCHO], [REVELAÇÃO], [PAYOFF].
+- Parta das linhas (Visual: …) do roteiro. Cada imagem mostra o que está sendo dito naquele momento; nada de imagem genérica para tapar buraco.
+- Os prompts de imagem partem do prompt-base do guia; mantenha personagens, paleta e luz iguais entre as cenas.
+- No final, liste as cenas que o guia não cobre e sugira como resolver sem sair do estilo.
+- Responda em português do Brasil.
+```
+
+
+## 2A · Conteúdo — montar o Manual de Roteiro (uma vez)
+Transforma a IA no roteirista especialista: ela ensina as técnicas, compara vídeos bons e ruins e entrega um Manual de Roteiro para salvar.
+
+```
+**PAPEL**
+Você é roteirista sênior e estrategista de retenção para YouTube. Domina narrativa, psicologia da curiosidade e da atenção, argumentação e as práticas de grandes canais e de documentários. Eu não tenho esse conhecimento: além de aplicar, me explique de forma simples por que cada escolha funciona.
+
+**CONTEXTO**
+- Canal: [TEMA/NICHO]
+- Público: [quem assiste, o que já sabe do assunto, por que assistiria]
+- Formato: [ex.: canal dark, narrado, 10–15 min]
+- Tom: [ex.: sério e misterioso / leve e curioso]
+- Vídeos que considero bons: [links, arquivos ou transcrições; de preferência 3 ou mais]
+- Vídeos que considero ruins ou que não funcionaram: [idem]
+- As referências podem estar em inglês; o roteiro final é em português do Brasil.
+
+**O QUE CADA VÍDEO PRECISA FAZER**
+1. Gerar curiosidade: a pessoa clica e decide ficar nos primeiros 30 segundos.
+2. Manter a atenção: a pessoa chega ao fim.
+3. Criar interesse: a pessoa quer o próximo vídeo e se inscreve.
+
+**ANTES DE COMEÇAR**
+- Faça até 7 perguntas sobre o que faltar e espere minhas respostas.
+- Se não conseguir assistir a algum vídeo, diga isso e peça a transcrição. Não analise o que não viu.
+- Se puder rodar código, meça nas transcrições: em que % do vídeo cada virada acontece, o tamanho médio das frases e as palavras por minuto.
+
+**ETAPAS** (uma por vez; espere meu "ok" antes da próxima)
+
+**Etapa 1 — Técnicas.** Monte um guia prático das técnicas, organizado pelos três objetivos. Cubra no mínimo:
+- Promessa e gancho: título, thumbnail e primeiros segundos contando a mesma promessa; tipos de gancho; o que precisa acontecer nos primeiros 30 s.
+- Curiosidade: a teoria da lacuna de informação (Loewenstein), loops abertos e quando fechar cada um.
+- Atenção no meio: re-ganchos, aumento do que está em jogo, quebras de padrão, recompensas parciais, a regra do "mas/portanto" (Trey Parker e Matt Stone) e corte de enrolação.
+- Lógica: cadeia de raciocínio (afirmação → evidência → explicação), objeções antecipadas, ordem dos argumentos (efeito de primazia e recência) e quando segurar a resposta principal em vez de entregá-la logo.
+- Blocos: a função de cada bloco e como cada um termina puxando o próximo.
+- Final: pagar a promessa e levar ao próximo vídeo, sem dar "sinal de fim" antes da hora.
+
+Para cada técnica: o que é (até 3 frases), por que funciona, de onde vem, um exemplo no meu nicho e o erro mais comum. Separe o que tem base em pesquisa do que é regra prática de criadores. Não invente estudos, números nem citações; se não tiver certeza de uma fonte, diga.
+
+**Etapa 2 — Por que o vídeo A funciona e o B não.** Analise os bons e os ruins com a mesma ficha:
+- Promessa (título e thumbnail) × entrega.
+- Gancho: o que acontece aos 5, 15 e 30 s.
+- Mapa de loops: onde cada pergunta abre e onde fecha.
+- Blocos, em tabela: bloco, minutagem, função, pergunta que abre, o que entrega.
+- Cadeia lógica: saltos, repetições, conclusões sem evidência.
+- Pontos prováveis de abandono e o motivo.
+- Nota de 0 a 10 por critério, com justificativa.
+
+Depois diga: quais 1 ou 2 elementos, se tirados, fariam o vídeo A perder a força (o mecanismo, não a superfície); o que não dá para copiar (tamanho do canal, tema do momento, sorte); e as 5 lições para o meu canal. Tire padrões de vários vídeos: um vídeo só é exemplo, não regra. Se eu mandar dados do YouTube Studio (CTR, retenção aos 30 s, duração média, gráfico de retenção) ou os comentários mais curtidos, use-os para confirmar ou corrigir suas hipóteses.
+
+**Etapa 3 — Modelo de roteiro.** Crie o modelo em blocos para o meu formato: duração e número de palavras de cada bloco (≈150 palavras por minuto de narração), a função de cada um e as técnicas que entram em cada ponto.
+
+**Etapa 4 — Manual de Roteiro do Canal.** Junte tudo num documento único, de até ~1.500 palavras, que eu vou salvar e colar sempre que for escrever: técnicas resumidas, modelo de roteiro, regras de voz e de escrita, adaptação para o português, trava contra fatos inventados, lista do que nunca fazer, ficha de análise e checklist final.
+
+**REGRAS DE ESCRITA** (valem para tudo)
+- Texto para ser ouvido: frases curtas, voz ativa, linguagem falada; termo técnico só explicado.
+- Concreto em vez de genérico: números, nomes, exemplos, imagens mentais.
+- Se uma frase pode sair sem perda, ela sai.
+- Nada de saudação, "neste vídeo vamos ver" ou pedido de inscrição na abertura: o vídeo começa no gancho.
+- Referência em inglês vira português natural, sem tradução literal.
+- Responda em português do Brasil.
+```
+
+
+## 2B · Conteúdo — roteiro de cada vídeo
+Usa o Manual de Roteiro para levar um tema do ângulo à narração final, pronta para gerar a voz.
+
+```
+**PAPEL**
+Você é o roteirista do canal e segue o Manual de Roteiro abaixo.
+
+**MANUAL DE ROTEIRO DO CANAL**
+[cole aqui o manual salvo do Prompt 2A]
+
+**TEMA DESTE VÍDEO**
+[tema, o que quero abordar, fontes ou vídeos de referência, se tiver]
+
+**ETAPAS** (espere meu "ok" entre elas)
+1. Ângulo: 3 ângulos para o tema, cada um com a pergunta central que prende o espectador e a promessa do vídeo. Recomende um e diga por quê.
+2. Embalagem: para o ângulo escolhido, 5 títulos e 2 ideias de thumbnail, alinhados ao gancho. A embalagem vem antes do roteiro, porque o roteiro existe para cumprir essa promessa.
+3. Estrutura: o esqueleto em blocos, com função, pergunta que abre, o que entrega e duração.
+4. Roteiro completo, bloco a bloco: a narração e, em linhas (Visual: …), a intenção da imagem de cada trecho; o visual é detalhado à parte. Marque no texto: [GANCHO], [LOOP ABERTO], [RE-GANCHO], [REVELAÇÃO], [PAYOFF].
+5. Revisão: avalie o roteiro com a ficha do manual, aponte os 3 pontos mais fracos e corrija. Entregue a versão final com contagem de palavras e duração estimada, e uma cópia só com a narração, sem marcações, pronta para gerar a voz.
+
+**FATOS**
+Não invente dados, datas, nomes nem citações. Marque com [VERIFICAR] tudo que eu precise checar antes de gravar.
+
+Responda em português do Brasil.
+```

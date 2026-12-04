@@ -53,5 +53,8 @@ kling 21 720MTa0yNmfdQIQqIWPU
 kling 24 hAvStBilYK7Fxqs3611y
 kling 36 TY1tRGOPEsnShr33fpnE
 kling 37 RaUIF988UAdyxWjEM5Zy
-kling 40 NOT-SUBMITTED-YET (parallel limit refusal, no charge)
 kling 40 IkEGAEkpgPbN8vNmGcvB
+
+# Teste da cena 39 (antes do lote)
+vivix 39 (teste) FTmyq08gB9aIVSw4MgXd
+kling 39 (teste) UcxpYBAuzH4UiuZlcDI1
