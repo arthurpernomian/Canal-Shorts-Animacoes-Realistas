@@ -36,6 +36,9 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - **O ritmo é um equilíbrio:** "Use o tempo de cena das referências que te mandei. Não troque o objetivo de construir a progressão emocional da história evidenciando as expressões e sentimentos pela dinâmica dos vídeos curtos. É um equilíbrio. Não gere cenas longas, demoradas que perca retenção e interesse no vídeo". Na prática: cenas de 1,5 a 3 s, e no máximo 4 s no clímax.
 - **A frequência:** "Faça 2 videos por dia".
 - **As falas:** "Falas em português".
+- **Dois estilos de vídeo, com o mesmo conteúdo:** "Vamos criar dois estilos de vídeos. Primeiro vamos concluir esse que já está em execução. Os dois estilos vão ter a mesma identidade de conteúdo. O que vai mudar é a identidade visual. Velocidade de cenas, estilo de imagens, velocidade da fala e outros."
+  - **Estilo 1:** "baseado no que definimos analisando os vídeos do canal do drive, mudando o estilo de imagem". É o que os guias atuais descrevem, e vem primeiro.
+  - **Estilo 2:** os vídeos de https://www.instagram.com/catbabyai e https://www.tiktok.com/@dailysatisfyingai. "Eles são mais acelerados, estilo de imagens diferentes, mais cenas. Use o tutorial do labs para entender as características e criar um passo a passo que consiga replicar esse estilo 2". Está em `guias/estilo-2-passo-a-passo.md`.
 - **O roteiro de trabalho** são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
 
 ## Arquivos
@@ -44,6 +47,8 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - `guias/prompt-de-imagem.md`: os 3 blocos de prompt para o ChatGPT, versão 1, a testar.
 - `guias/manual-de-roteiro.md`: o Manual de Roteiro, versão 1, a aprovar, com as fontes.
 - `referencias/biblioteca-visual.md`: as 5 referências plano a plano (personagens, cenários, expressões, cores, movimentos), com as folhas em `referencias/planos/`.
+- `guias/estilo-2-passo-a-passo.md`: o passo a passo do estilo 2, versão 1, a aprovar.
+- `referencias/estilo-2/analise.md`: as referências do estilo 2 desmontadas, com as folhas de quadros.
 - `referencias/metodo-labs.md`: os passos do tutorial e o que serve para nós.
 - `referencias/analise-das-referencias.md`: a primeira leitura dos 5 vídeos e como as histórias funcionam.
 - `docs/PROXIMA_SESSAO.md`: o estado e os próximos passos.
@@ -56,4 +61,5 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
   - Baixar: `curl -L -o v.mp4 "https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t"`.
 - **Cortes e folhas de quadros:** os comandos de ffmpeg estão em `ferramentas/video/README.md` do repositório `arthurpernomian/Canal-Filosofico01`. Os programas de dados do YouTube estão em `ferramentas/youtube/` de lá.
 - **Transcrição grátis:** `faster-whisper`, modelo "small", a partir de um wav de 16 kHz.
+- **TikTok:** `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" URL_DO_PERFIL` lista os vídeos com as visualizações. O Instagram não funciona.
 - **YouTube:** um pedido por vez, com pausas.
