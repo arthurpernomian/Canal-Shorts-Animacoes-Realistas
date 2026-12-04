@@ -28,7 +28,7 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - **O formato Shorts vem de vídeos virais:** "O roteiro bem feito não basta. Shorts são dinâmicos. Entenda o formato que vamos usar analisando vídeos virais e entendendo o porque eles viralizaram".
 - **O objetivo final, o mais importante:** "Criar enredos sensíveis e emotivos e adaptar ao formato acelerado e dinâmico que as pessoas estão acostumadas em apps de vídeos curtos como TikTok, shorts, kawai e Instagram".
 - **Cada enredo é único:** "O enredo será desenvolvido individualmente".
-- **A música:** "Vamos usar música livre ou criar a própria trilha sonora".
+- **A música:** "Vamos usar música livre ou criar a própria trilha sonora". Em 04/12/2026: "A musica complementa a cena. Ela se adapta e se intensifica de acordo com o momento e com o sentimento que precisa ser expresso" e "A música é muito importante. Encontre ou monte uma música de piano que atenda essa necessidade". As regras estão em `guias/guia-de-musica.md`; a trilha de cada vídeo é composta para os tempos do plano de cenas.
 - **A identidade visual é nossa:** "Vamos criar a identidade visual também". Os 5 vídeos do Drive "são parte da identidade visual" e foram desmontados em `referencias/biblioteca-visual.md`.
 - **No conteúdo, as referências são exemplo, e não limite:** "A identidade de conteúdo nao se prenda aos vídeos que te mandei. Use como exemplo, mas vá além."
 - **Antes de planejar a imagem de um vídeo, conferir a `referencias/biblioteca-visual.md`.** É a regra do método do Labs.
@@ -44,12 +44,14 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - **O vídeo 1 (estilo 1) é "A avó que esqueceu", com a Lia:** o usuário escolheu entre 5 ideias ("Perfeito. Vamos fazer essa ideia") e fez a ficha da Lia no ChatGPT. O roteiro está em `roteiros/01-a-avo-que-esqueceu.md` e foi aprovado: "Texto aprovado. Fica no abraço". O plano de cenas está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
 - **O teste de animação é no OpenArt:** "Quero fazer o teste com a open art". O usuário gera as imagens das cenas no ChatGPT, com o arquivo `producao/01-a-avo-que-esqueceu/cenas-para-o-chatgpt.md`.
 - **O vídeo 1 sai em duas versões para o usuário escolher:** "Gere 2 videos. 1 misturando. 1 só no vivix. Depois decido qual vou usar". A mistura é o Kling 3.0 nas cenas de maior emoção e o Vivix W1 no resto. O usuário passou a conta do OpenArt para o plano Plus (saldo de 12.000 créditos em 04/12/2026).
+- **As vozes do vídeo 1:** a Lia é a opção 1, "Graziella - Children's Narrator" (ID `iTvRNZPNPS0EiSgOCQG0`), sem sopro: "Lia - opção 1. Tire o soproso da voz. No final das palavras parece que fica um som de sopro". A avó está a escolher: "Traga opções um pouco mais jovem para a voz da vó".
 - **O roteiro de trabalho** são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
 
 ## Arquivos
 
 - `guias/guia-visual.md`: o Guia Visual, versão 1, a aprovar.
 - `guias/prompt-de-imagem.md`: os 3 blocos de prompt para o ChatGPT, versão 1, a testar.
+- `guias/guia-de-musica.md`: os estudos sobre música e emoção e as regras da trilha, versão 1.
 - `guias/manual-de-roteiro.md`: o Manual de Roteiro, versão 1, a aprovar, com as fontes.
 - `roteiros/`: um arquivo por vídeo. `personagens/`: as fichas aprovadas (a Lia).
 - `referencias/biblioteca-visual.md`: as 5 referências plano a plano (personagens, cenários, expressões, cores, movimentos), com as folhas em `referencias/planos/`.

@@ -72,6 +72,12 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 - **O ElevenLabs bloqueou a criação de uma voz de criança por descrição** (regra de segurança deles). Não contornar.
 - Custo: 222 créditos do ElevenLabs por amostra da Lia (666 no total). O custo do Voice Design não foi informado.
 
+## Vozes e música, segunda rodada (04/12/2026)
+
+- **Lia:** escolhida a Graziella. O sopro vinha das marcas `[softly]` e `[whispering]`; a nova rodada usa `[clear voice, ...]`. Duas tomadas enviadas (A e B), a confirmar.
+- **Avó, mais jovem (Voice Design, não salvas):** opção 4 `9eVtHX279pVakuIIFTAI`, opção 5 `Tv5sFzdBwAdEhCBxCBii`, opção 6 `AaVHTeF5kjmHjcTEHTlk`. A escolher.
+- **Trilha do vídeo 1:** composta por programa (`producao/01-a-avo-que-esqueceu/trilha.py`), 91,5 s, enviada ao usuário. Precisa de `pip install mido` e `apt-get update && apt-get install -y fluidsynth fluid-soundfont-gm`. O Claude não ouve o áudio: conferiu só a curva de volume.
+
 ## O que foi tentado e não deu
 
 - **Achar os Shorts do nicho pela busca do YouTube:** a busca devolveu curtas de animação de vários minutos e canais de quadrinhos dublados. A aba de Shorts de um canal funciona bem (`yt-dlp --flat-playlist URL_DO_CANAL/shorts`), mas é preciso saber o canal.
