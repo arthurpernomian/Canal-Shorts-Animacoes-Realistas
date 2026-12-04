@@ -88,6 +88,13 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 - **OpenArt:** saldo de 9.863 créditos. As nossas gerações somam 1.600 pelas cotações; outros 562 saíram em duas gerações que não foram desta sessão (um vídeo no Kling 3.0 e uma edição de imagem), provavelmente do próprio usuário. A confirmar.
 - **Falta:** gravar as 10 falas, mixar voz e música, e a legenda definitiva (fonte e tamanho).
 
+## Estado em 04/12/2026, à noite
+
+- **Decidido pelo usuário:** avó = voz 7 (`autEuMEb9Oq2IEFOibl0`, salva na biblioteca), com perguntas mais expressivas; trilha em valsa aprovada; sem legendas; só Vivix; título 3D rápido em cima da primeira cena.
+- **Enviado:** o vídeo só Vivix sem legendas, com a trilha e o título de exemplo "ESQUECIDA" (de 0,1 a 1,8 s); a folha com 6 opções de título (ESQUECIDA, QUEM É VOCÊ?, LEMBRA DE MIM?, EU LEMBRO, FICOU GRANDE, O FIO VERMELHO); 2 tomadas da avó com as perguntas (marcas usadas: `[confused, wary, voice rising]`, `[genuinely asking, voice rising]`, `[trembling, hopeful, almost crying, voice rising]`).
+- **Título:** `python3 ferramentas/titulo.py "TEXTO" ferramentas/fontes/LeagueGothic-Regular.ttf saida.png`; depois o PNG é esticado 1,7x na altura e sobreposto em y=70 com fade.
+- **A confirmar:** o texto do título; se a avó ficou boa nas perguntas; o ok para gravar as 10 falas (cerca de 110 créditos por tomada curta; estimativa de 1.000 a 1.500 créditos no total, com 2 tomadas por fala).
+
 ## O que foi tentado e não deu
 
 - **Achar os Shorts do nicho pela busca do YouTube:** a busca devolveu curtas de animação de vários minutos e canais de quadrinhos dublados. A aba de Shorts de um canal funciona bem (`yt-dlp --flat-playlist URL_DO_CANAL/shorts`), mas é preciso saber o canal.

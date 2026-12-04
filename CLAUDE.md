@@ -73,3 +73,11 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - **Transcrição grátis:** `faster-whisper`, modelo "small", a partir de um wav de 16 kHz.
 - **TikTok:** `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" URL_DO_PERFIL` lista os vídeos com as visualizações. O Instagram não funciona.
 - **YouTube:** um pedido por vez, com pausas.
+
+### Decisões de 04/12/2026, à noite (vídeo 1)
+
+- **A voz da avó é a opção 7, de 40 anos,** salva na biblioteca do ElevenLabs como "Avó Nena - Shorts animações" (ID `autEuMEb9Oq2IEFOibl0`), com as perguntas mais expressivas: "Avó 40 anos 7. Deixe mais expressiva nas perguntas".
+- **A trilha em valsa está aprovada:** "Trilha sonora aprovada".
+- **O vídeo não tem legendas:** "Tire as legendas". No `montar.py`, use `--sem-legenda`.
+- **O vídeo 1 usa só os clipes do Vivix:** "Use o vídeo com só o vivix".
+- **O vídeo abre com um título 3D, que aparece em cima da primeira cena, rapidamente:** "De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D. O estilo da fonte do título está na imagem que anexei acima". A fonte da imagem é alta, condensada e metálica; usamos a League Gothic (licença OFL, em `ferramentas/fontes/`) com `ferramentas/titulo.py`. O texto do título está a escolher.

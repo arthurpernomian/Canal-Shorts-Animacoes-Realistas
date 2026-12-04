@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monta um vídeo a partir do plano de cenas.
 
-Uso: python3 ferramentas/montar.py PASTA_DO_VIDEO SAIDA.mp4 [PASTA_DE_CLIPES ...]
+Uso: python3 ferramentas/montar.py PASTA_DO_VIDEO SAIDA.mp4 [PASTA_DE_CLIPES ...] [--sem-legenda]
 
 - Lê a tabela "## 2. As cenas" de PASTA_DO_VIDEO/plano-de-cenas.md (número, tempo, fala).
 - Para cada cena, usa o primeiro clipe cena-NN.mp4 achado nas pastas de clipes, na ordem dada.
@@ -34,7 +34,9 @@ def quebra(txt, largura=22):
     return "\n".join(linhas + [atual])
 
 def main():
-    pasta, saida, clipes = sys.argv[1], sys.argv[2], sys.argv[3:]
+    args = [a for a in sys.argv[1:] if a != "--sem-legenda"]
+    legenda = "--sem-legenda" not in sys.argv
+    pasta, saida, clipes = args[0], args[1], args[2:]
     tmp = tempfile.mkdtemp()
     partes = []
     for n, a, b, fala in cenas(os.path.join(pasta, "plano-de-cenas.md")):
@@ -53,7 +55,7 @@ def main():
             vf = (f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,"
                   f"zoompan=z='1+0.06*on/{q}':x='iw/2-(iw/zoom/2)':y='ih*0.4-(ih/zoom*0.4)'"
                   f":d=1:s=1080x1920:fps={FPS}")
-        if fala:
+        if fala and legenda:
             tf = os.path.join(tmp, f"{n}.txt")
             open(tf, "w", encoding="utf-8").write(quebra(fala))
             vf += (f",drawtext=fontfile={FONTE}:textfile={tf}:fontsize=58:fontcolor=white"
