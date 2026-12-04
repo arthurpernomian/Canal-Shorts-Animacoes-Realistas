@@ -21,7 +21,7 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 **Decisão de 04/12/2026 sobre o estilo 2:** o público é acima de 18 anos, e as personagens adultas têm corpo adulto e sensual, como nas referências. Os limites estão no `CLAUDE.md`.
 
-**Vídeo 1 (estilo 1), "A avó que esqueceu":** a ficha da Lia está pronta (`personagens/lia.png`) e o prompt de imagem funcionou no ChatGPT. O roteiro foi aprovado, com o fim no abraço. O plano de cenas (42 cenas, 87 s, com a ficha da avó e o prompt de cada imagem) está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`. Agora: o usuário gera a ficha da avó e as primeiras cenas no ChatGPT; falta decidir o gerador de vídeo (com o custo), as vozes e a música.
+**Vídeo 1 (estilo 1), "A avó que esqueceu":** a ficha da Lia está pronta (`personagens/lia.png`) e o prompt de imagem funcionou no ChatGPT. O roteiro foi aprovado, com o fim no abraço. O plano de cenas (42 cenas, 87 s, com a ficha da avó e o prompt de cada imagem) está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`. A ficha da avó e 3 cenas de teste foram geradas em 04/12/2026: o estilo funcionou; as cenas 1 e 35 precisam ser refeitas (ver a seção 5 do plano). Agora: o usuário refaz as duas e gera as outras 39; falta decidir o gerador de vídeo (com o custo), as vozes e a música.
 
 ## Próximos passos
 
@@ -45,6 +45,13 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 9. **Estilo 2:** o gerador de vídeo com fala, o tipo de personagem, história fechada ou em partes, e legenda.
 10. **Mais referências do estilo 2:** o usuário vai pôr vídeos no Drive. Quando chegarem, desmontar e atualizar a análise. O Instagram @catbabyai não abriu daqui.
 11. **Estilo 2, vídeo A:** falta ver as folhas e fechar a contagem de clipes.
+
+## Custo de animar no OpenArt (consulta de 04/12/2026, sem gastar)
+
+- Saldo: 562 créditos.
+- Imagem para vídeo, 5 s por cena, na configuração padrão de cada modelo: Vivix W1 25 créditos (720p); MiniMax H3 Swift 40 (480p); PixVerse V6 50 (540p); Wan 3.0 100 (480p); Kling 3.0 175; Kling 4.0 375.
+- O vídeo 1 tem 42 cenas: 1.050 créditos no mais barato, 7.350 no Kling 3.0. O saldo não cobre um vídeo inteiro.
+- Os preços mudam com a resolução e a duração. O ElevenLabs não foi consultado.
 
 ## O que foi tentado e não deu
 
