@@ -470,7 +470,7 @@ OBJECT: the red thread
 
 ```
 Scene 35. Use the attached character sheet(s).
-WHO AND WHAT: Old hands tie a neat double knot in the red bracelet around Lia's small wrist; the bracelet hangs loose.
+WHO AND WHAT: Old hands tie a neat double knot in the red bracelet around Lia's small wrist. The bracelet is clearly far too big: it hangs in a wide loose loop, with a finger-wide gap between thread and skin, sliding down toward her hand.
 EMOTION: (no face)
 WHERE: the grandmother's small bedroom at dusk: an old armchair by a window, a side table with a lit fabric-shade lamp, a knitted blanket
 LIGHT: warm table lamp on the right, close to the faces / dark teal room, last blue dusk light in the window
@@ -564,7 +564,17 @@ OBJECT: the red thread bracelet, too large for Lia's wrist, between the two hand
 3. O rosto principal está nos dois terços de cima, com folga para a aproximação.
 4. Não há texto na imagem.
 
-## 5. Em aberto
+## 5. O teste de 04/12/2026
+
+As imagens estão em `imagens/`, e a ficha da avó em `personagens/avo-nena.png`.
+
+| Cena | Resultado |
+|---|---|
+| 39 | Aprovada pelo Claude: rosto igual ao da ficha, lágrima, botão vermelho. |
+| 1 | Refazer: saiu em formato mais largo que 9:16 e com as bordas escurecidas. O resto está certo. |
+| 35 | Refazer: a pulseira saiu justa no pulso, e a fala é "Ficou grande". Precisa sobrar fio. |
+
+## 6. Em aberto
 
 - **O gerador de vídeo** que anima as 42 imagens, e o custo. Nada é gasto sem o seu ok.
 - **As vozes** da Lia e da avó, e a música.

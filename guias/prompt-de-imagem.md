@@ -1,8 +1,8 @@
-# Prompt de imagem para o ChatGPT (versão 1, a testar)
+# Prompt de imagem para o ChatGPT (versão 1.1, testada)
 
 > De 04/12/2026. Sai da gravação de tela que o usuário mandou: uma menina de gorro de lã segurando uma vela, em 3D estilizado.
 > O que foi visto: 5,6 s de gravação, 12 quadros. É um personagem e uma luz só; o resto do estilo (cenários de dia, outros personagens) é dedução.
-> Ainda não foi testado no ChatGPT. A primeira rodada de imagens serve para ajustar.
+> Testado em 04/12/2026 com as fichas da Lia e da avó e 3 cenas do vídeo 1: o estilo e os rostos saíram certos. Dois ajustes entraram no Bloco 1: a cena com as duas personagens saiu no formato da ficha (mais largo que 9:16) e com as bordas escurecidas.
 
 ## O estilo, em palavras
 
@@ -52,7 +52,9 @@ STYLE
 - Finish: clean cinematic render, fine film grain, no outlines, no cel shading.
 
 RULES
-- Always vertical 9:16.
+- Always vertical 9:16 exactly (for example 1080x1920). Never the taller
+  character-sheet format.
+- The image fills the whole frame: no vignette, no dark faded borders.
 - Keep the main face in the upper two thirds. Leave the bottom 15% and the
   top 10% free of anything important.
 - Emotion must be readable in the eyes and eyebrows first.
