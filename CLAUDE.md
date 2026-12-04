@@ -19,7 +19,7 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 ## Decisões em vigor (04/12/2026, nas palavras do usuário)
 
 - **O tema:** "Vídeos com histórias muito emotivas. Precisa despertar a sensibilidade do espectador e fazer ele se emocionar com o vídeo".
-- **O público:** "Todos podem assistir. Principalmente jovens e adultos".
+- **O público:** "Todos podem assistir. Principalmente jovens e adultos". Em 04/12/2026 ele precisou: "O público jovem que eu falo é acima de 18 anos."
 - **O formato:** "Shorts de 1 a 2 minutos de duração".
 - **O tom:** "Narrativa envolvente e triste".
 - **Quem faz o quê:** "Você vai gerar os vídeos. As imagens será gerada com o gpt". O Claude escreve os prompts das imagens.
@@ -39,6 +39,8 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - **Dois estilos de vídeo, com o mesmo conteúdo:** "Vamos criar dois estilos de vídeos. Primeiro vamos concluir esse que já está em execução. Os dois estilos vão ter a mesma identidade de conteúdo. O que vai mudar é a identidade visual. Velocidade de cenas, estilo de imagens, velocidade da fala e outros."
   - **Estilo 1:** "baseado no que definimos analisando os vídeos do canal do drive, mudando o estilo de imagem". É o que os guias atuais descrevem, e vem primeiro.
   - **Estilo 2:** os vídeos de https://www.instagram.com/catbabyai e https://www.tiktok.com/@dailysatisfyingai. "Eles são mais acelerados, estilo de imagens diferentes, mais cenas. Use o tutorial do labs para entender as características e criar um passo a passo que consiga replicar esse estilo 2". Está em `guias/estilo-2-passo-a-passo.md`.
+  - **No estilo 2, as personagens adultas têm corpo adulto e sensual, como nas referências:** "Quero que inclua o corpo adulto e sexualizado". Limites do Claude: só personagem claramente adulta; sempre vestida, sem nudez e sem cena de sexo; personagem criança nunca tem esse desenho. O canal é marcado como "não é conteúdo para crianças".
+  - **Mais referências do estilo 2 vêm pelo Drive:** "Vou adicionar vídeos no Drive como referência."
 - **O roteiro de trabalho** são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
 
 ## Arquivos

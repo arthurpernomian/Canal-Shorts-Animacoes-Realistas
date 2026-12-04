@@ -37,7 +37,7 @@ A sensação de velocidade vem de outras três coisas:
 - Objetos e frutas com corpo de gente: uma chapinha de cabelo, um morango, uma cereja, uma maçã verde. Cabeça grande em forma do objeto, olhos enormes com cílios, pele da cor do objeto.
 - Papéis fixos: a vítima (a chapinha; as crianças-fruta), a vilã (a de cabelo ruivo; a babá-cereja) e a cúmplice ou a mãe que descobre.
 - Roupa comum de gente: jeans, blusa, uniforme de empregada, vestido.
-- **Não usamos:** o corpo adulto sensualizado das referências. O nosso público inclui jovens, e isso atrapalha a monetização.
+- As personagens adultas têm corpo adulto e sensual: cintura fina, quadril e busto marcados, roupa justa. **Usamos também,** por decisão do usuário em 04/12/2026 ("Quero que inclua o corpo adulto e sexualizado"; o público é acima de 18 anos). Sempre vestidas, sem nudez. Personagem criança nunca tem esse desenho.
 
 ### Imagem
 

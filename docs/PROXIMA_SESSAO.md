@@ -19,6 +19,8 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 **Dois estilos (decisão de 04/12/2026):** o estilo 1 é o dos guias atuais e vem primeiro. O estilo 2 tem a análise (`referencias/estilo-2/analise.md`) e o passo a passo (`guias/estilo-2-passo-a-passo.md`), versão 1, que o usuário ainda não leu.
 
+**Decisão de 04/12/2026 sobre o estilo 2:** o público é acima de 18 anos, e as personagens adultas têm corpo adulto e sensual, como nas referências. Os limites estão no `CLAUDE.md`.
+
 ## Próximos passos
 
 1. **[Você]** Testar o `guias/prompt-de-imagem.md` no ChatGPT e mandar as imagens, para ajustar o prompt.
@@ -39,7 +41,7 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 8. **Estilo 2, a medida contraria a impressão:** ele tem menos trocas de cena que o estilo 1 (9 contra 21 por minuto). A velocidade vem da fala contínua e do movimento. O usuário precisa saber e confirmar o caminho.
 9. **Estilo 2:** o gerador de vídeo com fala, o tipo de personagem, história fechada ou em partes, e legenda.
-10. **Instagram @catbabyai:** não abriu daqui. O usuário pode mandar 2 ou 3 vídeos pelo Drive.
+10. **Mais referências do estilo 2:** o usuário vai pôr vídeos no Drive. Quando chegarem, desmontar e atualizar a análise. O Instagram @catbabyai não abriu daqui.
 11. **Estilo 2, vídeo A:** falta ver as folhas e fechar a contagem de clipes.
 
 ## O que foi tentado e não deu

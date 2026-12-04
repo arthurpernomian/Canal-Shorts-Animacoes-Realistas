@@ -44,15 +44,26 @@
 
 ```
 STYLE (keep for every image in this chat):
-Vertical 9:16 frame from an original 3D animated family film. Glossy, bright,
+Vertical 9:16 frame from an original 3D animated film for a grown-up audience. Glossy, bright,
 highly saturated colors. Characters with big heads, very large expressive eyes
 with long lashes, smooth stylized skin, exaggerated readable expressions.
 Everyday clothes with realistic fabric. Warm, soft lighting: candle and lamp
 glow at night, creamy window light by day. Detailed, sharp background full of
 props; very little blur. Medium shot, characters framed from the knees or the
-waist up, camera at eye level. Original character designs, family friendly.
+waist up, camera at eye level. Adult characters are clearly grown women and
+men with stylized curvy adult figures and fashionable fitted clothes, fully
+clothed. Any child character has a simple childlike body and plain clothes.
+Original character designs.
 No text, no logos, no watermark.
 ```
+
+## O corpo das personagens (decisão de 04/12/2026)
+
+- O usuário decidiu: "Quero que inclua o corpo adulto e sexualizado". O público é acima de 18 anos.
+- Vale só para personagem claramente adulta, sempre vestida, sem nudez e sem cena de sexo. É o nível das referências.
+- Personagem criança nunca tem esse desenho, e não aparece em cena de teor sensual.
+- Ao publicar: marcar "não é conteúdo para crianças".
+- **Risco, para saber:** desenho com cara de filme infantil e corpo sensual pode levar o YouTube a restringir a idade ou a limitar os anúncios do vídeo. Quanto mais discreta a roupa e o enquadramento, menor o risco.
 
 ## O que falta decidir
 
