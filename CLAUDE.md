@@ -1,83 +1,101 @@
 # Instruções para o Claude
 
-> Atualizado em 04/12/2026. Aqui fica a versão final de cada decisão. O estado e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
+> Atualizado em 04/12/2026. Aqui fica só a versão final de cada decisão, com as palavras do usuário entre aspas. O estado exato e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
 
 ## O projeto
 
-Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produção tem duas partes, montadas em separado: a identidade visual e o conteúdo. O conteúdo é a mais importante.
+- Canal de Shorts no YouTube com histórias muito emotivas, em animação. Repositório: `arthurpernomian/Canal-Shorts-Animacoes-Realistas` (privado), branch `main`.
+- A produção tem duas partes, montadas em separado: a identidade visual e o conteúdo. O conteúdo é a mais importante.
+- O objetivo final, nas palavras dele: "Criar enredos sensíveis e emotivos e adaptar ao formato acelerado e dinâmico que as pessoas estão acostumadas em apps de vídeos curtos como TikTok, shorts, kawai e Instagram".
+- O roteiro de trabalho são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
 
 ## Como trabalhar aqui
 
 - Fale em português do Brasil, de forma simples e direta. Diga o que é fato e o que é hipótese.
-- Tome a iniciativa nas decisões de estratégia, com base em dados. Use sempre casos de sucesso para analisar.
-- Decisão nova do usuário: registre aqui, com a data e as palavras dele, e atualize o `docs/PROXIMA_SESSAO.md`. Faça commit e push na `main`.
-- Material temporário (vídeos baixados, quadros, áudio) fica no scratchpad. Vídeo não vai para o git.
-- Antes de gastar crédito de serviço pago, mostre o custo e espere o ok.
-- Não copie história, fala nem personagem de outro canal ou de filme. Avise antes de qualquer risco de direitos autorais ou de conteúdo reutilizado.
-- Nunca salve chave de API no repositório.
+- Tome a iniciativa nas decisões de estratégia, com base em dados. "Use sempre casos de sucesso para analisar".
+- Decisão nova do usuário: registre aqui (só a versão final, com a data e as palavras dele) e atualize o `docs/PROXIMA_SESSAO.md`. Faça commit e push na `main` na mesma hora. Para enviar: `git -c push.negotiate=true push -q origin main`. Nunca force push. Nada de pull request sem ele pedir.
+- Material temporário (vídeos baixados, quadros, clipes, renders) fica no scratchpad, que some com a sessão. Vídeo não vai para o git. Áudio pequeno e imagens podem ir.
+- O Claude não ouve áudio: confere só duração e volume. Quem julga voz e música é o usuário.
 
-## Decisões em vigor (04/12/2026, nas palavras do usuário)
+## O que precisa da aprovação do usuário
 
-- **O tema:** "Vídeos com histórias muito emotivas. Precisa despertar a sensibilidade do espectador e fazer ele se emocionar com o vídeo".
-- **O público:** "Todos podem assistir. Principalmente jovens e adultos". Em 04/12/2026 ele precisou: "O público jovem que eu falo é acima de 18 anos."
-- **O formato:** "Shorts de 1 a 2 minutos de duração".
-- **O tom:** "Narrativa envolvente e triste".
-- **Quem faz o quê:** "Você vai gerar os vídeos. As imagens será gerada com o gpt". O Claude escreve os prompts das imagens.
-- **O vídeo do canal Labs** é o tutorial do método, e não referência visual.
-- **O conteúdo se apoia em teoria validada e em casos de sucesso:** "Estude teorias e conhecimentos validados na indústria cinematográfico para criar histórias que emocionem o público" e "Use sempre casos de sucesso para analisar".
-- **O formato Shorts vem de vídeos virais:** "O roteiro bem feito não basta. Shorts são dinâmicos. Entenda o formato que vamos usar analisando vídeos virais e entendendo o porque eles viralizaram".
-- **O objetivo final, o mais importante:** "Criar enredos sensíveis e emotivos e adaptar ao formato acelerado e dinâmico que as pessoas estão acostumadas em apps de vídeos curtos como TikTok, shorts, kawai e Instagram".
-- **Cada enredo é único:** "O enredo será desenvolvido individualmente".
-- **A música:** "Vamos usar música livre ou criar a própria trilha sonora". Em 04/12/2026: "A musica complementa a cena. Ela se adapta e se intensifica de acordo com o momento e com o sentimento que precisa ser expresso" e "A música é muito importante. Encontre ou monte uma música de piano que atenda essa necessidade". As regras estão em `guias/guia-de-musica.md`; a trilha de cada vídeo é composta para os tempos do plano de cenas.
-- **A identidade visual é nossa:** "Vamos criar a identidade visual também". Os 5 vídeos do Drive "são parte da identidade visual" e foram desmontados em `referencias/biblioteca-visual.md`.
-- **No conteúdo, as referências são exemplo, e não limite:** "A identidade de conteúdo nao se prenda aos vídeos que te mandei. Use como exemplo, mas vá além."
-- **Antes de planejar a imagem de um vídeo, conferir a `referencias/biblioteca-visual.md`.** É a regra do método do Labs.
-- **O estilo de imagem** é o da gravação que o usuário mandou (a menina de gorro de lã com a vela): "A partir do estilo de imagem anexado desenvolva o prompt completo para que o gpt consiga imitar e recriar esse tipo de estilo". O prompt está em `guias/prompt-de-imagem.md`.
+- O texto de cada roteiro e o tema de cada vídeo.
+- As vozes, a música e o título de cada vídeo.
+- Gastar crédito de serviço pago (ElevenLabs, OpenArt): mostre o custo e espere o ok. Testes pequenos que ele pediu (uma amostra de voz, uma cena) podem ser feitos direto, dizendo o custo depois.
+- Quem publica no YouTube é o usuário.
+
+## Regras do projeto
+
+- Não copiar história, fala nem personagem de outro canal ou de filme. Motivo: direito autoral e risco de conteúdo reutilizado.
+- Nenhum risco de aviso de direitos autorais (strike). Avise antes de qualquer risco. Música: só livre ou nossa.
+- Não clonar voz de ninguém. Voz nova só por descrição (Voice Design do ElevenLabs) ou da biblioteca. O ElevenLabs bloqueia voz de criança por descrição: não contornar.
+- As imagens são geradas pelo usuário no ChatGPT; o Claude escreve os prompts. O Claude gera os vídeos.
+- Nunca salvar chave de API no repositório. As chaves ficam no ambiente da nuvem (o proxy injeta) e nos conectores ElevenLabs e OpenArt.
+
+## Decisões em vigor
+
+### O canal
+
+- **O tema:** "Vídeos com histórias muito emotivas. Precisa despertar a sensibilidade do espectador e fazer ele se emocionar com o vídeo". Motivo: é a proposta do canal.
+- **O público:** "Todos podem assistir. Principalmente jovens e adultos" e "O público jovem que eu falo é acima de 18 anos." Motivo: define o tom e o que pode aparecer.
+- **O formato:** "Shorts de 1 a 2 minutos de duração". **O tom:** "Narrativa envolvente e triste". **As falas:** "Falas em português".
+- **A frequência:** "Faça 2 videos por dia". O custo disso ainda não fecha (ver "A confirmar" no `docs/PROXIMA_SESSAO.md`).
+- **Cada enredo é único:** "O enredo será desenvolvido individualmente". Motivo: não há série nem personagem fixo obrigatório.
+- **O conteúdo se apoia em teoria validada e em casos de sucesso:** "Estude teorias e conhecimentos validados na indústria cinematográfico para criar histórias que emocionem o público". Está em `guias/manual-de-roteiro.md`.
+- **O formato vem de vídeos virais:** "O roteiro bem feito não basta. Shorts são dinâmicos. Entenda o formato que vamos usar analisando vídeos virais e entendendo o porque eles viralizaram".
 - **O ritmo é um equilíbrio:** "Use o tempo de cena das referências que te mandei. Não troque o objetivo de construir a progressão emocional da história evidenciando as expressões e sentimentos pela dinâmica dos vídeos curtos. É um equilíbrio. Não gere cenas longas, demoradas que perca retenção e interesse no vídeo". Na prática: cenas de 1,5 a 3 s, e no máximo 4 s no clímax.
-- **A frequência:** "Faça 2 videos por dia".
-- **As falas:** "Falas em português".
-- **Dois estilos de vídeo, com o mesmo conteúdo:** "Vamos criar dois estilos de vídeos. Primeiro vamos concluir esse que já está em execução. Os dois estilos vão ter a mesma identidade de conteúdo. O que vai mudar é a identidade visual. Velocidade de cenas, estilo de imagens, velocidade da fala e outros."
-  - **Estilo 1:** "baseado no que definimos analisando os vídeos do canal do drive, mudando o estilo de imagem". É o que os guias atuais descrevem, e vem primeiro.
-  - **Estilo 2:** os vídeos de https://www.instagram.com/catbabyai e https://www.tiktok.com/@dailysatisfyingai. "Eles são mais acelerados, estilo de imagens diferentes, mais cenas. Use o tutorial do labs para entender as características e criar um passo a passo que consiga replicar esse estilo 2". Está em `guias/estilo-2-passo-a-passo.md`.
-  - **No estilo 2, as personagens adultas têm corpo adulto e sensual, como nas referências:** "Quero que inclua o corpo adulto e sexualizado". Limites do Claude: só personagem claramente adulta; sempre vestida, sem nudez e sem cena de sexo; personagem criança nunca tem esse desenho. O canal é marcado como "não é conteúdo para crianças".
-  - **Mais referências do estilo 2 vêm pelo Drive:** "Vou adicionar vídeos no Drive como referência."
-- **O vídeo 1 (estilo 1) é "A avó que esqueceu", com a Lia:** o usuário escolheu entre 5 ideias ("Perfeito. Vamos fazer essa ideia") e fez a ficha da Lia no ChatGPT. O roteiro está em `roteiros/01-a-avo-que-esqueceu.md` e foi aprovado: "Texto aprovado. Fica no abraço". O plano de cenas está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
-- **O teste de animação é no OpenArt:** "Quero fazer o teste com a open art". O usuário gera as imagens das cenas no ChatGPT, com o arquivo `producao/01-a-avo-que-esqueceu/cenas-para-o-chatgpt.md`.
-- **O vídeo 1 sai em duas versões para o usuário escolher:** "Gere 2 videos. 1 misturando. 1 só no vivix. Depois decido qual vou usar". A mistura é o Kling 3.0 nas cenas de maior emoção e o Vivix W1 no resto. O usuário passou a conta do OpenArt para o plano Plus (saldo de 12.000 créditos em 04/12/2026).
-- **As vozes do vídeo 1:** a Lia é a opção 1, "Graziella - Children's Narrator" (ID `iTvRNZPNPS0EiSgOCQG0`), sem as marcas de sussurro e um tom e meio mais aguda (ajuste feito no ffmpeg): "Lia - sem sopro um pouco mais fina". A avó está a escolher; o último pedido foi "Me dê mais 3 vozes para a avô. Vozes de uma mulher de 40 anos".
-- **A trilha tem o estilo da música de piano de "Up - Altas Aventuras":** "Utilize a música do piano de UP altas aventuras. Se tiver direitos ou não puder ser usada procure uma faixa extremamente semelhante". A música do filme ("Married Life", de Michael Giacchino, da Disney) tem direitos e não pode ser usada. Usamos o estilo (valsa lenta e nostálgica de piano) com melodia nossa. Nunca a melodia do filme.
-- **O roteiro de trabalho** são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
+- **A identidade visual é nossa:** "Vamos criar a identidade visual também". Os 5 vídeos do Drive "são parte da identidade visual" e estão desmontados em `referencias/biblioteca-visual.md`. Antes de planejar a imagem de um vídeo, confira esse arquivo (regra do método do Labs).
+- **No conteúdo, as referências são exemplo, e não limite:** "A identidade de conteúdo nao se prenda aos vídeos que te mandei. Use como exemplo, mas vá além."
+- **O vídeo do canal Labs** é o tutorial do método, e não referência visual. Está em `referencias/metodo-labs.md`.
+- **O estilo de imagem** é o da gravação que o usuário mandou (a menina de gorro de lã com a vela): "A partir do estilo de imagem anexado desenvolva o prompt completo para que o gpt consiga imitar e recriar esse tipo de estilo". O prompt, já testado, está em `guias/prompt-de-imagem.md`.
+- **A música:** "Vamos usar música livre ou criar a própria trilha sonora"; "A musica complementa a cena. Ela se adapta e se intensifica de acordo com o momento e com o sentimento que precisa ser expresso"; "A música é muito importante". As regras estão em `guias/guia-de-musica.md`. A trilha de cada vídeo é composta para os tempos do plano de cenas.
 
-## Arquivos
+### Dois estilos de vídeo
 
-- `guias/guia-visual.md`: o Guia Visual, versão 1, a aprovar.
-- `guias/prompt-de-imagem.md`: os 3 blocos de prompt para o ChatGPT, versão 1, a testar.
-- `guias/guia-de-musica.md`: os estudos sobre música e emoção e as regras da trilha, versão 1.
-- `guias/manual-de-roteiro.md`: o Manual de Roteiro, versão 1, a aprovar, com as fontes.
-- `roteiros/`: um arquivo por vídeo. `personagens/`: as fichas aprovadas (a Lia).
-- `referencias/biblioteca-visual.md`: as 5 referências plano a plano (personagens, cenários, expressões, cores, movimentos), com as folhas em `referencias/planos/`.
-- `guias/estilo-2-passo-a-passo.md`: o passo a passo do estilo 2, versão 1, a aprovar.
-- `referencias/estilo-2/analise.md`: as referências do estilo 2 desmontadas, com as folhas de quadros.
-- `referencias/metodo-labs.md`: os passos do tutorial e o que serve para nós.
-- `referencias/analise-das-referencias.md`: a primeira leitura dos 5 vídeos e como as histórias funcionam.
-- `docs/PROXIMA_SESSAO.md`: o estado e os próximos passos.
+- "Vamos criar dois estilos de vídeos. Primeiro vamos concluir esse que já está em execução. Os dois estilos vão ter a mesma identidade de conteúdo. O que vai mudar é a identidade visual. Velocidade de cenas, estilo de imagens, velocidade da fala e outros."
+- **Estilo 1:** "baseado no que definimos analisando os vídeos do canal do drive, mudando o estilo de imagem". É o dos guias atuais e vem primeiro.
+- **Estilo 2:** os vídeos de https://www.instagram.com/catbabyai e https://www.tiktok.com/@dailysatisfyingai. "Eles são mais acelerados, estilo de imagens diferentes, mais cenas. Use o tutorial do labs para entender as características e criar um passo a passo que consiga replicar esse estilo 2". Está em `guias/estilo-2-passo-a-passo.md`.
+  - "Quero que inclua o corpo adulto e sexualizado". Limites do Claude: só personagem claramente adulta; sempre vestida, sem nudez e sem cena de sexo; personagem criança nunca tem esse desenho. O canal é marcado como "não é conteúdo para crianças".
+  - "Vou adicionar vídeos no Drive como referência." Ainda não chegaram.
 
-## Ferramentas
+### Vídeo 1 (estilo 1): "A avó que esqueceu"
 
-- **Drive das referências:** https://drive.google.com/drive/folders/1nAUzwcaNmpPmGXldBFgIs0hD_GGxvymK
-- **Drive do tutorial do Labs:** https://drive.google.com/drive/folders/1D7QxYUUJIXXsNH1fe2TsE5Mcr_7ITZ_B
-  - Listar: `gdown.download_folder(url=..., skip_download=True)`.
-  - Baixar: `curl -L -o v.mp4 "https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t"`.
-- **Montar um vídeo:** `python3 ferramentas/montar.py producao/NN-nome SAIDA.mp4 [PASTA_DE_CLIPES ...]`. Sem clipes, faz o rascunho com as imagens paradas.
-- **Cortes e folhas de quadros:** os comandos de ffmpeg estão em `ferramentas/video/README.md` do repositório `arthurpernomian/Canal-Filosofico01`. Os programas de dados do YouTube estão em `ferramentas/youtube/` de lá.
-- **Transcrição grátis:** `faster-whisper`, modelo "small", a partir de um wav de 16 kHz.
-- **TikTok:** `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" URL_DO_PERFIL` lista os vídeos com as visualizações. O Instagram não funciona.
-- **YouTube:** um pedido por vez, com pausas.
-
-### Decisões de 04/12/2026, à noite (vídeo 1)
-
-- **A voz da avó é a opção 7, de 40 anos,** salva na biblioteca do ElevenLabs como "Avó Nena - Shorts animações" (ID `autEuMEb9Oq2IEFOibl0`), com as perguntas mais expressivas: "Avó 40 anos 7. Deixe mais expressiva nas perguntas".
-- **A trilha em valsa está aprovada:** "Trilha sonora aprovada".
+- **O tema e o texto estão aprovados:** "Perfeito. Vamos fazer essa ideia" e "Texto aprovado. Fica no abraço". Roteiro: `roteiros/01-a-avo-que-esqueceu.md`. Plano de 42 cenas, 87 s: `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
+- **As personagens:** a Lia (`personagens/lia.png`) e a avó Nena (`personagens/avo-nena.png`). As 42 imagens estão em `producao/01-a-avo-que-esqueceu/imagens/`.
+- **A animação é no OpenArt, só com o Vivix W1:** "Quero fazer o teste com a open art" e "Use o vídeo com só o vivix". Motivo: ele viu as duas versões (só Vivix e misturada com o Kling 3.0) e escolheu essa. Custo: 25 créditos por cena, 1.050 por vídeo.
 - **O vídeo não tem legendas:** "Tire as legendas". No `montar.py`, use `--sem-legenda`.
-- **O vídeo 1 usa só os clipes do Vivix:** "Use o vídeo com só o vivix".
-- **O vídeo abre com um título 3D, que aparece em cima da primeira cena, rapidamente:** "De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D. O estilo da fonte do título está na imagem que anexei acima". A fonte da imagem é alta, condensada e metálica; usamos a League Gothic (licença OFL, em `ferramentas/fontes/`) com `ferramentas/titulo.py`. O texto do título está a escolher.
+- **A trilha é a valsa de piano, aprovada:** "Trilha sonora aprovada". Veio do pedido "Utilize a música do piano de UP altas aventuras. Se tiver direitos ou não puder ser usada procure uma faixa extremamente semelhante". A música do filme ("Married Life", de Michael Giacchino, da Disney) tem direitos e não pode ser usada: usamos o estilo (valsa lenta e nostálgica) com melodia nossa, nunca a do filme. Programa: `producao/01-a-avo-que-esqueceu/trilha.py`. Cópia pronta: `trilha-valsa-aprovada.mp3`, na mesma pasta.
+- **A voz da Lia:** "Lia - sem sopro um pouco mais fina". É a "Graziella - Children's Narrator" (ID `iTvRNZPNPS0EiSgOCQG0`), no eleven_v4, sem marcas de sussurro, e 1,5 semitom mais aguda pelo ffmpeg.
+- **A voz da avó (último pedido, ainda não feito):** "Una a voz da avó mais jovem 4 com a expressividade colocada na voz avó 7 perguntas A e tire o aspecto soproso". Ou seja: a voz da opção 4 (prévia `9eVtHX279pVakuIIFTAI`, ainda não salva na biblioteca), com as marcas de expressão da tomada "avó 7 perguntas A", e sem sopro. Antes disso ele tinha escolhido a opção 7 ("Avó 40 anos 7. Deixe mais expressiva nas perguntas"), que está salva na biblioteca como "Avó Nena - Shorts animações" (`autEuMEb9Oq2IEFOibl0`).
+- **O título é "A dor do alzheimer", dentro da cena:** "Faça o título como se ele estivesse dentro da cena. Entre a avó e a neta. Faça ele transparente. O estilo é o mesmo da foto anexada. O título é: A dor do alzheimer". A foto é `producao/01-a-avo-que-esqueceu/titulo/referencia-estilo-do-titulo.png` (letras largas, pesadas, borradas, com rastro azul para baixo, atrás do personagem). O pedido anterior era um título 3D que aparece rapidamente em cima da primeira cena ("De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D"); o "rapidamente" continua valendo, e o "3D" está a confirmar.
+
+## Arquivos importantes
+
+- `docs/PROXIMA_SESSAO.md`: o estado exato, os próximos passos, as ferramentas com IDs e o que falta confirmar.
+- `guias/`: `guia-visual.md` (v1, a aprovar), `prompt-de-imagem.md` (v1.1, testado), `manual-de-roteiro.md` (v1, a aprovar), `guia-de-musica.md` (v1), `estilo-2-passo-a-passo.md` (v1, a aprovar).
+- `referencias/`: `biblioteca-visual.md` e `planos/` (as 5 referências plano a plano), `analise-das-referencias.md`, `metodo-labs.md`, `estilo-2/analise.md`.
+- `roteiros/`: um arquivo por vídeo. `personagens/`: as fichas aprovadas.
+- `producao/01-a-avo-que-esqueceu/`: tudo do vídeo 1.
+  - `plano-de-cenas.md` (tempos, falas, movimento e prompt de cada imagem) e `cenas-para-o-chatgpt.md` (o arquivo único para colar no ChatGPT).
+  - `imagens/` (as 42 cenas), `clipes-openart.txt` (o ID de cada clipe no OpenArt, para baixar de novo).
+  - `trilha.py` (a valsa), `trilha_v1.py` (a primeira versão, descartada), `trilha-valsa-aprovada.mp3`.
+  - `vozes/` (as amostras que valem) e `titulo/` (as referências e os testes do título).
+- `ferramentas/`: `montar.py` (monta o vídeo), `titulo.py` (título 3D antigo), `titulo_na_cena.py` (título dentro da cena, pela metade), `fontes/` (League Gothic e Unbounded, licença OFL).
+
+## Como executar
+
+- **Montar o vídeo sem som:** `python3 ferramentas/montar.py producao/01-a-avo-que-esqueceu SAIDA.mp4 PASTA_DOS_CLIPES --sem-legenda`. Os clipes se chamam `cena-NN.mp4`. Sem clipes, usa as imagens paradas.
+- **Gerar a trilha:** `pip install mido`, `apt-get update && apt-get install -y fluidsynth fluid-soundfont-gm` e `python3 producao/01-a-avo-que-esqueceu/trilha.py SAIDA.wav`.
+- **Baixar os clipes de novo:** `openart_creation_get` com cada ID do `clipes-openart.txt`, e `curl` na URL do vídeo.
+- **Baixar do Google Drive:** `curl -L -o v.mp4 "https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t"`. Listar uma pasta: `gdown.download_folder(url=..., skip_download=True)`.
+- **Drive das referências:** https://drive.google.com/drive/folders/1nAUzwcaNmpPmGXldBFgIs0hD_GGxvymK. **Drive do tutorial do Labs:** https://drive.google.com/drive/folders/1D7QxYUUJIXXsNH1fe2TsE5Mcr_7ITZ_B.
+- **TikTok:** `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" URL_DO_PERFIL`. O Instagram não abre daqui. YouTube: um pedido por vez, com pausas.
+- **Transcrição grátis:** `faster-whisper`, modelo "small", a partir de um wav de 16 kHz.
+- **Sessão nova:** o repositório é o `Canal-Shorts-Animacoes-Realistas`. Se a sessão abrir no `Canal-Filosofico01`, adicione este com `add_repo` e clone.
+
+## Onde paramos
+
+- O vídeo 1 está montado só com o Vivix, sem legendas e com a valsa aprovada (87 s), mas **sem voz** e **sem o título final**.
+- O título "A dor do alzheimer" dentro da cena está pela metade: o primeiro teste escondeu letras atrás da poltrona e não foi enviado.
+- Próximo passo: fazer a voz da avó como ele pediu (voz 4 + expressão da tomada A + sem sopro), terminar o título e, com o ok do custo, gravar as 10 falas e entregar o vídeo 1 completo.
+- Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.
