@@ -23,8 +23,8 @@ Animação 3D com cara de cinema: personagens de olhos grandes e expressivos, pe
 - **Duração:** de 60 a 120 s.
 - **Cena:** de 2 a 3 s na maior parte do vídeo, perto de 21 cortes por minuto. Lembrança e ação aceleram para 1 s por cena; nunca um vídeo inteiro nesse passo.
 - **Abertura:** o conflito na tela no primeiro segundo, e o primeiro corte até 2,5 s.
-- **Clímax:** as cenas ficam mais longas, de 5 a 10 s. É o único momento em que o vídeo respira.
-- **Num vídeo de 90 s:** de 30 a 36 cenas.
+- **Clímax:** as cenas chegam a 4 s, no máximo. Nas referências elas vão a 8 s, mas o usuário decidiu não ter cena longa. A emoção vem da troca de expressão dentro da cena, e não da duração.
+- **Num vídeo de 90 s:** de 35 a 45 cenas.
 
 ## 3. Enquadramento no vertical
 
@@ -68,6 +68,8 @@ Nada de zoom rápido, tremor, tela dividida ou efeito de transição de aplicati
 
 ## 7. Prompt-base das imagens (para o ChatGPT)
 
+**Substituído em 04/12/2026 pelo `guias/prompt-de-imagem.md`,** que segue o estilo de imagem escolhido pelo usuário. O texto abaixo fica só como registro da primeira versão.
+
 O texto fixo, em inglês, com um espaço para a cena:
 
 ```
@@ -94,13 +96,13 @@ Original character designs. No text, no logos, no watermark.
 2. Depois de cada fala, mostre quem ouviu.
 3. Troque a paleta quando a emoção trocar.
 4. Dê ao vídeo um objeto que volta no fim.
-5. Segure a cena do clímax por 5 s ou mais.
+5. No clímax, chegue a 4 s por cena e deixe a expressão mudar dentro dela.
 6. Termine num abraço ou num toque.
 
 **Não faça**
 
 1. Personagem, cenário ou logo que lembre um filme conhecido.
-2. Cena de mais de 4 s fora do clímax.
+2. Cena de mais de 3 s fora do clímax, ou de mais de 4 s em qualquer ponto.
 3. Dois personagens lado a lado em plano aberto, pequenos na tela.
 4. Texto ou legenda na zona dos botões.
 5. Mais de 2 fusões por vídeo.
@@ -110,4 +112,3 @@ Original character designs. No text, no logos, no watermark.
 
 - Se o canal fica só no 3D de cinema ou também usa o fotorrealista do vídeo 3 (a toupeira). Misturar os dois enfraquece a identidade. **Recomendação:** um estilo só, o 3D.
 - Qual ferramenta anima as imagens. As imagens vêm do ChatGPT; o movimento precisa de um gerador de vídeo, que gasta crédito.
-- Se as falas ficam em inglês com legenda, como nas referências, ou em português.

@@ -32,11 +32,16 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - **A identidade visual é nossa:** "Vamos criar a identidade visual também". Os 5 vídeos do Drive "são parte da identidade visual" e foram desmontados em `referencias/biblioteca-visual.md`.
 - **No conteúdo, as referências são exemplo, e não limite:** "A identidade de conteúdo nao se prenda aos vídeos que te mandei. Use como exemplo, mas vá além."
 - **Antes de planejar a imagem de um vídeo, conferir a `referencias/biblioteca-visual.md`.** É a regra do método do Labs.
+- **O estilo de imagem** é o da gravação que o usuário mandou (a menina de gorro de lã com a vela): "A partir do estilo de imagem anexado desenvolva o prompt completo para que o gpt consiga imitar e recriar esse tipo de estilo". O prompt está em `guias/prompt-de-imagem.md`.
+- **O ritmo é um equilíbrio:** "Use o tempo de cena das referências que te mandei. Não troque o objetivo de construir a progressão emocional da história evidenciando as expressões e sentimentos pela dinâmica dos vídeos curtos. É um equilíbrio. Não gere cenas longas, demoradas que perca retenção e interesse no vídeo". Na prática: cenas de 1,5 a 3 s, e no máximo 4 s no clímax.
+- **A frequência:** "Faça 2 videos por dia".
+- **As falas:** "Falas em português".
 - **O roteiro de trabalho** são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
 
 ## Arquivos
 
 - `guias/guia-visual.md`: o Guia Visual, versão 1, a aprovar.
+- `guias/prompt-de-imagem.md`: os 3 blocos de prompt para o ChatGPT, versão 1, a testar.
 - `guias/manual-de-roteiro.md`: o Manual de Roteiro, versão 1, a aprovar, com as fontes.
 - `referencias/biblioteca-visual.md`: as 5 referências plano a plano (personagens, cenários, expressões, cores, movimentos), com as folhas em `referencias/planos/`.
 - `referencias/metodo-labs.md`: os passos do tutorial e o que serve para nós.

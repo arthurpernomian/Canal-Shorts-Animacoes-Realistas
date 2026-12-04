@@ -19,6 +19,7 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 ## Próximos passos
 
+1. **[Você]** Testar o `guias/prompt-de-imagem.md` no ChatGPT e mandar as imagens, para ajustar o prompt.
 1. **[Você]** Ler o Guia Visual e o Manual de Roteiro e dizer o que muda.
 3. **[Você]** Dizer de que canais vieram as 5 referências, ou mandar links de Shorts que estouraram.
 4. **[Claude]** Comparar os Shorts que estouraram com os que não, canal por canal, e ajustar o manual.
@@ -27,12 +28,12 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 ## A confirmar
 
-1. **As falas:** em português, ou em inglês com legenda, como nas referências?
 2. **O estilo:** só o 3D de cinema, ou também o fotorrealista da toupeira? A recomendação é um só.
 3. **Os personagens:** as referências usam a Morte e o filho dela, que já existem em outros canais. A recomendação é criar os nossos.
 4. **Quem anima as imagens:** as imagens vêm do ChatGPT, mas o movimento precisa de um gerador de vídeo, que gasta crédito. Qual, e com que limite por vídeo?
 5. **As vozes:** ElevenLabs? A música já está decidida: livre ou trilha própria.
 6. **O nome do canal.**
+7. **2 vídeos por dia:** são de 70 a 90 imagens e o mesmo número de cenas animadas por dia. Falta saber o custo em crédito do gerador de vídeo, para ver se cabe.
 
 ## O que foi tentado e não deu
 

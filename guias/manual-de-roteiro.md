@@ -84,7 +84,8 @@
 
 - **Para 60 s:** os mesmos 6 blocos, com o aperto e a escolha pela metade.
 - **Falas:** de 30 a 110 palavras no vídeo inteiro, como nas referências.
-- **Cenas:** de 30 a 36 num vídeo de 90 s (ver o Guia Visual).
+- **Cenas:** de 35 a 45 num vídeo de 90 s, de 1,5 a 3 s cada, e no máximo 4 s no clímax (ver o Guia Visual).
+- **Falas em português.**
 
 ## 5. Regras de escrita
 
@@ -94,7 +95,7 @@
 4. O que a imagem mostra, a fala não repete.
 5. A frase-tese do fim é opcional, tem até 15 palavras e não explica a história: amplia.
 6. Nomes simples, lugares comuns, nada que precise de explicação.
-7. O roteiro é escrito em português. Se as falas forem dubladas em outra língua, a tradução vem depois.
+7. O roteiro e as falas são em português.
 
 ## 6. O que nunca fazer
 
