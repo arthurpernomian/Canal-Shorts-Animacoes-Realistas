@@ -23,6 +23,8 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 **Vídeo 1 (estilo 1), "A avó que esqueceu":** a ficha da Lia está pronta (`personagens/lia.png`) e o prompt de imagem funcionou no ChatGPT. O roteiro foi aprovado, com o fim no abraço. O plano de cenas (42 cenas, 87 s, com a ficha da avó e o prompt de cada imagem) está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`. A ficha da avó e 3 cenas de teste foram geradas em 04/12/2026: o estilo funcionou; as cenas 1 e 35 precisam ser refeitas (ver a seção 5 do plano). Agora: o usuário refaz as duas e gera as outras 39; falta decidir o gerador de vídeo (com o custo), as vozes e a música.
 
+**04/12/2026, à noite:** o usuário gerou as 42 imagens (em `producao/01-a-avo-que-esqueceu/imagens/`, conferidas) e pediu as duas versões do vídeo. A animação das cenas está rodando no OpenArt; os clipes ficam no scratchpad e não vão para o git. Faltam: as vozes, a música e a legenda definitiva.
+
 ## Próximos passos
 
 1. **[Você]** Testar o `guias/prompt-de-imagem.md` no ChatGPT e mandar as imagens, para ajustar o prompt.

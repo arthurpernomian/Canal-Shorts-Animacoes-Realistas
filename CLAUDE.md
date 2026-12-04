@@ -43,6 +43,7 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
   - **Mais referências do estilo 2 vêm pelo Drive:** "Vou adicionar vídeos no Drive como referência."
 - **O vídeo 1 (estilo 1) é "A avó que esqueceu", com a Lia:** o usuário escolheu entre 5 ideias ("Perfeito. Vamos fazer essa ideia") e fez a ficha da Lia no ChatGPT. O roteiro está em `roteiros/01-a-avo-que-esqueceu.md` e foi aprovado: "Texto aprovado. Fica no abraço". O plano de cenas está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
 - **O teste de animação é no OpenArt:** "Quero fazer o teste com a open art". O usuário gera as imagens das cenas no ChatGPT, com o arquivo `producao/01-a-avo-que-esqueceu/cenas-para-o-chatgpt.md`.
+- **O vídeo 1 sai em duas versões para o usuário escolher:** "Gere 2 videos. 1 misturando. 1 só no vivix. Depois decido qual vou usar". A mistura é o Kling 3.0 nas cenas de maior emoção e o Vivix W1 no resto. O usuário passou a conta do OpenArt para o plano Plus (saldo de 12.000 créditos em 04/12/2026).
 - **O roteiro de trabalho** são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
 
 ## Arquivos
@@ -64,6 +65,7 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
 - **Drive do tutorial do Labs:** https://drive.google.com/drive/folders/1D7QxYUUJIXXsNH1fe2TsE5Mcr_7ITZ_B
   - Listar: `gdown.download_folder(url=..., skip_download=True)`.
   - Baixar: `curl -L -o v.mp4 "https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t"`.
+- **Montar um vídeo:** `python3 ferramentas/montar.py producao/NN-nome SAIDA.mp4 [PASTA_DE_CLIPES ...]`. Sem clipes, faz o rascunho com as imagens paradas.
 - **Cortes e folhas de quadros:** os comandos de ffmpeg estão em `ferramentas/video/README.md` do repositório `arthurpernomian/Canal-Filosofico01`. Os programas de dados do YouTube estão em `ferramentas/youtube/` de lá.
 - **Transcrição grátis:** `faster-whisper`, modelo "small", a partir de um wav de 16 kHz.
 - **TikTok:** `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" URL_DO_PERFIL` lista os vídeos com as visualizações. O Instagram não funciona.
