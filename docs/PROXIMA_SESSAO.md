@@ -21,7 +21,7 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 
 **Decisão de 04/12/2026 sobre o estilo 2:** o público é acima de 18 anos, e as personagens adultas têm corpo adulto e sensual, como nas referências. Os limites estão no `CLAUDE.md`.
 
-**Vídeo 1 (estilo 1), "A avó que esqueceu":** a ficha da Lia está pronta (`personagens/lia.png`) e o prompt de imagem funcionou no ChatGPT. O roteiro versão 1 espera a aprovação do usuário. Depois: a ficha da avó, o plano de cenas (1B) com o prompt de cada imagem, e a decisão do gerador de vídeo e das vozes.
+**Vídeo 1 (estilo 1), "A avó que esqueceu":** a ficha da Lia está pronta (`personagens/lia.png`) e o prompt de imagem funcionou no ChatGPT. O roteiro foi aprovado, com o fim no abraço. O plano de cenas (42 cenas, 87 s, com a ficha da avó e o prompt de cada imagem) está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`. Agora: o usuário gera a ficha da avó e as primeiras cenas no ChatGPT; falta decidir o gerador de vídeo (com o custo), as vozes e a música.
 
 ## Próximos passos
 

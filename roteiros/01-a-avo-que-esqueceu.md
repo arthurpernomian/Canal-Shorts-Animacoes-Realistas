@@ -1,6 +1,6 @@
 # Vídeo 1 (estilo 1): A avó que esqueceu
 
-> Roteiro versão 1, de 04/12/2026. **A aprovar pelo usuário** antes do plano de cenas.
+> Roteiro versão 1, de 04/12/2026. **Aprovado pelo usuário em 04/12/2026:** "Texto aprovado. Fica no abraço". O plano de cenas está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
 > Tema escolhido pelo usuário entre 5 ideias: "Perfeito. Vamos fazer essa ideia".
 > Personagem: Lia (`personagens/lia.png`). Falta a ficha da avó.
 
@@ -102,6 +102,5 @@ São 10 falas e perto de 50 palavras. Todas vão em legenda, para o vídeo funci
 
 ## Em aberto
 
-- **O fim:** esta versão termina no abraço. Uma opção mais triste é a avó esquecer de novo logo depois, e a Lia sorrir e continuar segurando a mão. Recomendo o abraço, porque o último plano quente é o que faz o vídeo ser compartilhado.
 - **A ficha da avó,** no ChatGPT.
 - **As vozes** da Lia e da avó.

@@ -41,7 +41,7 @@ Canal de Shorts no YouTube com histórias muito emotivas, em animação. A produ
   - **Estilo 2:** os vídeos de https://www.instagram.com/catbabyai e https://www.tiktok.com/@dailysatisfyingai. "Eles são mais acelerados, estilo de imagens diferentes, mais cenas. Use o tutorial do labs para entender as características e criar um passo a passo que consiga replicar esse estilo 2". Está em `guias/estilo-2-passo-a-passo.md`.
   - **No estilo 2, as personagens adultas têm corpo adulto e sensual, como nas referências:** "Quero que inclua o corpo adulto e sexualizado". Limites do Claude: só personagem claramente adulta; sempre vestida, sem nudez e sem cena de sexo; personagem criança nunca tem esse desenho. O canal é marcado como "não é conteúdo para crianças".
   - **Mais referências do estilo 2 vêm pelo Drive:** "Vou adicionar vídeos no Drive como referência."
-- **O vídeo 1 (estilo 1) é "A avó que esqueceu", com a Lia:** o usuário escolheu entre 5 ideias ("Perfeito. Vamos fazer essa ideia") e fez a ficha da Lia no ChatGPT. O roteiro está em `roteiros/01-a-avo-que-esqueceu.md`, a aprovar.
+- **O vídeo 1 (estilo 1) é "A avó que esqueceu", com a Lia:** o usuário escolheu entre 5 ideias ("Perfeito. Vamos fazer essa ideia") e fez a ficha da Lia no ChatGPT. O roteiro está em `roteiros/01-a-avo-que-esqueceu.md` e foi aprovado: "Texto aprovado. Fica no abraço". O plano de cenas está em `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
 - **O roteiro de trabalho** são os 4 prompts do documento https://claude.ai/artifact/Wwhd5JoPZGgcyhjUdzwcch: 1A Guia Visual, 1B plano de edição, 2A Manual de Roteiro, 2B roteiro de cada vídeo.
 
 ## Arquivos
