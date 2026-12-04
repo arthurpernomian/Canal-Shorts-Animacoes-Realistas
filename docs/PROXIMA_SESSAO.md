@@ -65,6 +65,13 @@ Dos 4 prompts do documento de trabalho, as duas bases (1A e 2A) têm uma versão
 - Avaliação do Claude, pelos quadros de meio em meio segundo; o usuário recebeu os dois vídeos e ainda não respondeu.
 - A imagem enviada ao OpenArt foi por `openart_upload_sign` + PUT. Projeto: Personal Project, sem pasta.
 
+## Vozes (04/12/2026, amostras enviadas; o usuário ainda não escolheu)
+
+- **Avó, criadas por descrição (Voice Design, ainda não salvas na biblioteca):** opção 1 `hvPciBjalR8bvY68xtQp`, opção 2 `2iPOz89IJCXULW4mfOAs`, opção 3 `AGMNWrMxxMARiTrjKHfv`. Para salvar a escolhida: `creative_save_designed_voice`. As prévias expiram; reler com `creative_get_voice_design_previews`.
+- **Lia, vozes da biblioteca (adultas de timbre jovem), no eleven_v4:** opção 1 Graziella `iTvRNZPNPS0EiSgOCQG0`; opção 2 Thais `5EtawPduB139avoMLQgH`; opção 3 Michelle `OB6x7EbXYlhG4DDTB1XU`.
+- **O ElevenLabs bloqueou a criação de uma voz de criança por descrição** (regra de segurança deles). Não contornar.
+- Custo: 222 créditos do ElevenLabs por amostra da Lia (666 no total). O custo do Voice Design não foi informado.
+
 ## O que foi tentado e não deu
 
 - **Achar os Shorts do nicho pela busca do YouTube:** a busca devolveu curtas de animação de vários minutos e canais de quadrinhos dublados. A aba de Shorts de um canal funciona bem (`yt-dlp --flat-playlist URL_DO_CANAL/shorts`), mas é preciso saber o canal.
