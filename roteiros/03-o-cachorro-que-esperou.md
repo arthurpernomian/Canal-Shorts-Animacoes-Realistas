@@ -18,8 +18,8 @@ O Theo e o Caramelo têm um ritual todo fim de tarde, **mas** o Theo adoece e n�
 
 ### 1. Introdução e choque (0 a 10,5 s) — decidido em 05/12/2026
 Plano a plano em `producao/e1-03-o-cachorro-que-esperou/abertura.md`.
-- **Introdução (0 a 3,5 s):** a cena mais forte: o Caramelo velho no portão, na garoa, com a corda gasta. O título "eu vou te esperar" grande e transparente no céu atrás dele, sumindo, e a voz da Lia dizendo o título. Close do olho dele.
-- **Transição pelo olho (3,5 a 4,5 s):** recuo rápido e a saída pelo olho do filhote (o efeito da referência que o usuário mandou).
+- **Introdução (0 a 3,5 s)** (trocada em 05/12/2026 a pedido do usuário: "Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção"): o Theo sem vida na cama do hospital, o Caramelo chorando, cutucando a mão dele com o focinho. O título "vou te esperar" grande e transparente na parede acima deles, sumindo, na voz do Lucas. Close do olho do Caramelo cheio de lágrimas.
+- **Transição pelo olho (3,5 a 4,5 s):** do olho do Caramelo chorando, recuo rápido e a saída pelo olho do filhote (o efeito da referência que o usuário mandou).
 - **O começo de verdade (4,5 a 10,5 s):** em primeira pessoa, o Theo abre a caixa e o filhote pula no peito dele; a câmera se afasta e mostra a sala: o Theo no chão, rindo, o filhote lambendo o rosto dele.
 - Isso substitui as opções A e B.
 
@@ -62,7 +62,7 @@ A escolha dele é continuar esperando, todo dia, contra tudo:
 ## Cuidados
 
 - **Parecido com Hachiko:** "o cachorro que espera o dono que morreu" é a história real do Hachiko, e há um filme sobre ela (com direitos). Não copiamos nada dela: nada de estação, professor, raça akita ou cenas do filme. O nosso tem o portão, a corda, o assobio, o câncer e o menino. É um arquétipo; o enredo é nosso.
-- **Morte de criança** (Manual, "O que nunca fazer", 7: "como recurso fácil"): a morte do Theo não aparece; vale pelo que ela causa no cachorro, e o fim devolve o menino.
+- **Morte de criança** (Manual, "O que nunca fazer", 7: "como recurso fácil"): no corpo da história a morte do Theo não aparece; vale pelo que ela causa no cachorro, e o fim devolve o menino. A exceção é a introdução, pedida pelo usuário (05/12/2026): o Theo imóvel, de olhos fechados, sem nada gráfico; o foco é o cachorro. É um gancho: na história, quem volta do hospital é só a mãe.
 
 ## A nota pela ficha do manual (do autor)
 

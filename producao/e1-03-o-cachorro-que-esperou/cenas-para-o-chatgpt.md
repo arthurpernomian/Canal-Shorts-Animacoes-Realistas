@@ -9,7 +9,7 @@
 3. Cole uma cena por vez, na ordem, anexando as fichas citadas. Salve com o número: cena-01.jpg, cena-02.jpg...
 4. Confira: 9:16, sem bordas escuras, rostos iguais às fichas, sem texto, a idade certa do Caramelo (ver `plano-de-cenas.md`, parte 1).
 5. Se o estilo começar a mudar, abra outra conversa, repita os passos 1 e 2 e continue de onde parou.
-6. Cenas que precisam de atenção: 1 (metade de cima vazia, para o título), 2 e 3 (o olho bem no centro, para a transição), 22, 26, 27 e 28 (o mesmo enquadramento do portão).
+6. Cenas que precisam de atenção: 1 (metade de cima vazia, para o título; se o ChatGPT recusar, tire a linha do monitor e o "as if asleep" fica), 2 e 3 (o olho bem no centro, para a transição), 22, 26, 27 e 28 (o mesmo enquadramento do portão).
 
 ## PASSO 1, estilo A (stop motion de boneco)
 
@@ -142,21 +142,21 @@ tender. Same lighting on all views. No text.
 ## PASSO 3: as cenas
 
 ```
-Scene 1. Use the attached character sheet(s) of Caramelo.
-WHO AND WHAT: very old Caramelo (white-grey muzzle and eyebrows, slightly cloudy eyes) lies alone in front of the closed gate, the worn faded blue-and-white rope toy between his front paws, looking through the bars at the empty street.
-EMOTION: tired, patient hope, eyes wet.
-WHERE: the low dark-green metal bar gate in a short white wall, in front of a simple house with pale yellow walls and a small grass front yard; dusk, light drizzle, wet ground, a few dry leaves.
-LIGHT: grey-blue rainy daylight, a faint warm glow from the house window / dark teal
-SHOT: medium shot from a low camera behind him at a slight angle; the dog in the LOWER HALF of the frame, the upper half an open empty dusk sky above the gate (space for a title added later).
-OBJECT: the worn rope toy.
+Scene 1. Use the attached character sheets of Theo (sick version) and Caramelo (young adult).
+WHO AND WHAT: Theo lies completely still in a hospital bed, eyes closed, pale and peaceful as if asleep, grey wool beanie, light-blue pajamas; one small hand lies open at the edge of the bed. Young adult Caramelo stands beside the bed with his front paws on the mattress and presses his nose into Theo's open palm, eyes full of tears, ears down.
+EMOTION: Caramelo heartbroken, pleading for a caress that does not come.
+WHERE: the simple hospital room, a soft blanket, a heart monitor beside the bed showing only a flat line (no numbers, no text).
+LIGHT: cold pale blue dawn light from the window, the faint green glow of the monitor / pale blue and grey
+SHOT: medium shot from the side at bed height; Theo and the dog in the LOWER HALF of the frame, the upper half the plain empty hospital wall and window (space for a title added later).
+OBJECT: Theo's open hand and the dog's nose.
 ```
 
 ```
-Scene 2. Use the attached character sheet(s) of Caramelo.
-WHO AND WHAT: extreme close-up of ONE eye of very old Caramelo, slightly cloudy and wet, white-grey eyebrow hairs, raindrops on the fur.
-EMOTION: tired, about to hear something.
-WHERE: the same gate in the drizzle, blurred.
-LIGHT: grey-blue rainy daylight, a faint warm glow from the house window / dark teal
+Scene 2. Use the attached character sheet of Caramelo (young adult).
+WHO AND WHAT: extreme close-up of ONE eye of young adult Caramelo, full of tears, one tear running down the golden fur.
+EMOTION: deep grief.
+WHERE: the hospital room, blurred.
+LIGHT: cold pale blue dawn light from the window, the faint green glow of the monitor / pale blue and grey
 SHOT: extreme close-up of the eye, the pupil exactly in the center of the frame.
 ```
 

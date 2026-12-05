@@ -1,6 +1,7 @@
-# O cachorro que esperou: plano de cenas (versão 1, a aprovar)
+# O cachorro que esperou: plano de cenas (versão 1.1, aprovada)
 
-> De 05/12/2026. Base da história aprovada ("Aprovo as bases"); abertura pedida pelo usuário (`abertura.md`). Título: "vou te esperar" (05/12/2026).
+> De 05/12/2026. **Aprovado** ("sim", 05/12/2026). Introdução trocada pela cena do hospital (pedido do usuário, 05/12/2026: "Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção").
+> Base da história aprovada ("Aprovo as bases"); abertura pedida pelo usuário (`abertura.md`). Título: "vou te esperar" (05/12/2026).
 > São 44 cenas em 87 s, mais 3 s do último quadro parado (90 s). Cena de 1 a 3 s; no clímax, até 4 s.
 > Imagens: o usuário gera no ChatGPT com `cenas-para-o-chatgpt.md`. Animação: OpenArt, Vivix W1, com `prompts-de-movimento-openart.txt`.
 > A transição pelo olho (`ferramentas/transicao_olho.py`) junta o fim da cena 2 com o começo da cena 3.
@@ -8,7 +9,7 @@
 ## 1. Personagens, objetos e lugares (iguais em todas as cenas)
 
 - **Theo:** 8 anos, pele morena clara, cabelo castanho-escuro ondulado e bagunçado, olhos castanhos, um vãozinho entre os dentes da frente; moletom amarelo-mostarda com capuz e um punho desfiado, bermuda azul-marinho, tênis vermelho gasto. No hospital: gorro de lã cinza, sem cabelo, pálido, pijama azul-claro. No céu: saudável, com cabelo, a roupa de sempre.
-- **Caramelo:** golden retriever, coleira verde-escura com plaquinha redonda de latão. Filhote (cenas 3 a 10), adulto (11 a 30), envelhecendo (31 a 33), muito velho, focinho e sobrancelhas brancos, olhos um pouco embaçados (1, 2, 34 a 39), jovem de novo no céu (40 a 44).
+- **Caramelo:** golden retriever, coleira verde-escura com plaquinha redonda de latão. Filhote (cenas 3 a 10), adulto (1, 2 e 11 a 30), envelhecendo (31 a 33), muito velho, focinho e sobrancelhas brancos, olhos um pouco embaçados (34 a 39), jovem de novo no céu (40 a 44).
 - **A mãe:** uns 35 anos, pele morena, cabelo cacheado escuro preso num coque, camisa jeans.
 - **A corda:** brinquedo de cabo de guerra, corda de nó azul e branca. Nova no começo, cada vez mais gasta e desbotada.
 - **O portão:** portão baixo de metal verde-escuro, de grades, num muro branco baixo, na frente de uma casa simples de parede amarelo-clara, com um quintalzinho de grama na frente.
@@ -18,8 +19,8 @@
 
 | # | Tempo | Bloco | Fala (sem legenda) | Movimento, para o gerador de vídeo |
 |---|---|---|---|---|
-| 1 | 0–2,5 | Introdução | NARRAÇÃO: Vou te esperar. | O Caramelo velho respira devagar na garoa, olhando a rua; a orelha mexe. Título no céu, sumindo. |
-| 2 | 2,5–3,75 | Introdução |  | Close do olho velho: pisca devagar e abre um pouco mais, como quem ouve um som conhecido. Recuo rápido no fim (transição). |
+| 1 | 0–2,5 | Introdução | TÍTULO (voz do Lucas): Vou te esperar. | Hospital, ao amanhecer: o Theo imóvel na cama, de olhos fechados (já sem vida); o Caramelo adulto, com as patas na cama, cutuca a mão aberta dele com o focinho, chorando, pedindo carinho. Título na parede, sumindo. |
+| 2 | 2,5–3,75 | Introdução |  | Close do olho do Caramelo cheio de lágrimas: pisca devagar e uma lágrima escorre. Recuo rápido no fim (transição). |
 | 3 | 3,75–6,5 | Vínculo |  | Sai do olho do filhote (transição). Primeira pessoa: o filhote se mexe na caixa e olha para cima, abanando o rabo. |
 | 4 | 6,5–8 | Vínculo |  | Primeira pessoa: o filhote pula no peito, patas na câmera; a câmera cai para trás. |
 | 5 | 8–10,5 | Vínculo |  | A câmera se afasta e sobe: o Theo deitado no chão da sala, rindo, o filhote lambendo o rosto dele. |
@@ -67,7 +68,7 @@
 
 | Bloco | Cenas | Cor (linha LIGHT do prompt) | Música |
 |---|---|---|---|
-| Introdução | 1–2 | Azul da garoa, uma luz quente de poste no rosto | Piano baixo, em menor; a chuva |
+| Introdução | 1–2 | Azul-pálido do amanhecer no hospital, o brilho verde do monitor | O bipe contínuo do monitor (tom nosso, sintetizado) e piano baixo, em menor; o bipe corta na transição |
 | Transição | 2→3 | Luz dourada estourada | "Vush" e o tema em maior |
 | Vínculo | 3–14 | Amarelo e verde de sol; creme e amarelo dentro de casa | O tema alegre; as 3 notas do assobio |
 | Aperto | 15–24 | O dourado esfria; hospital azul-pálido com abajur quente | O tema em menor, cada vez mais ralo; silêncio na cena 24 |
@@ -79,5 +80,5 @@
 
 - Falas: 4, 15 palavras. Sem narrador; só o título é narrado (pedido do usuário).
 - Sem legendas (canal inteiro).
-- A palavra do tema nos primeiros segundos: o título "vou te esperar" na cena 1 ("cãopanheiro fiel": ver "A confirmar").
+- A palavra do tema nos primeiros segundos: o título "vou te esperar" na cena 1 ("cãopanheiro fiel" vai na descrição e nas hashtags).
 - Nada da história do Hachiko (sem estação, sem raça akita) e nada da referência 1 do Drive (sem bola vermelha).

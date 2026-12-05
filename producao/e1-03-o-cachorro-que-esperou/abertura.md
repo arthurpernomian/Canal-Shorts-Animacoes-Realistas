@@ -1,6 +1,7 @@
 # O cachorro que esperou: a abertura (introdução + transição pelo olho + começo da história)
 
 > De 05/12/2026. Pedido do usuário: "faça uma introdução rápida com a cena mais impactante da história. Desperte a curiosidade do espectador. Use o efeito do Ratatoulle que eu adicionei para fazer a transição da introdução para o início da história. Depois o vídeo começa de verdade. Título que aparece bem grande e transparente na tela. Use o efeito como se ele estivesse dentro do vídeo. Use a cena mais impactante". "Título - eu vou te esperar. Faça a narração do título. Use a voz que definimos da Lia". E o começo: "Visão 1 pessoa abrindo a caixa e o filhote pulando no peito dele. Câmera se afasta pega a visão ampla da sala. O menino no chão e o filhote lambendo o rosto dele. O menino está rindo".
+> **Trocado em 05/12/2026:** a introdução agora é a cena do hospital ("Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção"). O título é "vou te esperar", na voz do Lucas. Numeração: I1, I2, 1, 2 e 3 aqui são as cenas 1 a 5 do `plano-de-cenas.md`.
 > A gravação de referência do efeito (trecho de filme, só para medir; nada dele entra no vídeo) não vai para o git: tem direitos.
 
 ## O efeito, medido (gravação de 6,95 s, 12 quadros por segundo)
@@ -13,27 +14,28 @@
 | 1,65 s | **Corte seco para um olho em close extremo:** o olho do mesmo personagem criança, quente, estourado de luz e borrado. |
 | 1,65 a 2,4 s | **A câmera sai do olho para trás**, rápida e desacelerando: olho, rosto, corpo, plano aberto (0,75 s). Luz dourada e estourada da lembrança. |
 
-A ideia: o velho olha, e entramos na lembrança pelo olho dele quando era jovem. No nosso vídeo: o Caramelo velho → o olho do Caramelo filhote → a sala do presente.
+A ideia: o velho olha, e entramos na lembrança pelo olho dele quando era jovem. No nosso vídeo: o olho do Caramelo chorando no hospital → o olho do Caramelo filhote → a sala, no dia em que o Theo ganha o filhote.
 Programa: `ferramentas/transicao_olho.py` (recuo de 0,25 s com borrão + saída do olho de 7x para 1x em 0,75 s, com luz dourada baixando). Testado em 05/12/2026 com imagens do vídeo 1, só para ver o movimento.
 
 ## A abertura, plano a plano (perto de 10 s)
 
 | # | Tempo | Imagem | O que acontece | Som |
 |---|---|---|---|---|
-| I1 | 0 a 2,5 s | O Caramelo velho deitado no portão, ao entardecer, na garoa, a corda gasta entre as patas, olhando a rua vazia | **O título "eu vou te esperar"** grande, branco e transparente, no céu atrás do portão (atrás do cachorro, sem tapar), sumindo até o fim do plano | A voz da Lia: "Eu vou te esperar." (0,3 a 1,8 s). Piano baixo, em menor, e a chuva |
-| I2 | 2,5 a 3,5 s | Close extremo do olho do Caramelo velho, embaçado e úmido | A orelha levanta, como se ouvisse alguém | Silêncio de música; só a chuva |
-| T | 3,5 a 4,5 s | (transição) | Recuo rápido do I2 → corte para o olho do filhote → a câmera sai do olho | Um "vush" e a música muda para maior |
+| I1 | 0 a 2,5 s | Hospital, ao amanhecer: o Theo imóvel na cama, de olhos fechados (já sem vida); o Caramelo adulto, com as patas na cama, encosta o focinho na mão aberta dele, chorando | **O título "vou te esperar"** grande, branco e transparente, na parede acima dos dois (sem tapar), sumindo até o fim do plano | A voz do Lucas: "Vou te esperar." O bipe contínuo do monitor (tom nosso) e piano baixo, em menor |
+| I2 | 2,5 a 3,5 s | Close extremo do olho do Caramelo, cheio de lágrimas | Ele pisca devagar e uma lágrima escorre | Só o bipe contínuo |
+| T | 3,5 a 4,5 s | (transição) | Recuo rápido do I2 → corte para o olho do filhote → a câmera sai do olho | O bipe corta seco; um "vush" e a música muda para maior |
 | 1 | 4,5 a 6,5 s | Primeira pessoa (os olhos do Theo): as mãos dele abrem a caixa de presente, o filhote olha para cima de dentro dela | É desta imagem que sai o olho da transição | Música alegre, leve |
 | 2 | 6,5 a 8 s | Primeira pessoa: o filhote pula no peito, patas na câmera, a língua para fora | Câmera balança, como quem cai para trás | Risada do Theo (fora da tela) |
 | 3 | 8 a 10,5 s | Plano aberto da sala: o Theo deitado no chão, rindo, o filhote lambendo o rosto dele, papel de presente rasgado, a caixa | **A câmera se afasta** (no prompt do Vivix) | Risada |
 
 Depois, o ritual (o assobio de 3 notas e o cabo de guerra), como na base aprovada (`roteiros/03-o-cachorro-que-esperou.md`).
 
-- **Por que essa cena na introdução:** é a imagem que resume a história e faz a pergunta "por que ele espera?" (curiosidade). O título diz quem fala (o cachorro) sem explicar o porquê.
-- **Ligação:** "Eu vou te esperar" é a resposta do cachorro ao "Me espera no portão. Eu volto." do Theo no hospital.
+- **Por que essa cena na introdução:** foi o pedido do usuário. É a imagem mais forte possível (perda e amor juntos no primeiro quadro) e faz a pergunta "o que aconteceu com eles?" (curiosidade). Na história, o Caramelo não está no hospital quando o Theo morre: é um gancho, como ele mesmo disse ("essa cena não vai existir nesse vídeo").
+- **Ligação:** "Vou te esperar" é a resposta do cachorro ao "Me espera no portão. Eu volto." do Theo no hospital. Depois da transição, o público vê o primeiro dia dos dois e já sabe como termina: cada cena feliz dói mais.
+- **O bipe:** tom contínuo nosso (onda simples, sintetizada), sem direitos. Fica baixo, debaixo da voz do título.
 - **O "vush":** som nosso (ruído filtrado), sem direitos.
 
-## A voz do título (gravada em 05/12/2026)
+## A voz do título (gravada em 05/12/2026; não usada: vale o Lucas)
 
 - Voz da Lia: "Graziella - Children's Narrator" (`iTvRNZPNPS0EiSgOCQG0`), `eleven_v4`, depois +1,5 semitom. Custo: 29 + 31 = 60 créditos.
 - **A:** `[clear voice, tender, sincere, a soft promise] Eu vou te esperar.` → `vozes/titulo-A-fina-sem-tosse.mp3` (1,49 s).
@@ -58,26 +60,21 @@ Pedido do usuário: "Me de outras vozes. Vozes de narrador/a que fazem introduç
 ## Os prompts das 6 imagens da abertura (Bloco 3, depois do Bloco 1 do estilo escolhido)
 
 ```
-Scene I1. Use the attached character sheet of Caramelo.
-WHO AND WHAT: very old Caramelo, the golden retriever, lies alone in front of
-a closed low metal garden gate, the worn faded blue-and-white rope toy between
-his front paws, looking through the bars at the empty street.
-EMOTION: tired, patient hope, eyes wet.
-WHERE: the yard of a simple Brazilian house, dusk, light drizzle, wet ground,
-a few dry leaves.
-LIGHT: last warm streetlight glow on his face / deep blue rainy dusk behind
-SHOT: medium shot from a low camera behind him at a slight angle; the dog
-sits in the LOWER HALF of the frame and the upper half is open, empty dusk
-sky above the gate (space for a title added later).
-OBJECT: the worn rope toy.
+Scene I1. Use the attached character sheets of Theo (sick version) and Caramelo (young adult).
+WHO AND WHAT: Theo lies completely still in a hospital bed, eyes closed, pale and peaceful as if asleep, grey wool beanie, light-blue pajamas; one small hand lies open at the edge of the bed. Young adult Caramelo stands beside the bed with his front paws on the mattress and presses his nose into Theo's open palm, eyes full of tears, ears down.
+EMOTION: Caramelo heartbroken, pleading for a caress that does not come.
+WHERE: the simple hospital room, a soft blanket, a heart monitor beside the bed showing only a flat line (no numbers, no text).
+LIGHT: cold pale blue dawn light from the window, the faint green glow of the monitor / pale blue and grey
+SHOT: medium shot from the side at bed height; Theo and the dog in the LOWER HALF of the frame, the upper half the plain empty hospital wall and window (space for a title added later).
+OBJECT: Theo's open hand and the dog's nose.
 ```
 
 ```
-Scene I2. Use the attached character sheet of Caramelo.
-WHO AND WHAT: extreme close-up of ONE eye of very old Caramelo, slightly
-cloudy, wet, white-grey eyebrow hairs, raindrops on the fur.
-EMOTION: tired, about to hear something.
-LIGHT: soft warm reflection in the eye / dark blue rainy surroundings
+Scene I2. Use the attached character sheet of Caramelo (young adult).
+WHO AND WHAT: extreme close-up of ONE eye of young adult Caramelo, full of tears, one tear running down the golden fur.
+EMOTION: deep grief.
+WHERE: the hospital room, blurred.
+LIGHT: cold pale blue dawn light from the window, the faint green glow of the monitor / pale blue and grey
 SHOT: extreme close-up of the eye, the pupil exactly in the center of the frame.
 ```
 
@@ -120,8 +117,10 @@ SHOT: wide shot from above at an angle, the two in the upper two thirds.
 
 ## O movimento no Vivix (prompts em inglês, 5 s, 720p, 9:16; 25 créditos cada)
 
-- **I1:** `The old dog breathes slowly, raindrops fall, his ears twitch once; very slow camera push-in. Keep the sky area empty.`
-- **I2:** `The old dog's eye blinks slowly, then opens a little wider as if hearing a familiar sound; the ear hair moves. Camera still.`
+As versões completas, por estilo (com o final "Keep characters..."), estão em `teste-de-estilos.md`.
+
+- **I1:** `The dog gently nudges the boy's open hand with his nose, again and again, whimpering, ears down, a tear sliding down his fur; the boy lies completely still and does not move at all. Camera: very slow push-in. Keep the upper part of the frame empty.`
+- **I2:** `The dog's tear-filled eye blinks slowly and a tear rolls down the fur; the eye stays in the center. Camera: static.`
 - **1:** `The puppy wiggles in the box and looks up excitedly, tail wagging. First-person view, slight handheld movement.`
 - **2:** `The puppy jumps onto the camera, paws reaching forward, tongue out; the camera falls backwards, playful handheld motion.`
 - **3:** `The camera pulls back and rises slowly to reveal the whole living room; the boy laughs, the puppy licks his face, tail wagging fast.`

@@ -117,7 +117,7 @@
 - `guias/` (lidos pelo usuário, "Nenhum ajuste", 05/12/2026): `guia-visual.md`, `prompt-de-imagem.md` (v1.1, o estilo do vídeo 1), `manual-de-roteiro.md`, `guia-de-musica.md`, `estilo-2-passo-a-passo.md`, `seo-tiktok.md` (aprovado).
 - `referencias/`: `biblioteca-visual.md` e `planos/` (as 5 referências plano a plano), `analise-das-referencias.md`, `metodo-labs.md`, `estilo-2/analise.md`.
 - `roteiros/`: um arquivo por vídeo. `personagens/`: as fichas aprovadas.
-- `producao/e1-03-o-cachorro-que-esperou/`: o vídeo em produção. `plano-de-cenas.md` (44 cenas, 87 s + 3 s parado), `cenas-para-o-chatgpt.md` (estilos A e B, fichas e as 44 cenas), `abertura.md` (introdução, transição, vozes do título), `teste-de-estilos.md`, `vozes/` (título: Lia A/B e `narradores/` com as 8 vozes).
+- `producao/e1-03-o-cachorro-que-esperou/`: o vídeo em produção. `plano-de-cenas.md` (44 cenas, 87 s + 3 s parado), `cenas-para-o-chatgpt.md` (estilos A e B, fichas e as 44 cenas), `abertura.md` (introdução, transição, vozes do título), `teste-de-estilos.md` (o teste de 10,5 s nos estilos A e B), `vozes/` (título: Lia A/B, `narradores/` com as 8 vozes e `theo-opcoes/`).
 - `ferramentas/transicao_olho.py`: a transição pelo olho (`python3 ferramentas/transicao_olho.py DE.jpg PARA.jpg X Y SAIDA.mp4 [--antes 1.0] [--depois 1.5]`; X Y = centro da pupila na imagem PARA).
 - `roteiros/02-o-cachorro-que-deu-a-vida.md` e `roteiros/03-o-cachorro-que-esperou.md`: as bases aprovadas.
 - `producao/01-a-avo-que-esqueceu/`: tudo do vídeo 1.
@@ -145,6 +145,6 @@
 
 - Vídeo 1 ("A avó que esqueceu") aprovado e entregue; quem publica é o usuário. SEO aprovado; o nome do canal é Studio_Sunn.
 - Em produção: "O cachorro que esperou". Prontos: a base aprovada, a abertura, a transição pelo olho, o plano de 44 cenas e os prompts do ChatGPT (`producao/e1-03-o-cachorro-que-esperou/`). O usuário vai gerar as imagens.
-- Novas decisões (05/12/2026): introdução com a cena do hospital, teste de 10 s em cada estilo (A e B) antes do vídeo inteiro, opções de voz de criança para o Theo.
+- Feito (05/12/2026): a introdução com a cena do hospital nos arquivos do vídeo; o teste de 10,5 s (cenas 1 a 5) em cada estilo, em `teste-de-estilos.md`; 6 opções de voz para o Theo em `vozes/theo-opcoes/`. Esperando: a voz do Theo, as imagens do teste e o ok para animar o teste (250 créditos).
 - Próximo passo: regravar o título "Vou te esperar." com a voz do Lucas (pedir o ok do custo, uns 30 créditos), escrever os prompts de movimento do OpenArt e o padrão de criação.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.

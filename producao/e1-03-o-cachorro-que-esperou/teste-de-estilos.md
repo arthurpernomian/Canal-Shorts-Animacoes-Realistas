@@ -1,4 +1,4 @@
-# O cachorro que esperou: teste de 2 estilos de imagem
+# O cachorro que esperou: teste de 2 estilos de imagem (10,5 s em cada)
 
 > De 05/12/2026. Pedido do usuário: "Vamos fazer a segunda história que eu inventei. Vou testar em 2 estilos de imagens novos. Um é do desenho estilo massinha stop Motion e o outro não sei definir qual é". As referências que ele mandou estão em `referencias/estilos-de-imagem-novos/`.
 > Base da história (aprovada em 05/12/2026): `roteiros/03-o-cachorro-que-esperou.md`. O cachorro é um golden retriever ("Quero que o cachorro seja um golden retriver").
@@ -20,11 +20,14 @@
 
 **O que não levamos das referências:** o corpo sensual de duas delas (o Theo é criança; nada disso entra) e a semelhança com pessoas reais. Só o jeito de desenhar e de iluminar.
 
-## Como fazer o teste no ChatGPT
+## O teste (versão 2, 05/12/2026)
 
-- **Uma conversa nova para cada estilo** (o Bloco 1 fixa o estilo da conversa).
-- Em cada conversa: o Bloco 1 do estilo, depois as 2 fichas (Theo e Caramelo) e as 2 cenas de teste, anexando as fichas nas cenas.
-- São 4 imagens por estilo, 8 no total. Mande as 8 aqui; eu confiro com o padrão (formato 9:16, rosto, expressão, luz) e comparo os dois.
+Pedido do usuário: "vou testar os dois. Não anime os dois vídeos na open art, gere o prompt para a criação de pelo menos 10 segundos de vídeo em cada um dos estilos."
+
+- **O trecho do teste são as cenas 1 a 5 do plano (0 a 10,5 s): a abertura de verdade.** Motivo: tem as duas cores do vídeo (o hospital azul e a sala dourada), o Theo doente e saudável, o Caramelo adulto e filhote, o close do olho e a transição. As imagens do estilo escolhido já servem para o vídeo final.
+- **No ChatGPT:** uma conversa nova para cada estilo (o Bloco 1 fixa o estilo da conversa). Em cada uma: o Bloco 1 do estilo, as 2 fichas (mais a versão do hospital do Theo) e as 5 cenas, anexando as fichas. São 8 imagens por estilo. Salve como `A-cena-01.jpg` ... `B-cena-05.jpg` e mande aqui; eu confiro cada uma.
+- **No OpenArt (Vivix W1):** os prompts de movimento de cada estilo estão no fim deste arquivo. 5 clipes por estilo, 25 créditos cada: **125 por estilo, 250 nos dois.** Só animo com o seu ok.
+- **O resto é nosso, sem crédito:** a transição pelo olho entre as cenas 2 e 3 (`ferramentas/transicao_olho.py`), o título "vou te esperar" na cena 1 e a montagem. A voz do título entra quando o Lucas regravar (uns 30 créditos do ElevenLabs, com o seu ok).
 
 ## Bloco 1A: estilo stop motion (colar uma vez, na conversa A)
 
@@ -127,6 +130,12 @@ pale and tired, relieved smile with closed eyes. Same lighting on all views.
 No text.
 ```
 
+Depois, na mesma conversa, a versão do hospital:
+
+```
+Same character sheet of Theo, now sick: no hair, a grey wool beanie, pale and thin, light-blue pajamas. Same face.
+```
+
 ## Ficha 2: o Caramelo, nas três idades (nas duas conversas)
 
 ```
@@ -142,39 +151,96 @@ ears up listening to a sound, sad waiting with chin on his paws,
 running happily. Same lighting on all views. No text.
 ```
 
-## Cena de teste 1: o ritual feliz
+## As 5 cenas do teste (iguais nos dois estilos)
+
+Cole uma por vez, anexando as fichas citadas. Na cena 1, se o ChatGPT recusar, tire a linha do monitor.
+
+### Cena 1: o hospital
 
 ```
-Test scene 1. Use the attached character sheets.
-WHO AND WHAT: Theo and young adult Caramelo play tug-of-war with the
-blue-and-white knotted rope; Theo is falling backwards on the grass, laughing.
-EMOTION: pure joy, both laughing.
-WHERE: the small backyard of a simple Brazilian house, late afternoon.
-LIGHT: bright golden afternoon sun, backlit / soft green and yellow, slightly overexposed
-SHOT: two characters in depth, Caramelo near the camera pulling the rope,
-Theo a little behind.
-OBJECT: the knotted rope, taut between them.
+Scene 1. Use the attached character sheets of Theo (sick version) and Caramelo (young adult).
+WHO AND WHAT: Theo lies completely still in a hospital bed, eyes closed, pale and peaceful as if asleep, grey wool beanie, light-blue pajamas; one small hand lies open at the edge of the bed. Young adult Caramelo stands beside the bed with his front paws on the mattress and presses his nose into Theo's open palm, eyes full of tears, ears down.
+EMOTION: Caramelo heartbroken, pleading for a caress that does not come.
+WHERE: the simple hospital room, a soft blanket, a heart monitor beside the bed showing only a flat line (no numbers, no text).
+LIGHT: cold pale blue dawn light from the window, the faint green glow of the monitor / pale blue and grey
+SHOT: medium shot from the side at bed height; Theo and the dog in the LOWER HALF of the frame, the upper half the plain empty hospital wall and window (space for a title added later).
+OBJECT: Theo's open hand and the dog's nose.
 ```
 
-## Cena de teste 2: a espera
+### Cena 2: o olho chorando
 
 ```
-Test scene 2. Use the attached character sheet of Caramelo.
-WHO AND WHAT: very old Caramelo lies alone in front of a closed low metal
-garden gate, the worn and faded rope toy between his front paws, looking at
-the empty street, ears slightly raised as if listening for someone.
-EMOTION: tired hope, eyes wet.
-WHERE: the same simple Brazilian house, the gate seen from inside the yard,
-dry leaves on the ground, at sunset.
-LIGHT: low warm sunset light on his face / long cool blue shadows behind
-SHOT: medium shot of the dog, low camera at his eye level.
-OBJECT: the worn rope toy.
+Scene 2. Use the attached character sheet of Caramelo (young adult).
+WHO AND WHAT: extreme close-up of ONE eye of young adult Caramelo, full of tears, one tear running down the golden fur.
+EMOTION: deep grief.
+WHERE: the hospital room, blurred.
+LIGHT: cold pale blue dawn light from the window, the faint green glow of the monitor / pale blue and grey
+SHOT: extreme close-up of the eye, the pupil exactly in the center of the frame.
 ```
 
-## Como vou comparar (o que conferir em cada imagem)
+### Cena 3: a caixa (primeira pessoa)
 
-- O formato (9:16, sem borda escura) e as zonas livres.
-- Se o Theo e o Caramelo ficam iguais entre a ficha e as cenas.
-- Se a emoção se lê nos olhos e nas sobrancelhas (é o que o gerador de vídeo vai animar).
-- Se a cor muda com a emoção (cena 1 dourada, cena 2 com sombra azul).
-- Se a imagem anima bem no Vivix: testar 1 cena de cada estilo custa 25 créditos do OpenArt cada (50 no total), só com o seu ok.
+```
+Scene 3. Use the attached character sheet(s) of Theo and Caramelo.
+WHO AND WHAT: first-person view looking down from Theo's eyes: his small hands hold open the lid of a big gift box; inside, the 10-week-old golden retriever puppy looks straight up at the camera.
+EMOTION: puppy curious and excited, eyes big and shiny.
+WHERE: living room of the simple house, daytime.
+LIGHT: bright warm morning light from a window / soft yellow and cream
+SHOT: first-person point of view from above; the puppy's face fills the middle of the frame, its RIGHT eye exactly in the center of the image, sharp.
+OBJECT: torn colorful gift paper and a red ribbon on the box.
+```
+
+### Cena 4: o pulo no peito
+
+```
+Scene 4. Use the attached character sheet(s) of Theo and Caramelo.
+WHO AND WHAT: first-person view from Theo's eyes as he falls backwards on the floor: the puppy jumps onto his chest, front paws reaching toward the camera, tongue out, ears flying.
+EMOTION: pure joy.
+WHERE: living room, daytime.
+LIGHT: bright warm morning light from a window / soft yellow and cream
+SHOT: first-person point of view, slightly tilted, the puppy very close.
+```
+
+### Cena 5: a sala
+
+```
+Scene 5. Use the attached character sheet(s) of Theo and Caramelo.
+WHO AND WHAT: Theo lies on his back on the living room floor laughing out loud, eyes squeezed shut, while the puppy stands on his chest licking his face.
+EMOTION: pure joy, laughter.
+WHERE: living room: torn gift paper, the open box, a simple sofa.
+LIGHT: bright warm morning light from a window / soft yellow and cream
+SHOT: wide shot from above at an angle, the two in the upper two thirds.
+```
+
+## Os prompts de movimento do OpenArt (Vivix W1, em inglês)
+
+Parâmetros: `{"duration": 5, "resolution": "720p", "aspectRatio": "9:16"}`, 25 créditos cada. A primeira frase muda com o estilo; o resto é igual. Formato: cena | prompt.
+
+### Estilo A (stop motion de boneco)
+
+```
+A-01 | Handcrafted stop-motion puppet animation: slightly stepped, frame-by-frame movement; fur and fabric stay tactile. The dog gently nudges the boy's open hand with his nose, again and again, whimpering, ears down, a tear sliding down his fur; the boy lies completely still and does not move at all. Camera: very slow push-in. Keep the upper part of the frame empty. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+A-02 | Handcrafted stop-motion puppet animation: slightly stepped, frame-by-frame movement; fur and fabric stay tactile. The dog's tear-filled eye blinks slowly and a tear rolls down the fur; the eye stays in the center of the frame. Camera: static. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+A-03 | Handcrafted stop-motion puppet animation: slightly stepped, frame-by-frame movement; fur and fabric stay tactile. The puppy wiggles in the gift box and looks up excitedly, tail wagging, its eyes staying in the center. Camera: first-person view, slight gentle handheld movement. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+A-04 | Handcrafted stop-motion puppet animation: slightly stepped, frame-by-frame movement; fur and fabric stay tactile. The puppy jumps up toward the camera, front paws reaching forward, tongue out, ears flying. Camera: first-person view falling backwards, playful handheld motion. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+A-05 | Handcrafted stop-motion puppet animation: slightly stepped, frame-by-frame movement; fur and fabric stay tactile. The boy laughs out loud with his eyes squeezed shut while the puppy licks his face, tail wagging fast. Camera: pulls back and rises slowly to reveal the whole living room. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+```
+
+### Estilo B (3D de desenho animado)
+
+```
+B-01 | Smooth 3D animated feature-film motion, soft and expressive. The dog gently nudges the boy's open hand with his nose, again and again, whimpering, ears down, a tear sliding down his fur; the boy lies completely still and does not move at all. Camera: very slow push-in. Keep the upper part of the frame empty. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+B-02 | Smooth 3D animated feature-film motion, soft and expressive. The dog's tear-filled eye blinks slowly and a tear rolls down the fur; the eye stays in the center of the frame. Camera: static. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+B-03 | Smooth 3D animated feature-film motion, soft and expressive. The puppy wiggles in the gift box and looks up excitedly, tail wagging, its eyes staying in the center. Camera: first-person view, slight gentle handheld movement. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+B-04 | Smooth 3D animated feature-film motion, soft and expressive. The puppy jumps up toward the camera, front paws reaching forward, tongue out, ears flying. Camera: first-person view falling backwards, playful handheld motion. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+B-05 | Smooth 3D animated feature-film motion, soft and expressive. The boy laughs out loud with his eyes squeezed shut while the puppy licks his face, tail wagging fast. Camera: pulls back and rises slowly to reveal the whole living room. Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake.
+```
+
+## Como vou comparar (o que conferir)
+
+- O formato (9:16, sem borda escura) e as zonas livres (a metade de cima vazia na cena 1, para o título).
+- Se o Theo e o Caramelo ficam iguais entre a ficha e as cenas, e o Caramelo tem a idade certa (adulto nas cenas 1 e 2, filhote nas 3 a 5).
+- Se a emoção se lê nos olhos e nas sobrancelhas (é o que o gerador de vídeo vai animar), principalmente o choro do Caramelo na cena 1.
+- Se a cor muda com a emoção (hospital azul-pálido; sala dourada).
+- O olho no centro das cenas 2 e 3 (para a transição).
+- Depois de animar: se o Theo fica parado na cena 1 (o Vivix tende a mexer todo mundo) e se o estilo A parece stop motion de verdade ou só um 3D.
