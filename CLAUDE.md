@@ -1,6 +1,6 @@
 # Instruções para o Claude
 
-> Atualizado em 05/12/2026. Aqui fica só a versão final de cada decisão, com as palavras do usuário entre aspas. O estado exato e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
+> Atualizado em 05/12/2026 (fim da sessão). Aqui fica só a versão final de cada decisão, com as palavras do usuário entre aspas. O estado exato e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
 
 ## O projeto
 
@@ -46,10 +46,11 @@
 - **O formato vem de vídeos virais:** "O roteiro bem feito não basta. Shorts são dinâmicos. Entenda o formato que vamos usar analisando vídeos virais e entendendo o porque eles viralizaram".
 - **O ritmo é um equilíbrio:** "Use o tempo de cena das referências que te mandei. Não troque o objetivo de construir a progressão emocional da história evidenciando as expressões e sentimentos pela dinâmica dos vídeos curtos. É um equilíbrio. Não gere cenas longas, demoradas que perca retenção e interesse no vídeo". Na prática: cenas de 1,5 a 3 s, e no máximo 4 s no clímax.
 - **Sem legendas no canal inteiro** (05/12/2026): "para o canal inteiro". Vale para os dois estilos.
+- **Nome no TikTok sem "| Histórias"** (05/12/2026): "Não".
 - **Os canais das referências do Drive** (05/12/2026): instagram.com/bysofia_ai, tiktok.com/@trendunova, tiktok.com/@dailysatisfyingai, instagram.com/animated.life.stories e instagram.com/catbabyai.
 - **A identidade visual é nossa:** "Vamos criar a identidade visual também". Os 5 vídeos do Drive "são parte da identidade visual" e estão desmontados em `referencias/biblioteca-visual.md`. Antes de planejar a imagem de um vídeo, confira esse arquivo (regra do método do Labs).
 - **No conteúdo, as referências são exemplo, e não limite:** "A identidade de conteúdo nao se prenda aos vídeos que te mandei. Use como exemplo, mas vá além."
-- **SEO do TikTok:** "Me ajude a fazer o SEO do meu canal do TikTok. Estude canais grandes que fazem um bom SEO e replique para mim" (05/12/2026). A receita (v1, a aprovar) está em `guias/seo-tiktok.md`: legenda com a frase do conflito e a palavra-chave no começo, 5 hashtags (3 fixas do canal + 2 do tema), capa com o título, selo de IA ligado.
+- **SEO do TikTok:** "Me ajude a fazer o SEO do meu canal do TikTok. Estude canais grandes que fazem um bom SEO e replique para mim" (05/12/2026). A receita (aprovada) está em `guias/seo-tiktok.md`: legenda com a frase do conflito e a palavra-chave no começo, 5 hashtags (3 fixas do canal + 2 do tema), capa com o título, selo de IA ligado.
 - **SEO aprovado e descrição em todo vídeo** (05/12/2026): "Sim. Todo vídeo que você gerar crie descrição e comentário fixado". Todo vídeo novo sai com a legenda/descrição e o comentário fixado prontos, pela receita de `guias/seo-tiktok.md` (agora aprovada).
 - **Palavra-chave do tema nos primeiros segundos** (05/12/2026): "Sim". Nos roteiros novos, a palavra-chave do tema aparece dita ou escrita (sem legenda: texto de título ou fala) nos primeiros segundos.
 - **O nome do canal** (05/12/2026): "Studio_Sunn". Falta conferir se o nome e o @ estão livres no TikTok, no YouTube e no Instagram.
@@ -69,20 +70,22 @@
   - "Quero que inclua o corpo adulto e sexualizado". Limites do Claude: só personagem claramente adulta; sempre vestida, sem nudez e sem cena de sexo; personagem criança nunca tem esse desenho. O canal é marcado como "não é conteúdo para crianças".
   - "Vou adicionar vídeos no Drive como referência." Ainda não chegaram.
 
-### Vídeo 2: o menino com câncer e o cachorro (tema dado pelo usuário em 05/12/2026)
+### Vídeos 2 e 3: o menino com câncer e o cachorro (05/12/2026)
 
-- **O tema:** "A morte vai pegar a vida de um menino com câncer e o cachorro da a vida por ele."
-- **A cena 1, nas palavras dele:** "Menino numa cama de hospital, os batimentos cardíacos dele são 0, ele está sem vida, o está cachorro muito triste e mexendo na mão do menino com o focinho pedindo carinho".
-- **Vira 2 histórias separadas** (05/12/2026), não 2 partes:
-  - **Vídeo 2:** "Na primeira o começo já é triste com o menino morto. O final também é sentimental quando o menino já homem vê o quadro para lembrar do cachorro". Base: `roteiros/02-o-cachorro-que-deu-a-vida.md` (a aprovar).
-  - **Vídeo 3:** "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando [...] até ficar velho [...] A cena final são eles se encontrando no céu." E: "Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino". Base: `roteiros/03-o-cachorro-que-esperou.md` (a aprovar).
-- **Bases aprovadas** (05/12/2026): "Aprovo as bases". Personagens diferentes nos dois vídeos ("Sim"); o cachorro do "O cachorro que esperou" é golden retriever ("Quero que o cachorro seja um golden retriver"). A Morte de capuz, rosto na sombra e lanterna azul: "sim". Sem narrador: "Sem narrador". Nome no TikTok sem "| Histórias": "Não".
-- **A ordem** (05/12/2026): primeiro "O cachorro que esperou" ("Vamos fazer a segunda história que eu inventei"), depois "O cachorro que deu a vida", com alguns dias entre os dois.
-- **Palavras do tema** (05/12/2026): "Doença terminal e cãopanheiro fiel" (resposta à pergunta da palavra do título na cena 1; onde vai cada uma está em "A confirmar").
-- **Dois estilos de imagem novos em teste** (05/12/2026): "Vou testar em 2 estilos de imagens novos. Um é do desenho estilo massinha stop Motion e o outro não sei definir qual é". Referências em `referencias/estilos-de-imagem-novos/`; prompts do teste em `producao/03-o-cachorro-que-esperou/teste-de-estilos.md`. Das referências entra só o jeito de desenhar e iluminar (nada do corpo sensual de duas delas, nada de semelhança com pessoas reais).
-- **A abertura do "O cachorro que esperou"** (05/12/2026): "faça uma introdução rápida com a cena mais impactante da história. Desperte a curiosidade do espectador. Use o efeito do Ratatoulle que eu adicionei para fazer a transição da introdução para o início da história. Depois o vídeo começa de verdade. Título que aparece bem grande e transparente na tela. Use o efeito como se ele estivesse dentro do vídeo." Título: "eu vou te esperar", narrado com a voz da Lia ("Faça a narração do título. Use a voz que definimos da Lia"); depois ele pediu "outras vozes. Vozes de narrador/a que fazem introdução" (8 da biblioteca, em `producao/03-o-cachorro-que-esperou/vozes/narradores/`; a escolher). É a única voz fora dos personagens. O começo: "Visão 1 pessoa abrindo a caixa e o filhote pulando no peito dele. Câmera se afasta pega a visão ampla da sala. O menino no chão e o filhote lambendo o rosto dele. O menino está rindo". Plano em `producao/03-o-cachorro-que-esperou/abertura.md`; a transição é o `ferramentas/transicao_olho.py` (medida na gravação: recuo de 0,25 s com borrão, corte para o olho do personagem jovem, saída do olho em 0,75 s com luz dourada). Do filme, só o jeito de cortar; nenhuma imagem nem som dele.
-- **Recursos técnicos sempre** (05/12/2026): "Use sempre os recursos técnicos estudados ao longo desse projeto. Impacto é efeito das cores, música, expressão...". Todo roteiro diz como usa cor, música, expressão e ritmo dos guias.
-- É o próximo vídeo: "A próxima história é a do menino com câncer". As ideias 2 a 5 (`docs/detalhes-tecnicos.md`) ficam para depois.
+- **Tema do usuário:** "A morte vai pegar a vida de um menino com câncer e o cachorro da a vida por ele." Virou **2 histórias separadas**, com bases aprovadas ("Aprovo as bases"):
+  - **"O cachorro que esperou"** (`roteiros/03-o-cachorro-que-esperou.md`), **o que está em produção agora** ("Vamos fazer a segunda história que eu inventei"): "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando [...] até ficar velho [...] A cena final são eles se encontrando no céu." E: "Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino". Personagens: Theo e Caramelo; a ação dos dois: o assobio de 3 notas e o cabo de guerra com a corda de nó azul e branca (propostas do Claude, nomes ainda a confirmar).
+  - **"O cachorro que deu a vida"** (`roteiros/02-o-cachorro-que-deu-a-vida.md`), depois: "Na primeira o começo já é triste com o menino morto. O final também é sentimental quando o menino já homem vê o quadro para lembrar do cachorro". Cena 1: "Menino numa cama de hospital, os batimentos cardíacos dele são 0, ele está sem vida, o está cachorro muito triste e mexendo na mão do menino com o focinho pedindo carinho". A Morte: capa e capuz escuros, rosto na sombra, lanterna azul, calma ("sim").
+- **Personagens diferentes nos dois** ("Sim"). **O cachorro do "O cachorro que esperou" é golden retriever** ("Quero que o cachorro seja um golden retriver").
+- **Sem narrador** ("Sem narrador"); a única voz fora dos personagens é a do título (abaixo).
+- **Ordem:** primeiro "O cachorro que esperou"; o outro sai alguns dias depois ("Sim"). Motivo: não parecer vídeo em molde.
+- **Recursos técnicos sempre:** "Use sempre os recursos técnicos estudados ao longo desse projeto. Impacto é efeito das cores, música, expressão...". Todo roteiro diz como usa cor, música, expressão e ritmo dos guias.
+- **A abertura do "O cachorro que esperou":** "faça uma introdução rápida com a cena mais impactante da história. Desperte a curiosidade do espectador. Use o efeito do Ratatoulle que eu adicionei para fazer a transição da introdução para o início da história. Depois o vídeo começa de verdade. Título que aparece bem grande e transparente na tela. Use o efeito como se ele estivesse dentro do vídeo." O começo: "Visão 1 pessoa abrindo a caixa e o filhote pulando no peito dele. Câmera se afasta pega a visão ampla da sala. O menino no chão e o filhote lambendo o rosto dele. O menino está rindo". Plano: `producao/03-o-cachorro-que-esperou/abertura.md`. Transição: `ferramentas/transicao_olho.py` (do filme, só o jeito de cortar; nenhuma imagem nem som dele).
+- **O título é "vou te esperar"** ("Título - vou te esperar", a última versão; antes era "eu vou te esperar"), grande, branco e transparente, dentro da cena, sumindo.
+- **A voz do título é a do Lucas** ("Lucas - 05"): "Lucas - Deep & Profound Narrator", ID `GIuLCSVfgJaUuh7hYOY8`, da biblioteca do ElevenLabs. Ele pediu antes a voz da Lia e depois "outras vozes. Vozes de narrador/a que fazem introdução"; escolheu a 5 das 8. A gravação que existe diz "Eu vou te esperar": falta regravar "Vou te esperar."
+- **Imagens no ChatGPT, animação no OpenArt:** "Eu vou gerar as imagens no chat gpt. Só a animação fica pela open art". Prompts de todas as cenas: `producao/03-o-cachorro-que-esperou/cenas-para-o-chatgpt.md`.
+- **Dois estilos de imagem novos em teste:** "Vou testar em 2 estilos de imagens novos. Um é do desenho estilo massinha stop Motion e o outro não sei definir qual é". A (stop motion de boneco) e B (3D de desenho animado). Referências: `referencias/estilos-de-imagem-novos/`. Das referências entra só o jeito de desenhar e iluminar (nada do corpo sensual de duas delas, nada de semelhança com pessoas reais).
+- **Padrão de criação:** "Todas as informações que forem decididas ou já decididas armazene. Crie um padrão de criação que automatize o desenvolvimento das nossas criações". Ainda não feito (ver `docs/PROXIMA_SESSAO.md`).
+- **Palavras do tema:** "Doença terminal e cãopanheiro fiel" (onde vai cada uma: "A confirmar").
 
 ### Vídeo 1 (estilo 1): "A avó que esqueceu"
 
@@ -97,7 +100,7 @@
 - **A voz da avó é a voz 4, tomada A1** (05/12/2026): "Voz avó expressão A1". É a "Avó Nena 4 - Shorts animações" (`9eVtHX279pVakuIIFTAI`), com as marcas da tomada A e `[clear voice]`. Arquivo: `vozes/avo-4-expressao-A1-sem-tosse.mp3`. Antes ele tinha dito "Voz 4 com a expressão da tomada A" e "A da avó ainda estou decidindo".
 - **Sem a tossidinha do começo:** "Tire a tossidinha no começo dos dois áudios. Da vó e da neta" (05/12/2026). O ElevenLabs pôs um som curto (cerca de 0,5 s) antes da primeira fala; corte os primeiros 0,8 s. Confira o começo de toda tomada nova.
 - **A voz da Lia no vídeo é a tomada A** (05/12/2026): "Lia falas A fina". Arquivo: `vozes/lia-falas-A-fina-sem-tosse.mp3` (com o cantarolar da cena 12). Veio de "Pode gravar a voz da menina".
-- **A miniatura (capa) é a cena 24:** "A miniatura desse vídeo é a imagem da menina em pé chorando que já temos" (05/12/2026). Capa com "A DOR DO ALZHEIMER" em `producao/01-a-avo-que-esqueceu/capa/` (proposta, a aprovar).
+- **A miniatura (capa) é a cena 24:** "A miniatura desse vídeo é a imagem da menina em pé chorando que já temos" (05/12/2026). Capa com "A DOR DO ALZHEIMER" em `producao/01-a-avo-que-esqueceu/capa/` (aprovada com o SEO, 05/12/2026).
 - **O título (05/12/2026): 2D, branco e transparente, sem tapar ninguém.** "mantenha 2D. Deixe ele transparente/branco. Não azulado como está. O título está encoberto pela cadeira, ele precisa ser visto inteiro na tela." Testes em ordem: bloco com o "A" maior; "Use o título da primeira mas com o efeito espalhado do modelo de exemplo" e "Inverte" (rastro para baixo); e o último pedido: "Faça o teste do título escrevendo apenas alzheimer no fundo da tela com a legenda do teste título script branco. Não tampe nenhum personagem. Aumente a transparência." Aprovado: "O título serve" (05/12/2026). Versão final: `ferramentas/titulo_2d.py script-alzheimer` (só "alzheimer", Pinyon Script branca, 50% de opacidade, na parede acima das duas). Entendi "no fundo da tela" como "no fundo da cena, atrás"; se ele quis dizer "embaixo", a parte de baixo da tela é toda da avó.
 - **O título fica a cena 1 inteira e some:** "A cena inteira, mas ele vai desaparecendo. No final da cena ele tem que ter desaparecido por completo" (05/12/2026). Na prática: opacidade de 100% a 0% ao longo de 1,5 s.
 - **O pedido anterior do título:** "A dor do alzheimer", dentro da cena: "Faça o título como se ele estivesse dentro da cena. Entre a avó e a neta. Faça ele transparente. O estilo é o mesmo da foto anexada. O título é: A dor do alzheimer". A foto é `producao/01-a-avo-que-esqueceu/titulo/referencia-estilo-do-titulo.png` (letras largas, pesadas, borradas, com rastro azul para baixo, atrás do personagem). O pedido anterior era um título 3D que aparece rapidamente em cima da primeira cena ("De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D"); o "rapidamente" continua valendo; o "3D" caiu ("mantenha 2D").
@@ -106,9 +109,12 @@
 
 - `docs/PROXIMA_SESSAO.md`: o estado exato, os próximos passos, as ferramentas com IDs e o que falta confirmar.
 - `docs/detalhes-tecnicos.md`: o pedido original, as descrições de voz, os prompts de fala, os comandos do ffmpeg, os planos e as 5 ideias de tema. `docs/claude-doc-4-prompts.txt`: os 4 prompts na íntegra.
-- `guias/`: `guia-visual.md` (v1, a aprovar), `prompt-de-imagem.md` (v1.1, testado), `manual-de-roteiro.md` (v1, a aprovar), `guia-de-musica.md` (v1), `estilo-2-passo-a-passo.md` (v1, a aprovar), `seo-tiktok.md` (v1, a aprovar).
+- `guias/` (lidos pelo usuário, "Nenhum ajuste", 05/12/2026): `guia-visual.md`, `prompt-de-imagem.md` (v1.1, o estilo do vídeo 1), `manual-de-roteiro.md`, `guia-de-musica.md`, `estilo-2-passo-a-passo.md`, `seo-tiktok.md` (aprovado).
 - `referencias/`: `biblioteca-visual.md` e `planos/` (as 5 referências plano a plano), `analise-das-referencias.md`, `metodo-labs.md`, `estilo-2/analise.md`.
 - `roteiros/`: um arquivo por vídeo. `personagens/`: as fichas aprovadas.
+- `producao/03-o-cachorro-que-esperou/`: o vídeo em produção. `plano-de-cenas.md` (44 cenas, 87 s + 3 s parado), `cenas-para-o-chatgpt.md` (estilos A e B, fichas e as 44 cenas), `abertura.md` (introdução, transição, vozes do título), `teste-de-estilos.md`, `vozes/` (título: Lia A/B e `narradores/` com as 8 vozes).
+- `ferramentas/transicao_olho.py`: a transição pelo olho (`python3 ferramentas/transicao_olho.py DE.jpg PARA.jpg X Y SAIDA.mp4 [--antes 1.0] [--depois 1.5]`; X Y = centro da pupila na imagem PARA).
+- `roteiros/02-o-cachorro-que-deu-a-vida.md` e `roteiros/03-o-cachorro-que-esperou.md`: as bases aprovadas.
 - `producao/01-a-avo-que-esqueceu/`: tudo do vídeo 1.
   - `plano-de-cenas.md` (tempos, falas, movimento e prompt de cada imagem) e `cenas-para-o-chatgpt.md` (o arquivo único para colar no ChatGPT).
   - `imagens/` (as 42 cenas), `clipes-openart.txt` (o ID de cada clipe no OpenArt, para baixar de novo), `prompts-de-movimento-openart.txt` (o prompt de vídeo de cada cena).
@@ -132,7 +138,7 @@
 
 ## Onde paramos
 
-- O vídeo 1 está pronto e foi entregue em 05/12/2026 ("Grave as falas da avó e me entregue o vídeo pronto"): 90,5 s, só Vivix, sem legendas, título "alzheimer" sumindo na cena 1, as vozes escolhidas e a valsa com o piano A. Como refazer: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`.
-- Também feito em 05/12/2026: o SEO do TikTok (`guias/seo-tiktok.md`) e a capa do vídeo 1 (cena 24). Vídeo 1, SEO e guias aprovados; nome do canal: Studio_Sunn.
-- Próximo passo: ele gerar no ChatGPT o teste dos 2 estilos novos (`producao/03-o-cachorro-que-esperou/teste-de-estilos.md`) para o "O cachorro que esperou"; eu confiro as imagens e faço o roteiro com tempos e o plano de cenas.
+- Vídeo 1 ("A avó que esqueceu") aprovado e entregue; quem publica é o usuário. SEO aprovado; o nome do canal é Studio_Sunn.
+- Em produção: "O cachorro que esperou". Prontos: a base aprovada, a abertura, a transição pelo olho, o plano de 44 cenas e os prompts do ChatGPT (`producao/03-o-cachorro-que-esperou/`). O usuário vai gerar as imagens.
+- Próximo passo: regravar o título "Vou te esperar." com a voz do Lucas (pedir o ok do custo, uns 30 créditos), escrever os prompts de movimento do OpenArt e o padrão de criação.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.

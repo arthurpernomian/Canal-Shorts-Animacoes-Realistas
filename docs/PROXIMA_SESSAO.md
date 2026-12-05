@@ -1,37 +1,54 @@
 # Próxima sessão: o estado do projeto
 
-> Atualizado em 05/12/2026. Leia no início da sessão e atualize antes de encerrar. As decisões e as regras estão no `CLAUDE.md`. Os textos na íntegra (pedido original, descrições de voz, prompts de fala, comandos do ffmpeg, planos e as 5 ideias de tema) estão em `docs/detalhes-tecnicos.md`.
+> Atualizado em 05/12/2026 (fim da sessão). Leia no início da sessão e atualize antes de encerrar. As decisões e as regras estão no `CLAUDE.md`. Os textos na íntegra (pedido original, descrições de voz, prompts de fala, comandos do ffmpeg, planos e as 5 ideias de tema) estão em `docs/detalhes-tecnicos.md`.
 
 ## Próximos passos, em ordem
 
-1. **[Você] Gerar no ChatGPT o teste dos 2 estilos de imagem novos** (stop motion de boneco e 3D de desenho animado) para o "O cachorro que esperou": `producao/03-o-cachorro-que-esperou/teste-de-estilos.md` (8 imagens: 2 fichas e 2 cenas por estilo) e mandar aqui.
-2. **[Você] Escolher a voz do título** ("Eu vou te esperar", voz da Lia): tomada A ou B (`producao/03-o-cachorro-que-esperou/vozes/titulo-?-fina-sem-tosse.mp3`). E gerar também as 5 imagens da abertura (prompts em `producao/03-o-cachorro-que-esperou/abertura.md`) no estilo que ganhar o teste.
-3. **[Claude] Conferir as 8 imagens** (formato, rosto igual, expressão, cor) e comparar os estilos. Depois: o roteiro com tempos do "O cachorro que esperou" (`roteiros/03-...`, base aprovada), o plano de cenas e os prompts de todas as cenas no estilo escolhido. O "O cachorro que deu a vida" (`roteiros/02-...`, base aprovada) vem depois.
-3. **[Claude] Descrição e comentário fixado em todo vídeo** (pedido de 05/12/2026), para o TikTok e o YouTube Shorts. Fazer também a receita de título e descrição do YouTube Shorts (o SEO feito é só do TikTok) e preparar a descrição do vídeo 1 para o YouTube.
-4. **[Claude] Conferir se "Studio_Sunn" e o @ estão livres** no TikTok, YouTube e Instagram. Ajustar o nome/bio do `guias/seo-tiktok.md` para Studio_Sunn.
-5. **[Você] Publicar o vídeo 1** (aprovado em 05/12/2026) no TikTok e no YouTube Shorts, com o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)".
-6. **[Claude] Tirar a "legenda das falas"** do `roteiros/01-a-avo-que-esqueceu.md`, do `guias/guia-visual.md` e do `guias/estilo-2-passo-a-passo.md` (canal sem legendas). Ainda não foi feito.
-7. **[Você] Mandar pelo Drive vídeos dos 3 canais do Instagram** (bysofia_ai, animated.life.stories, catbabyai): "Posso. Depois faço".
-8. **[Claude] Estilo 2 e comparação de Shorts que estouraram com os que não** (como antes; depois do vídeo 2).
+1. **[Claude] Regravar o título "Vou te esperar."** com a voz do Lucas (escolhida: "Lucas - 05"). Pedir o ok antes (custo perto de 30 créditos). Voz `GIuLCSVfgJaUuh7hYOY8`, `eleven_v4`, `language_code` "pt", texto `[clear voice, warm, tender, emotional, a soft promise] Vou te esperar.` (as mesmas marcas da tomada que ele ouviu). Cortar o som antes da fala (todas as tomadas desta sessão tiveram um, de 0 a 0,45 s; a fala começa perto de 1,1 s), igualar a −19 LUFS e conferir pela transcrição. Salvar em `producao/03-o-cachorro-que-esperou/vozes/titulo-lucas.mp3`.
+2. **[Claude] Escrever os prompts de movimento do OpenArt** (Vivix W1, em inglês) das 44 cenas em `producao/03-o-cachorro-que-esperou/prompts-de-movimento-openart.txt`, a partir da coluna "Movimento" do `plano-de-cenas.md` e no formato do vídeo 1 (`producao/01-a-avo-que-esqueceu/prompts-de-movimento-openart.txt`: ação + "Camera: ..." + "Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake."). As cenas I1, I2, 1, 2 e 3 da abertura já têm prompt em `abertura.md` (numeração antiga: I1 = cena 1, I2 = 2, 1 = 3, 2 = 4, 3 = 5).
+3. **[Claude] Criar o padrão de criação** (pedido de 05/12/2026: "Todas as informações que forem decididas ou já decididas armazene. Crie um padrão de criação que automatize o desenvolvimento das nossas criações"). Ideia, ainda não feita: `docs/padrao-de-criacao.md` com as etapas na ordem (tema → base → aprovação → plano de cenas → prompts do ChatGPT → imagens conferidas → movimento no OpenArt → vozes → trilha → montagem → título e transição → mixagem → descrição, comentário fixado e capa), o que cada uma recebe e entrega, o que precisa de aprovação e os comandos; uma pasta-modelo `producao/_modelo/` com os arquivos vazios; e uma skill em `.claude/skills/` que aponte para o padrão. Mostrar ao usuário antes de adotar.
+4. **[Você] Gerar as imagens no ChatGPT** com `producao/03-o-cachorro-que-esperou/cenas-para-o-chatgpt.md` (escolher o estilo A ou B no PASSO 1; 3 fichas e 44 cenas) e mandar aqui. Se quiser comparar antes, o teste curto está em `teste-de-estilos.md` (8 imagens).
+5. **[Claude] Conferir cada imagem que chegar** (9:16, sem bordas escuras, rosto igual à ficha, idade certa do Caramelo, sem texto; cena 1 com a metade de cima vazia; cenas 2 e 3 com o olho no centro). As erradas voltam com o pedido de correção pronto.
+6. **[Claude] Depois das imagens:** animar no OpenArt (25 créditos por cena, 44 cenas = 1.100; pedir o ok), compor a trilha (`guias/guia-de-musica.md`, o tema começando pelas 3 notas do assobio), gravar as 3 falas do Theo (voz a escolher; o ElevenLabs bloqueia voz de criança por descrição: usar voz da biblioteca), o "vush" da transição (ruído filtrado, nosso), o título "vou te esperar" (adaptar `ferramentas/titulo_2d.py`), montar (`ferramentas/montar.py --sem-legenda` + `transicao_olho.py` entre as cenas 2 e 3) e mixar (`producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`). Entregar com descrição e comentário fixado (TikTok e YouTube Shorts).
+7. **[Claude] Descrição e comentário fixado** do vídeo 1 para o YouTube Shorts e a receita do YouTube (o SEO feito é só do TikTok).
+8. **[Claude] Conferir se "Studio_Sunn" e o @ estão livres** no TikTok, YouTube e Instagram; trocar o nome e a bio no `guias/seo-tiktok.md` (lá ainda estão os nomes antigos de exemplo).
+9. **[Você] Publicar o vídeo 1** no TikTok e no YouTube Shorts, com o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)".
+10. **[Claude] Tirar a "legenda das falas"** do `roteiros/01-a-avo-que-esqueceu.md` ("Todas vão em legenda"), do `guias/guia-visual.md` (seção 6) e do `guias/estilo-2-passo-a-passo.md`. Ainda não feito.
+11. **[Você] Mandar pelo Drive vídeos dos 3 canais do Instagram** (bysofia_ai, animated.life.stories, catbabyai): "Posso. Depois faço".
+12. **Depois:** "O cachorro que deu a vida" (base aprovada), o estilo 2 e a comparação de Shorts que estouraram com os que não.
 
 ## O que está pronto
+
+- **"O cachorro que esperou" (05/12/2026), em `producao/03-o-cachorro-que-esperou/`:**
+  - `plano-de-cenas.md`: 44 cenas, 87 s + 3 s do último quadro parado. Parte 1: a descrição fixa do Theo, do Caramelo nas idades, da mãe, da corda, do portão e do assobio. Parte 2: a tabela de cenas (formato que o `montar.py` lê). Parte 3: cor e música por bloco. Falas: cena 1 NARRAÇÃO "Vou te esperar."; cena 13 THEO "Te vejo no portão, hein!"; cena 20 THEO "Me espera no portão. Eu volto."; cena 42 THEO "Desculpa a demora."
+  - `cenas-para-o-chatgpt.md`: o arquivo para colar no ChatGPT, na íntegra: PASSO 1 com o estilo A (stop motion de boneco) e o B (3D de desenho animado), PASSO 2 com as fichas (Theo, com a versão do hospital; Caramelo em três idades; a mãe) e PASSO 3 com as 44 cenas no formato do Bloco 3.
+  - `abertura.md`: o efeito medido, a abertura plano a plano, as vozes do título e os prompts das imagens e do movimento da abertura (numeração antiga I1, I2, 1, 2, 3 = cenas 1 a 5 do plano).
+  - `teste-de-estilos.md`: o teste curto dos 2 estilos (2 fichas + 2 cenas por estilo).
+  - `vozes/`: título na voz da Lia (`titulo-A.mp3` e `titulo-B.mp3` originais; `titulo-A-fina-sem-tosse.mp3` e `titulo-B-fina-sem-tosse.mp3` com +1,5 semitom e sem o som do começo) e `narradores/` com as 8 vozes ("Eu vou te esperar"). Todas dizem "Eu vou te esperar", e não o título final.
+- **`ferramentas/transicao_olho.py` (05/12/2026):** a transição pelo olho. Testada com as imagens 31 e 32 do vídeo 1 (3,2 s; o olho sai nítido do centro da pupila). Ainda não testada com as imagens do cachorro.
+- **Bases aprovadas:** `roteiros/03-o-cachorro-que-esperou.md` e `roteiros/02-o-cachorro-que-deu-a-vida.md`.
+- **Referências dos estilos novos:** `referencias/estilos-de-imagem-novos/` (stop-motion-1 a 3, 3d-cartoon-1 e 2).
 
 - **Vídeo 1, final (05/12/2026):** 90,5 s, 1080 × 1920, 30 fps, −15,8 LUFS. Só Vivix W1, sem legendas, título "alzheimer" (Pinyon Script branca, 50%, some ao longo da cena 1), as 13 falas no tempo das cenas, a valsa com o piano A, o último quadro congelado 3,5 s. Receita: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md` e `mixagem/falas.py` (onde cada fala entra).
 - **Vozes finais:** `vozes/avo-4-expressao-A1-sem-tosse.mp3`, `vozes/avo-4-falas2-A-sem-tosse.mp3`, `vozes/lia-falas-A-fina-sem-tosse.mp3`.
 - **Título:** `ferramentas/titulo_2d.py` (estilos `bloco`, `bloco-espalhado`, `script-alzheimer` = o aprovado, `script-branco`, `script-vermelho`). Quadros de teste em `producao/01-a-avo-que-esqueceu/titulo/teste-2d-*.jpg`.
   - Como rodar: tire os 45 quadros da cena 1 como o `montar.py` faz (`ffmpeg -i cena-01.mp4 -vf "setpts=PTS/1.5,fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" -frames:v 45 q/%03d.png`), entre na pasta que tem `q/` e rode `python3 CAMINHO/ferramentas/titulo_2d.py script-alzheimer c`.
   - `script-alzheimer`: só "alzheimer", largura 800 px, base da palavra em y = 285 (de 1920), centralizada, branca, 50% de opacidade, brilho leve; opacidade 100% → 0% em curva suave nos 45 quadros. Não encosta em nenhuma personagem.
-- **Capa do TikTok:** cena 24 (a Lia em pé chorando com a foto) em 1080 × 1920, com "A DOR DO / ALZHEIMER" (Unbounded Black, branco, sombra) entre y 1430 e 1640, dentro do recorte 3:4 da grade. Arquivos: `producao/01-a-avo-que-esqueceu/capa/` (com e sem texto). A aprovar.
-- **SEO do TikTok (v1, a aprovar):** `guias/seo-tiktok.md`. Dados brutos: `referencias/seo-tiktok/` (60 vídeos do @trendunova, 60 do @dailysatisfyingai, 40 do @umahistoriatododia e as sugestões de busca).
+- **Capa do TikTok:** cena 24 (a Lia em pé chorando com a foto) em 1080 × 1920, com "A DOR DO / ALZHEIMER" (Unbounded Black, branco, sombra) entre y 1430 e 1640, dentro do recorte 3:4 da grade. Arquivos: `producao/01-a-avo-que-esqueceu/capa/` (com e sem texto). Aprovada com o SEO ("Sim", 05/12/2026).
+- **SEO do TikTok (aprovado em 05/12/2026):** `guias/seo-tiktok.md`. Dados brutos: `referencias/seo-tiktok/` (60 vídeos do @trendunova, 60 do @dailysatisfyingai, 40 do @umahistoriatododia e as sugestões de busca).
 - **Pianos:** `producao/01-a-avo-que-esqueceu/pianos-opcoes/` (A Salamander = o escolhido, B Upright, C YDP). `trilha.py` aceita `SAIDA.wav [PIANO.sf2]`.
-- **Guias, versão 1:** Guia Visual, Manual de Roteiro (com fontes), guia de música, passo a passo do estilo 2, SEO do TikTok. O usuário ainda não leu.
+- **Guias, versão 1:** Guia Visual, Manual de Roteiro (com fontes), guia de música, passo a passo do estilo 2, SEO do TikTok. O usuário leu: "Nenhum ajuste".
 - **Prompt de imagem (v1.1), testado no ChatGPT:** `guias/prompt-de-imagem.md`. Funcionou nas 42 cenas.
 - **Vídeo 1, base:** roteiro aprovado; fichas da Lia e da avó; 42 imagens (941 × 1672, JPEG); 42 clipes no Vivix W1 e 8 no Kling 3.0 (cenas 1, 2, 21, 24, 36, 37, 39 e 40; não usados); a valsa aprovada.
 - **Enviado ao usuário pelo chat em 05/12/2026:** os testes do título, as vozes, os 4 pianos, o vídeo final e a capa.
 
 ## Pela metade
 
-- **Tirar a legenda das falas dos guias e do roteiro 1** (passo 4 acima): não começado.
+- **Prompts de movimento do OpenArt do "O cachorro que esperou":** só os 5 da abertura existem (`abertura.md`); faltam os das cenas 6 a 44 (passo 2).
+- **Padrão de criação:** não começado (passo 3).
+- **O título com a voz do Lucas:** não gravado (passo 1).
+
+- **Tirar a legenda das falas dos guias e do roteiro 1** (passo 10 acima): não começado.
 - **Etapa 2 do prompt 2A** (vídeo bom contra vídeo ruim): os canais agora são conhecidos; dados do TikTok em `referencias/seo-tiktok/`. Os 3 canais do Instagram (bysofia_ai, animated.life.stories, catbabyai) não abrem daqui.
 - **Estilo 2, vídeo A:** falta fechar a contagem de clipes.
 
@@ -58,6 +75,8 @@
 - **Avó, as outras 4 falas (05/12/2026; 159 créditos por tomada, 2 tomadas; vale a A):** `[clear voice, warm, playful, loving, smiling] Ficou grande. [short pause] Mas você cresce. [long pause] [clear voice, lost, sad, pleading, like a child] Eu quero ir pra casa. [long pause] [clear voice, slowly, surprised, tender, as if remembering something] Ficou grande... [long pause] [clear voice, tender, emotional, smiling through tears] ...mas você cresce.` A tomada A também veio com tossidinha ("Ahem", 0–0,7 s): cortado 1,0 s em `vozes/avo-4-falas2-A-sem-tosse.mp3`. A tomada B repetiu "Ficou grande" e foi descartada.
 - **Avó, voz 4 (escolhida: tomada A1; sem a tossidinha: `vozes/avo-4-expressao-A1-sem-tosse.mp3`, cortados os primeiros 0,8 s):** salva em 05/12/2026 como "Avó Nena 4 - Shorts animações", ID `9eVtHX279pVakuIIFTAI`. Teste com a expressão da tomada A e `[clear voice]` em cada trecho (117 créditos por tomada): `vozes/avo-4-expressao-A1.mp3` (10,6 s) e `A2.mp3` (11,3 s). Texto: `[clear voice, confused, wary, voice rising] Quem é você, menina? [pause] [clear voice, warm, curious, delighted] Que menina bonita! [clear voice, genuinely asking, voice rising] É sua amiga? [pause] [clear voice, trembling, hopeful, almost crying, voice rising] Lia?` Amostras antigas: `vozes/avo-mais-jovem-4.mp3` e `vozes/avo-7-perguntas-A.mp3`.
 - **Avó 7 (antiga), a tomada A que deu a expressão** (214 créditos por tomada): `[confused, wary, voice rising] Quem é você, menina? [pause] [warm, curious, delighted] Que menina bonita! [genuinely asking, voice rising] É sua amiga? [pause] [trembling, hopeful, almost crying, voice rising] Lia?`
+- **Título do "O cachorro que esperou" (05/12/2026):** Lia (`iTvRNZPNPS0EiSgOCQG0`, +1,5 semitom): A `[clear voice, tender, sincere, a soft promise] Eu vou te esperar.` (29 créditos) e B `[clear voice, emotional, holding back tears, gentle] Eu vou te esperar.` (31). Narradores da biblioteca, texto `[clear voice, warm, tender, emotional, a soft promise] Eu vou te esperar.`, 32 créditos cada: 1 Carla `oJebhZNaPllxk6W0LSBA`; 2 Yasmin Alves `lWq4KDY8znfkV0DrK8Vb`; 3 Amanda Kelly `oi8rgjIfLgJRsQ6rbZh3`; 4 Ana Dias `MZxV5lN3cv7hi1376O0m`; **5 Lucas `GIuLCSVfgJaUuh7hYOY8` (o escolhido)**; 6 Will `luS7emxs7T0hCBde2NTQ`; 7 Elvis `zNEsdgTUa3ndwKry8Xcq`; 8 Carlos `NFmEzNOony1UsEJGXLth`. A voz da biblioteca funcionou pela API direto, sem adicionar à conta. Busca de vozes: `GET https://api.elevenlabs.io/v1/shared-voices?page_size=100&language=pt&locale=pt-BR&gender=female&use_cases=narrative_story`.
+- **Gasto no ElevenLabs em 05/12/2026 (segunda parte da sessão):** 60 (Lia) + 256 (narradores) = 316 créditos. Antes do gasto: 121.185 usados de 241.000 (plano Creator).
 - **Para tirar o sopro:** não usar marcas de sussurro nem "breathy"; pedir voz clara (`[clear voice]`).
 - **A tossidinha:** o ElevenLabs pôs um "ahem" (0,5 a 0,7 s) no começo de 3 das tomadas desta sessão. Meça o volume a cada 20 ms no primeiro 1,5 s e corte antes da primeira fala (0,8 s ou 1,0 s até aqui). Confira por transcrição que a fala ficou inteira.
 - **A avó diz "Lia?" duas vezes** na tomada A1 (6,7 s e 8,9 s, no arquivo sem tosse): no vídeo vale só a segunda.
@@ -105,6 +124,12 @@
 
 ## O que foi tentado e descartado
 
+- **O título "eu vou te esperar"** (com "eu"): trocado por "vou te esperar" ("Título - vou te esperar").
+- **A voz da Lia no título** (tomadas A e B) e as outras 7 narradoras e narradores: ele escolheu o Lucas.
+- **As opções A (abrir direto na caixa) e B (1,5 s do cachorro velho) do "O cachorro que esperou":** trocadas pela introdução com a cena mais forte e a transição pelo olho, pedidas por ele.
+- **"Vira 2 partes" do mesmo vídeo:** eram 2 histórias separadas.
+- **Não usar no "O cachorro que esperou":** bola vermelha (está na referência 1 do Drive), estação de trem e raça akita (Hachiko).
+
 - **A versão misturada (Kling 3.0 nas cenas de emoção):** o usuário preferiu só o Vivix.
 - **As legendas das falas:** "Tire as legendas".
 - **A trilha v1, em arpejos (`trilha_v1.py`):** trocada pela valsa.
@@ -126,11 +151,16 @@
 
 ## A confirmar
 
-1. **A voz do título:** Lia A ou B, ou uma das 8 narradoras/narradores da biblioteca (`producao/03-o-cachorro-que-esperou/vozes/narradores/`, lista em `abertura.md`)?
-2. **A cena da introdução:** o Caramelo velho no portão, na garoa (minha escolha da "cena mais impactante"). Serve?
-3. **"Doença terminal e cãopanheiro fiel":** entendi "doença terminal" no título do "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou". É isso, ou as duas juntas nos dois?
-4. **Os nomes:** Theo e Caramelo (golden) no que esperou; Davi e Pipoca no que deu a vida. Ficam?
-5. **O estilo de imagem:** depois do teste.
+1. **"Doença terminal e cãopanheiro fiel":** onde vai cada uma? Entendi "doença terminal" no "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou" (na descrição e nas hashtags, já que o título na tela é "vou te esperar"). É isso?
+2. **Os nomes:** Theo e Caramelo ("O cachorro que esperou"); Davi e Pipoca ("O cachorro que deu a vida"). Ficam?
+3. **O estilo de imagem do "O cachorro que esperou":** A (stop motion de boneco) ou B (3D de desenho animado)? Ou o estilo do vídeo 1 (`guias/prompt-de-imagem.md`)?
+4. **A cena da introdução:** o Caramelo velho no portão, na garoa (escolha do Claude como "a cena mais impactante"). Serve?
+5. **O plano de 44 cenas e as falas do Theo** (`plano-de-cenas.md`): aprovados? (O texto de cada roteiro precisa da aprovação dele.)
+6. **A voz do Theo** (3 falas): qual? Voz de criança só da biblioteca.
+7. **Pasta dos vídeos novos:** o `CLAUDE.md` diz `producao/e1-NN-nome/` para o estilo 1, mas o vídeo novo foi criado em `producao/03-o-cachorro-que-esperou/` (e o estilo de imagem novo não é o do estilo 1). Manter assim ou renomear?
+8. **"Sem narrador" e o título narrado:** entendi que o título narrado é a única exceção. Confirmar.
+
+Respondido em 05/12/2026 (quarta leva, registrado no `CLAUDE.md`): imagens no ChatGPT e animação no OpenArt; o título é "vou te esperar"; a voz do título é o Lucas ("Lucas - 05"); criar o padrão de criação e guardar todas as decisões.
 
 Respondido em 05/12/2026 (terceira leva, registrado no `CLAUDE.md`): bases aprovadas; personagens diferentes, o cachorro é golden retriever; a Morte como proposta; sem narrador; nome do TikTok sem "| Histórias"; publicar um, e o outro alguns dias depois; fazer primeiro o "O cachorro que esperou"; testar 2 estilos de imagem novos.
 
