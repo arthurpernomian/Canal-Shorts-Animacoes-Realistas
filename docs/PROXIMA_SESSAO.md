@@ -4,16 +4,11 @@
 
 ## Próximos passos, em ordem
 
-1. **[Você] Aprovar o título só com "alzheimer"** (enviado em 05/12/2026: `teste-titulo-alzheimer.mp4`; quadro em `producao/01-a-avo-que-esqueceu/titulo/teste-2d-script-alzheimer.jpg`). Ajustes vão em `ferramentas/titulo_2d.py`, estilo `script-alzheimer`.
-2. **[Você] Escolher o piano** (A Salamander, B Upright, C YDP ou D o atual; em `producao/01-a-avo-que-esqueceu/pianos-opcoes/`).
-3. **[Você] Dar o ok para gravar as 4 falas da avó que faltam** (cenas 9–10 "Ficou grande. Mas você cresce.", 21 "Eu quero ir pra casa.", 35 "Ficou grande..." e 37 "...mas você cresce."): cerca de 70 a 120 créditos por tomada, 2 tomadas, até 240 créditos. As falas das cenas 1, 17 e 39 já estão na tomada A1.
-4. **[Claude] Gravar essas falas** na voz 4, com marcas no estilo da A1 e `[clear voice]`, e cortar a tossidinha do começo, se houver.
-5. **[Claude] Montar o vídeo 1 completo:** cortar as falas, pôr no tempo de cada cena, título na cena 1, mixar com a valsa (com o piano escolhido), 90,5 s.
-6. **[Você] Aprovar o vídeo 1 e publicar.**
-7. **[Você] Escolher o nome do canal** (ideias em "Propostas esperando resposta").
-8. **[Claude] Desmontar as referências do estilo 2** pelo passo a passo já definido, com os canais que ele passou (lista no `CLAUDE.md`); depois, o primeiro vídeo do estilo 2, em `producao/e2-01-nome/`.
-9. **[Claude] Comparar Shorts que estouraram com os que não,** nos canais das referências, e ajustar o manual (etapa 2 do prompt 2A).
-10. **[Você] Ler os guias** e escolher o tema do vídeo 2.
+1. **[Você] Aprovar o vídeo 1** (entregue em 05/12/2026, `video-01-a-dor-do-alzheimer-final.mp4`, 90,5 s) e publicar. Na descrição, o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)". Ajustes de som ou de tempo: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`.
+2. **[Você] Escolher o nome do canal** (ideias em "Propostas esperando resposta").
+3. **[Claude] Desmontar as referências do estilo 2** pelo passo a passo já definido, com os canais que ele passou (lista no `CLAUDE.md`); depois, o primeiro vídeo do estilo 2, em `producao/e2-01-nome/`.
+4. **[Claude] Comparar Shorts que estouraram com os que não,** nos canais das referências, e ajustar o manual (etapa 2 do prompt 2A).
+5. **[Você] Ler os guias** e escolher o tema do vídeo 2 (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
 
 ## O que está pronto
 
@@ -39,8 +34,8 @@
 
 ## O que foi testado e o que não foi
 
-- **Testado:** o prompt de imagem (42 cenas); a animação no Vivix W1 e no Kling 3.0; a montagem; a trilha (só duração e curva de volume, porque o Claude não ouve); as vozes da avó (voz 4) e da Lia num trecho de 7,5 s, com a valsa; o título 2D em movimento na cena 1.
-- **Não testado:** a mixagem do vídeo inteiro com todas as falas; o estilo 2 inteiro (nenhuma imagem nem vídeo gerado).
+- **Testado:** o vídeo 1 completo, com todas as falas e a música (níveis medidos; quem julga o som é ele); o prompt de imagem (42 cenas); a animação no Vivix W1 e no Kling 3.0; a montagem; a trilha (só duração e curva de volume, porque o Claude não ouve); as vozes da avó (voz 4) e da Lia num trecho de 7,5 s, com a valsa; o título 2D em movimento na cena 1.
+- **Não testado:** o estilo 2 inteiro (nenhuma imagem nem vídeo gerado).
 
 ## Vozes (ElevenLabs, modelo `eleven_v4`)
 
@@ -49,6 +44,7 @@
   - Depois, 1,5 semitom mais aguda: `ffmpeg -i lia.mp3 -af "asetrate=SR*1.0905,aresample=SR,atempo=0.9170" saida.mp3` (SR é a taxa do arquivo; 1,0905 = 2^(1,5/12)).
   - Amostra aprovada: `producao/01-a-avo-que-esqueceu/vozes/lia-2-sem-sopro-um-pouco-mais-fina.mp3` (é a `lia-sem-sopro-A.mp3` com o ajuste).
 - **Lia, as falas do vídeo (05/12/2026; 143 créditos por tomada, 2 tomadas):** `[clear voice, gentle, sincere] Sou eu, vó. A Lia. [pause] [humming a gentle, sweet lullaby melody] Hmm, hm-hm-hmm, hm-hm, hmmm. [pause] [clear voice, tender] Não precisa lembrar de mim, vó. Eu lembro por nós duas. [pause] [clear voice, kind] A senhora gostou? Fica pra senhora. [pause] [clear voice, happy, relieved] Oi, vó.` Já com +1,5 semitom: `vozes/lia-falas-A-fina.mp3` (16,5 s, **a escolhida**; sem a tossidinha: `lia-falas-A-fina-sem-tosse.mp3`, com os tempos abaixo menos 0,8 s) e `B-fina.mp3` (15,2 s). Cortes (pausas medidas no arquivo sem o ajuste de tom; com o ajuste os tempos crescem cerca de 9%): tomada A: fala 1 0–2,76 s; cantarolar 3,29–8,07; fala 28 8,59–12,19; fala 32 12,71–14,77; "Oi, vó" 15,23–fim. Tomada B: 0–2,12; 2,59–6,98; 7,47–11,15; 11,70–13,81; 14,27–fim. O volume médio é baixo (−27 dB): suba cerca de 9 dB na mixagem.
+- **Avó, as outras 4 falas (05/12/2026; 159 créditos por tomada, 2 tomadas; vale a A):** `[clear voice, warm, playful, loving, smiling] Ficou grande. [short pause] Mas você cresce. [long pause] [clear voice, lost, sad, pleading, like a child] Eu quero ir pra casa. [long pause] [clear voice, slowly, surprised, tender, as if remembering something] Ficou grande... [long pause] [clear voice, tender, emotional, smiling through tears] ...mas você cresce.` A tomada A também veio com tossidinha ("Ahem", 0–0,7 s): cortado 1,0 s em `vozes/avo-4-falas2-A-sem-tosse.mp3`. A tomada B repetiu "Ficou grande" e foi descartada.
 - **Avó, voz 4 (escolhida: tomada A1; sem a tossidinha: `vozes/avo-4-expressao-A1-sem-tosse.mp3`, cortados os primeiros 0,8 s):** salva em 05/12/2026 como "Avó Nena 4 - Shorts animações", ID `9eVtHX279pVakuIIFTAI`. Teste com a expressão da tomada A e `[clear voice]` em cada trecho (117 créditos por tomada): `vozes/avo-4-expressao-A1.mp3` (10,6 s) e `A2.mp3` (11,3 s). Texto: `[clear voice, confused, wary, voice rising] Quem é você, menina? [pause] [clear voice, warm, curious, delighted] Que menina bonita! [clear voice, genuinely asking, voice rising] É sua amiga? [pause] [clear voice, trembling, hopeful, almost crying, voice rising] Lia?` Amostras antigas: `vozes/avo-mais-jovem-4.mp3` e `vozes/avo-7-perguntas-A.mp3`.
 - **ElevenLabs pela API, sem o conector** (em 05/12/2026 as ferramentas do conector não carregaram): o proxy põe a chave. Voz: `POST https://api.elevenlabs.io/v1/text-to-speech/VOICE_ID?output_format=mp3_44100_192` com `{"text", "model_id": "eleven_v4", "language_code": "pt"}` e o cabeçalho `xi-api-key: proxy-injected`; o custo vem no cabeçalho `character-cost`. Salvar prévia do Voice Design: `POST /v1/text-to-voice` com `{voice_name, voice_description, generated_voice_id}`. Saldo: `GET /v1/user/subscription` (em 05/12/2026: cerca de 120.000 créditos livres, plano Creator).
   - Texto e marcas da tomada A (voz 7, 214 créditos por tomada):
@@ -109,11 +105,9 @@
 
 ## A confirmar
 
-1. **O título só com "alzheimer"** serve? Entendi "no fundo da tela" como "atrás, no fundo da cena". Se era "embaixo", a parte de baixo da tela é toda da avó e teria de passar por cima dela.
-2. **O piano:** A, B, C ou D?
-3. **O ok para gravar as 4 falas da avó que faltam** (até 240 créditos).
-4. **O nome do canal.**
-5. **Os guias:** ainda não leu (05/12/2026).
-6. **As ideias de tema 2 a 5** para o vídeo 2.
+1. **O vídeo 1 está aprovado?** Pontos para ele ouvir: o volume do cantarolar (16,4–21,2 s, igualado às falas); o "Lia?" (78,6 s), que fica só 5 dB acima da música; a música baixa durante as falas e volta nas pausas.
+2. **O nome do canal** (ideias em "Propostas").
+3. **Os guias:** ainda não leu (05/12/2026).
+4. **O tema do vídeo 2** (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
 
-Respondido em 05/12/2026 (registrado no `CLAUDE.md`): voz da avó = voz 4, tomada A1; Lia = tomada A; cortar a tossidinha; título 2D, branco, transparente, sem tapar ninguém; os 562 créditos do OpenArt foram dele; 2 por dia só se viralizar; estilos como tipos de produção separados; sem legendas no canal inteiro; os canais das referências.
+Respondido em 05/12/2026 (registrado no `CLAUDE.md`): voz da avó = voz 4, tomada A1; Lia = tomada A; cortar a tossidinha; título "alzheimer" aprovado ("O título serve"); piano A; gravar as falas da avó e entregar o vídeo pronto; os 562 créditos do OpenArt foram dele; 2 por dia só se viralizar; estilos como tipos de produção separados; sem legendas no canal inteiro; os canais das referências.
