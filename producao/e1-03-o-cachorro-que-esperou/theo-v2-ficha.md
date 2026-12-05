@@ -1,5 +1,7 @@
 # Theo, versão 2 (mais fofo), no estilo A, stop motion de boneco
 
+> **Descartado em 05/12/2026:** "Use o modelo inicial do menino". Vale a ficha inicial (`imagens-teste-estilo-A/A-personagem-Theo.jpg`). Fica só como registro.
+
 > 05/12/2026. Pedido do usuário: "Gostei mais do estilo de bonecos em stop Motion. Uso o estilo stop Motion. Monte um prompt para gerar uma imagem do menino com uma nova caracterização. Deixe ele mais fofo e parecido com a imagem anexada".
 > A imagem anexada é uma fan art de um personagem de anime conhecido (com marca d'água de outro perfil). **Dela entra só o jeito**: cabeça grande e redonda, bochechas cheias e rosadas, olhos enormes e brilhantes, nariz de botão, corpo curto e fofinho, sentado olhando para cima, luz dourada quente com contorno nos cabelos. **Não entra nada do personagem** (cabelo espetado loiro, faixa na testa, marcas no rosto, roupa de ninja, olhos azuis). Motivo: regra do projeto, sem personagem de outros e sem risco de direito autoral. Por isso: **não anexe essa imagem no ChatGPT**; o prompt descreve tudo.
 > O que muda em relação à ficha 1 (`imagens-teste-estilo-A/A-personagem-Theo.jpg`): ele estava magro, de pescoço comprido, com cara de mais velho. Fica: a pele morena clara, o cabelo castanho ondulado, os olhos castanhos, o vãozinho nos dentes, as sardas, o moletom mostarda, a bermuda azul-marinho, o tênis vermelho e o band-aid.

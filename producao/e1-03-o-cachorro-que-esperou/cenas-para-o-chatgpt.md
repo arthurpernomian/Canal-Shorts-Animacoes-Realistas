@@ -1,5 +1,7 @@
 # O cachorro que esperou: todas as cenas para o ChatGPT
 
+> **Estilo A escolhido (05/12/2026). Use `cenas-para-o-chatgpt-estilo-A.md`.** Este arquivo fica como registro (tem os dois estilos).
+
 > De 05/12/2026. Plano: `plano-de-cenas.md`. As imagens são geradas pelo usuário no ChatGPT; a animação é no OpenArt ("Eu vou gerar as imagens no chat gpt. Só a animação fica pela open art", 05/12/2026).
 
 ## Como usar
