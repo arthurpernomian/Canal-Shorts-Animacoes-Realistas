@@ -88,9 +88,9 @@
 - **Palavras do tema:** "Doença terminal e cãopanheiro fiel". "Doença terminal" vai no "O cachorro que deu a vida"; "cãopanheiro fiel" vai no "O cachorro que esperou", na descrição e nas hashtags ("sim", 05/12/2026).
 - **Os nomes ficam** ("sim", 05/12/2026): Theo e Caramelo ("O cachorro que esperou"); Davi e Pipoca ("O cachorro que deu a vida").
 - **O plano de 44 cenas e as 3 falas do Theo estão aprovados** ("sim", 05/12/2026): "Te vejo no portão, hein!", "Me espera no portão. Eu volto." e "Desculpa a demora."
-- **Os dois estilos de imagem serão testados, sem animar os dois vídeos** (05/12/2026): "vou testar os dois. Não anime os dois vídeos na open art, gere o prompt para a criação de pelo menos 10 segundos de vídeo em cada um dos estilos." Na prática: um trecho de teste de 10 s ou mais em cada estilo (A e B); o vídeo inteiro só depois da escolha.
+- **Os dois estilos de imagem serão testados, sem animar os dois vídeos; o teste será animado** (05/12/2026; animar o teste: "sim", 250 créditos): "vou testar os dois. Não anime os dois vídeos na open art, gere o prompt para a criação de pelo menos 10 segundos de vídeo em cada um dos estilos." Na prática: um trecho de teste de 10 s ou mais em cada estilo (A e B); o vídeo inteiro só depois da escolha.
 - **A cena da introdução é a do hospital** (05/12/2026): "Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção." Substitui o Caramelo velho no portão, na garoa.
-- **A voz do Theo:** voz de criança da biblioteca do ElevenLabs; o Claude traz opções ("traga opções"). **Sempre sem sopro** ("Tire sempre o sopro da voz"): `[clear voice]`, nada de `[softly]`, `[whispering]` nem "breathy", em toda voz do canal.
+- **A voz do Theo é a voz 5, Leo** (05/12/2026): "Voz 5. Tire o sotaque de português de Portugal". É a "Leo - Cute Energetic Young Kid" (`1tDEBGOo8EqEPApM49eJ`), voz de criança espanhola da biblioteca (não existe menino brasileiro lá), no `eleven_v4` com `[Brazilian Portuguese accent, clear voice, ...]` em cada trecho. Tomada: `producao/e1-03-o-cachorro-que-esperou/vozes/theo/`. **Sempre sem sopro** ("Tire sempre o sopro da voz"): `[clear voice]`, nada de `[softly]`, `[whispering]` nem "breathy", em toda voz do canal.
 
 ### Vídeo 1 (estilo 1): "A avó que esqueceu"
 
@@ -145,6 +145,6 @@
 
 - Vídeo 1 ("A avó que esqueceu") aprovado e entregue; quem publica é o usuário. SEO aprovado; o nome do canal é Studio_Sunn.
 - Em produção: "O cachorro que esperou". Prontos: a base aprovada, a abertura, a transição pelo olho, o plano de 44 cenas e os prompts do ChatGPT (`producao/e1-03-o-cachorro-que-esperou/`). O usuário vai gerar as imagens.
-- Feito (05/12/2026): a introdução com a cena do hospital nos arquivos do vídeo; o teste de 10,5 s (cenas 1 a 5) em cada estilo, em `teste-de-estilos.md`; 6 opções de voz para o Theo em `vozes/theo-opcoes/`. Esperando: a voz do Theo, as imagens do teste e o ok para animar o teste (250 créditos).
+- Feito (05/12/2026): a introdução com a cena do hospital nos arquivos do vídeo; o teste de 10,5 s (cenas 1 a 5) em cada estilo, em `teste-de-estilos.md`; 6 opções de voz para o Theo em `vozes/theo-opcoes/`. Gravadas as 3 falas do Theo (voz 5, 131 créditos), esperando a audição dele. Animar o teste está aprovado ("sim", 250 créditos): animar assim que as imagens chegarem e forem conferidas.
 - Próximo passo: regravar o título "Vou te esperar." com a voz do Lucas (pedir o ok do custo, uns 30 créditos), escrever os prompts de movimento do OpenArt e o padrão de criação.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.

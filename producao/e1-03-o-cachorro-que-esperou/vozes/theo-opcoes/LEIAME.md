@@ -19,3 +19,7 @@
 - **Próximo passo (custa crédito, pedir o ok):** gravar as 3 falas do Theo nas vozes que ele escolher, sem sopro:
   `[clear voice, happy, playful] Te vejo no portão, hein! [pause] [clear voice, weak, tender, brave] Me espera no portão. Eu volto. [pause] [clear voice, tender, emotional, smiling through tears] Desculpa a demora.`
   Estimativa pela conta das tomadas anteriores (cerca de 0,5 crédito por caractere): perto de 90 créditos por voz.
+
+## Escolha (05/12/2026)
+
+"Voz 5. Tire o sotaque de português de Portugal". Gravado em `../theo/` (1 tomada, 131 créditos): voz Leo `1tDEBGOo8EqEPApM49eJ`, `eleven_v4`, `language_code` "pt", com `[Brazilian Portuguese accent, clear voice, ...]` em cada trecho. Texto: `[Brazilian Portuguese accent, clear voice, happy, playful] Te vejo no portão, hein! [pause] [Brazilian Portuguese accent, clear voice, weak, tender, brave] Me espera no portão. Eu volto. [pause] [Brazilian Portuguese accent, clear voice, tender, emotional, smiling through tears] Desculpa a demora.`
