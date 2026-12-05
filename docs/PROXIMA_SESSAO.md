@@ -4,17 +4,16 @@
 
 ## Próximos passos, em ordem
 
-1. **[Você] Aprovar o título** "bloco espalhado" (enviado em 05/12/2026: `teste-titulo-espalhado.mp4`; quadros em `producao/01-a-avo-que-esqueceu/titulo/teste-2d-bloco-espalhado*.jpg`). Se pedir ajuste, mude `ferramentas/titulo_2d.py` (estilo `bloco-espalhado`).
-2. **[Você] Decidir a voz da avó:** a voz 4 com a expressão da tomada A (`vozes/avo-4-expressao-A1.mp3` e `A2.mp3`) ou outra.
-3. **[Você] Escolher a tomada da Lia** (A ou B, em `vozes/lia-falas-A-fina.mp3` e `B-fina.mp3`) e dizer se o cantarolar da cena 12 serve.
-4. **[Claude] Gravar as falas da avó** com a voz escolhida (mostrar o custo antes; medido: 117 créditos por tomada de 4 falas na voz 4).
-5. **[Claude] Montar o vídeo 1 completo:** cortar as falas, pôr no tempo de cada cena, título na cena 1, mixar com a valsa, 90,5 s (comandos em `docs/detalhes-tecnicos.md` e na seção "Montagem").
+1. **[Você] Aprovar o título só com "alzheimer"** (enviado em 05/12/2026: `teste-titulo-alzheimer.mp4`; quadro em `producao/01-a-avo-que-esqueceu/titulo/teste-2d-script-alzheimer.jpg`). Ajustes vão em `ferramentas/titulo_2d.py`, estilo `script-alzheimer`.
+2. **[Você] Escolher o piano** (A Salamander, B Upright, C YDP ou D o atual; em `producao/01-a-avo-que-esqueceu/pianos-opcoes/`).
+3. **[Você] Dar o ok para gravar as 4 falas da avó que faltam** (cenas 9–10 "Ficou grande. Mas você cresce.", 21 "Eu quero ir pra casa.", 35 "Ficou grande..." e 37 "...mas você cresce."): cerca de 70 a 120 créditos por tomada, 2 tomadas, até 240 créditos. As falas das cenas 1, 17 e 39 já estão na tomada A1.
+4. **[Claude] Gravar essas falas** na voz 4, com marcas no estilo da A1 e `[clear voice]`, e cortar a tossidinha do começo, se houver.
+5. **[Claude] Montar o vídeo 1 completo:** cortar as falas, pôr no tempo de cada cena, título na cena 1, mixar com a valsa (com o piano escolhido), 90,5 s.
 6. **[Você] Aprovar o vídeo 1 e publicar.**
-7. **[Você] Escolher o nome do canal** (ideias na seção "Propostas esperando resposta").
-8. **[Você] Ouvir as opções de piano** (seção "Propostas") e dizer se troca.
-9. **[Claude] Desmontar as referências do estilo 2** pelo passo a passo já definido (`guias/estilo-2-passo-a-passo.md` e `referencias/metodo-labs.md`), com os canais que ele passou, e escrever as diferenças para o estilo 1. Depois, o primeiro vídeo do estilo 2, em `producao/e2-01-nome/`.
-10. **[Claude] Comparar Shorts que estouraram com os que não,** agora que os canais são conhecidos (lista no `CLAUDE.md`), e ajustar o manual (etapa 2 do prompt 2A).
-11. **[Você] Ler os guias** (ainda não leu, 05/12/2026) e escolher o tema do vídeo 2.
+7. **[Você] Escolher o nome do canal** (ideias em "Propostas esperando resposta").
+8. **[Claude] Desmontar as referências do estilo 2** pelo passo a passo já definido, com os canais que ele passou (lista no `CLAUDE.md`); depois, o primeiro vídeo do estilo 2, em `producao/e2-01-nome/`.
+9. **[Claude] Comparar Shorts que estouraram com os que não,** nos canais das referências, e ajustar o manual (etapa 2 do prompt 2A).
+10. **[Você] Ler os guias** e escolher o tema do vídeo 2.
 
 ## O que está pronto
 
@@ -35,8 +34,8 @@
 
 ## Propostas esperando resposta
 
-- **Nome do canal (ideias do Claude, nenhuma conferida no YouTube):** "Nó na Garganta", "Fio Vermelho", "Lembra de Mim?", "Até a Última Lágrima", "Pequenos Adeuses", "Coração Apertado", "Histórias que Abraçam", "Saudade Animada". Preferência do Claude: "Nó na Garganta" (diz a emoção que o vídeo causa e é fácil de lembrar) e "Fio Vermelho" (vira marca: um fio vermelho pode aparecer em todo vídeo, como o da Lia). Antes de decidir, conferir se o nome e o @ estão livres no YouTube, TikTok e Instagram.
-- **Piano da trilha (todas grátis e com uso comercial liberado):** (A) Salamander Grand Piano, um Yamaha C5 gravado, licença CC BY 3.0 (pede crédito na descrição); (B) Upright Piano KW, piano de armário, mais íntimo, licença CC0; (C) Splendid Grand Piano, de cauda, suave, domínio público; (D) manter o atual. Dá para gerar a mesma valsa com cada um, sem custo, para ele ouvir.
+- **Nome do canal (ideias do Claude, nenhuma conferida no YouTube).** Primeira leva: "Nó na Garganta", "Fio Vermelho", "Lembra de Mim?", "Até a Última Lágrima", "Pequenos Adeuses", "Coração Apertado", "Histórias que Abraçam", "Saudade Animada". Segunda leva, ligada a animação e sentimento (pedido de 05/12/2026: "Me dê mais nomes para o canal. Relacionado a animação e sentimento"): "Traços de Saudade", "Lágrimas Animadas", "Sentir em Quadros", "Desenhos que Choram", "Emoção em Movimento", "Coração Animado", "Quadro a Quadro, Coração", "Animar e Sentir", "Contos em Traço", "Cada Quadro, uma Lágrima". Preferência do Claude: "Traços de Saudade" e "Lágrimas Animadas". Antes de decidir, conferir se o nome e o @ estão livres no YouTube, TikTok e Instagram.
+- **Piano da trilha (enviados em 05/12/2026; mesma valsa, mesmo volume médio, −24,6 dB):** (A) Salamander Grand Piano, Yamaha C5 gravado, CC BY 3.0 (pede crédito: "Salamander Grand Piano, de Alexander Holm, CC BY 3.0"); (B) Upright Piano KW, piano de armário, CC0 (sem crédito); (C) YDP Grand Piano, Yamaha Disklavier Pro, CC BY 3.0 (crédito: "YDP Grand Piano, FreePats/Zenph Studios, CC BY 3.0"); (D) o atual (FluidR3). O "Splendid Grand", da proposta anterior, não estava no FreePats; troquei pelo YDP. Os .sf2 vêm de https://freepats.zenvoid.org/Piano/ (o Salamander tem 1,2 GB descompactado). Ganho aplicado depois do `trilha.py` para igualar o volume: A +11 dB, B +2,5 dB, C +4,5 dB.
 
 ## O que foi testado e o que não foi
 
@@ -49,8 +48,8 @@
   - Sem `[softly]` nem `[whispering]`: eram essas marcas que davam o som de sopro. Use marcas como `[clear voice, gentle, sincere]`.
   - Depois, 1,5 semitom mais aguda: `ffmpeg -i lia.mp3 -af "asetrate=SR*1.0905,aresample=SR,atempo=0.9170" saida.mp3` (SR é a taxa do arquivo; 1,0905 = 2^(1,5/12)).
   - Amostra aprovada: `producao/01-a-avo-que-esqueceu/vozes/lia-2-sem-sopro-um-pouco-mais-fina.mp3` (é a `lia-sem-sopro-A.mp3` com o ajuste).
-- **Lia, as falas do vídeo (05/12/2026; 143 créditos por tomada, 2 tomadas):** `[clear voice, gentle, sincere] Sou eu, vó. A Lia. [pause] [humming a gentle, sweet lullaby melody] Hmm, hm-hm-hmm, hm-hm, hmmm. [pause] [clear voice, tender] Não precisa lembrar de mim, vó. Eu lembro por nós duas. [pause] [clear voice, kind] A senhora gostou? Fica pra senhora. [pause] [clear voice, happy, relieved] Oi, vó.` Já com +1,5 semitom: `vozes/lia-falas-A-fina.mp3` (16,5 s) e `B-fina.mp3` (15,2 s). Cortes (pausas medidas no arquivo sem o ajuste de tom; com o ajuste os tempos crescem cerca de 9%): tomada A: fala 1 0–2,76 s; cantarolar 3,29–8,07; fala 28 8,59–12,19; fala 32 12,71–14,77; "Oi, vó" 15,23–fim. Tomada B: 0–2,12; 2,59–6,98; 7,47–11,15; 11,70–13,81; 14,27–fim. O volume médio é baixo (−27 dB): suba cerca de 9 dB na mixagem.
-- **Avó, voz 4 (em decisão):** salva em 05/12/2026 como "Avó Nena 4 - Shorts animações", ID `9eVtHX279pVakuIIFTAI`. Teste com a expressão da tomada A e `[clear voice]` em cada trecho (117 créditos por tomada): `vozes/avo-4-expressao-A1.mp3` (10,6 s) e `A2.mp3` (11,3 s). Texto: `[clear voice, confused, wary, voice rising] Quem é você, menina? [pause] [clear voice, warm, curious, delighted] Que menina bonita! [clear voice, genuinely asking, voice rising] É sua amiga? [pause] [clear voice, trembling, hopeful, almost crying, voice rising] Lia?` Amostras antigas: `vozes/avo-mais-jovem-4.mp3` e `vozes/avo-7-perguntas-A.mp3`.
+- **Lia, as falas do vídeo (05/12/2026; 143 créditos por tomada, 2 tomadas):** `[clear voice, gentle, sincere] Sou eu, vó. A Lia. [pause] [humming a gentle, sweet lullaby melody] Hmm, hm-hm-hmm, hm-hm, hmmm. [pause] [clear voice, tender] Não precisa lembrar de mim, vó. Eu lembro por nós duas. [pause] [clear voice, kind] A senhora gostou? Fica pra senhora. [pause] [clear voice, happy, relieved] Oi, vó.` Já com +1,5 semitom: `vozes/lia-falas-A-fina.mp3` (16,5 s, **a escolhida**; sem a tossidinha: `lia-falas-A-fina-sem-tosse.mp3`, com os tempos abaixo menos 0,8 s) e `B-fina.mp3` (15,2 s). Cortes (pausas medidas no arquivo sem o ajuste de tom; com o ajuste os tempos crescem cerca de 9%): tomada A: fala 1 0–2,76 s; cantarolar 3,29–8,07; fala 28 8,59–12,19; fala 32 12,71–14,77; "Oi, vó" 15,23–fim. Tomada B: 0–2,12; 2,59–6,98; 7,47–11,15; 11,70–13,81; 14,27–fim. O volume médio é baixo (−27 dB): suba cerca de 9 dB na mixagem.
+- **Avó, voz 4 (escolhida: tomada A1; sem a tossidinha: `vozes/avo-4-expressao-A1-sem-tosse.mp3`, cortados os primeiros 0,8 s):** salva em 05/12/2026 como "Avó Nena 4 - Shorts animações", ID `9eVtHX279pVakuIIFTAI`. Teste com a expressão da tomada A e `[clear voice]` em cada trecho (117 créditos por tomada): `vozes/avo-4-expressao-A1.mp3` (10,6 s) e `A2.mp3` (11,3 s). Texto: `[clear voice, confused, wary, voice rising] Quem é você, menina? [pause] [clear voice, warm, curious, delighted] Que menina bonita! [clear voice, genuinely asking, voice rising] É sua amiga? [pause] [clear voice, trembling, hopeful, almost crying, voice rising] Lia?` Amostras antigas: `vozes/avo-mais-jovem-4.mp3` e `vozes/avo-7-perguntas-A.mp3`.
 - **ElevenLabs pela API, sem o conector** (em 05/12/2026 as ferramentas do conector não carregaram): o proxy põe a chave. Voz: `POST https://api.elevenlabs.io/v1/text-to-speech/VOICE_ID?output_format=mp3_44100_192` com `{"text", "model_id": "eleven_v4", "language_code": "pt"}` e o cabeçalho `xi-api-key: proxy-injected`; o custo vem no cabeçalho `character-cost`. Salvar prévia do Voice Design: `POST /v1/text-to-voice` com `{voice_name, voice_description, generated_voice_id}`. Saldo: `GET /v1/user/subscription` (em 05/12/2026: cerca de 120.000 créditos livres, plano Creator).
   - Texto e marcas da tomada A (voz 7, 214 créditos por tomada):
     `[confused, wary, voice rising] Quem é você, menina? [pause] [warm, curious, delighted] Que menina bonita! [genuinely asking, voice rising] É sua amiga? [pause] [trembling, hopeful, almost crying, voice rising] Lia?`
@@ -110,12 +109,11 @@
 
 ## A confirmar
 
-1. **O título "bloco espalhado"** serve como está, ou muda a força do rastro, o tamanho ou a posição?
-2. **A voz da avó:** voz 4 (teste A1 ou A2) ou outra? (Ele está decidindo.)
-3. **A tomada da Lia:** A ou B? O cantarolar serve?
-4. **O nome do canal** (ideias em "Propostas").
-5. **O piano:** quer ouvir as opções A a C?
-6. **Os guias:** ainda não leu (05/12/2026).
-7. **As ideias de tema 2 a 5** (em `docs/detalhes-tecnicos.md`): alguma serve para o vídeo 2? (Não respondida.)
+1. **O título só com "alzheimer"** serve? Entendi "no fundo da tela" como "atrás, no fundo da cena". Se era "embaixo", a parte de baixo da tela é toda da avó e teria de passar por cima dela.
+2. **O piano:** A, B, C ou D?
+3. **O ok para gravar as 4 falas da avó que faltam** (até 240 créditos).
+4. **O nome do canal.**
+5. **Os guias:** ainda não leu (05/12/2026).
+6. **As ideias de tema 2 a 5** para o vídeo 2.
 
-Respondido em 05/12/2026 (registrado no `CLAUDE.md`): voz 4 com a expressão A; título 2D, branco, transparente, inteiro, "A" maior, some ao longo da cena 1; pode gravar a Lia; os 562 créditos do OpenArt foram dele; 2 por dia só se viralizar; os estilos são tipos de produção separados; sem legendas no canal inteiro; os canais das referências.
+Respondido em 05/12/2026 (registrado no `CLAUDE.md`): voz da avó = voz 4, tomada A1; Lia = tomada A; cortar a tossidinha; título 2D, branco, transparente, sem tapar ninguém; os 562 créditos do OpenArt foram dele; 2 por dia só se viralizar; estilos como tipos de produção separados; sem legendas no canal inteiro; os canais das referências.

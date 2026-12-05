@@ -5,6 +5,7 @@ O estilo é o de uma valsa nostálgica de piano, pedido pelo usuário. A melodia
 
 Uso: python3 producao/01-a-avo-que-esqueceu/trilha.py SAIDA.wav
 Precisa de: pip install mido; apt-get install fluidsynth fluid-soundfont-gm.
+Uso: python3 trilha.py SAIDA.wav [PIANO.sf2]  (sem o .sf2, usa o piano FluidR3, o da versão aprovada).
 A música é nossa (escrita aqui, nota por nota). O timbre é o FluidR3_GM (licença MIT).
 60 batidas por minuto: 1 batida = 1 segundo, então os tempos abaixo são os segundos do vídeo.
 """
@@ -108,6 +109,7 @@ ev.append((91.5, "cc", 64, 0))
 
 def main():
     saida = sys.argv[1]
+    banco = sys.argv[2] if len(sys.argv) > 2 else "/usr/share/sounds/sf2/FluidR3_GM.sf2"  # outro piano: caminho de um .sf2
     mid = mido.MidiFile(ticks_per_beat=TPB); tr = mido.MidiTrack(); mid.tracks.append(tr)
     tr.append(mido.MetaMessage("set_tempo", tempo=1000000)); tr.append(mido.Message("program_change", program=0))
     ordem = {"off": 0, "cc": 1, "on": 2}; ult = 0
@@ -117,7 +119,7 @@ def main():
         else: tr.append(mido.Message("note_on" if tipo == "on" else "note_off", note=a, velocity=b, time=d))
     tmp = tempfile.mkdtemp(); m = os.path.join(tmp, "t.mid"); w = os.path.join(tmp, "t.wav"); mid.save(m)
     subprocess.run(["fluidsynth", "-ni", "-q", "-g", "1.0", "-r", "48000", "-o", "synth.reverb.room-size=0.8",
-                    "-o", "synth.reverb.level=0.9", "-F", w, "/usr/share/sounds/sf2/FluidR3_GM.sf2", m], check=True)
+                    "-o", "synth.reverb.level=0.9", "-F", w, banco, m], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", w, "-af",
                     "highpass=f=30,aecho=0.8:0.6:90|180:0.18|0.10,afade=t=out:st=88.5:d=3,volume=6dB,alimiter=limit=0.9",
                     "-t", "91.5", saida], check=True)
