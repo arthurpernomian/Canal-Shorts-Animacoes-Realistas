@@ -5,10 +5,11 @@
 ## Próximos passos, em ordem
 
 1. **[Você] Aprovar o vídeo 1** (entregue em 05/12/2026, `video-01-a-dor-do-alzheimer-final.mp4`, 90,5 s) e publicar. Na descrição, o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)". Ajustes de som ou de tempo: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`.
-2. **[Você] Escolher o nome do canal** (ideias em "Propostas esperando resposta").
-3. **[Claude] Desmontar as referências do estilo 2** pelo passo a passo já definido, com os canais que ele passou (lista no `CLAUDE.md`); depois, o primeiro vídeo do estilo 2, em `producao/e2-01-nome/`.
-4. **[Claude] Comparar Shorts que estouraram com os que não,** nos canais das referências, e ajustar o manual (etapa 2 do prompt 2A).
-5. **[Você] Ler os guias** e escolher o tema do vídeo 2 (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
+2. **[Você] Aprovar o SEO do TikTok** (`guias/seo-tiktok.md`): a capa (cena 24 com "A DOR DO ALZHEIMER"), a legenda, as 5 hashtags, a bio e o formato do nome. E dizer se quer testar uma história em 2 partes.
+3. **[Você] Escolher o nome do canal** (ideias em "Propostas esperando resposta").
+4. **[Claude] Desmontar as referências do estilo 2** pelo passo a passo já definido, com os canais que ele passou (lista no `CLAUDE.md`); depois, o primeiro vídeo do estilo 2, em `producao/e2-01-nome/`.
+5. **[Claude] Comparar Shorts que estouraram com os que não,** nos canais das referências, e ajustar o manual (etapa 2 do prompt 2A).
+6. **[Você] Ler os guias** e escolher o tema do vídeo 2 (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
 
 ## O que está pronto
 
@@ -106,8 +107,9 @@
 ## A confirmar
 
 1. **O vídeo 1 está aprovado?** Pontos para ele ouvir: o volume do cantarolar (16,4–21,2 s, igualado às falas); o "Lia?" (78,6 s), que fica só 5 dB acima da música; a música baixa durante as falas e volta nas pausas.
-2. **O nome do canal** (ideias em "Propostas").
-3. **Os guias:** ainda não leu (05/12/2026).
-4. **O tema do vídeo 2** (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
+2. **O SEO do TikTok** (`guias/seo-tiktok.md`): capa, legenda, hashtags, bio. Testar história em 2 partes? Pôr a palavra-chave do tema na fala ou no texto dos primeiros segundos dos próximos roteiros?
+3. **O nome do canal** (ideias em "Propostas"). O nome no TikTok pode levar "| Histórias" para ser achado na busca.
+4. **Os guias:** ainda não leu (05/12/2026).
+5. **O tema do vídeo 2** (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
 
 Respondido em 05/12/2026 (registrado no `CLAUDE.md`): voz da avó = voz 4, tomada A1; Lia = tomada A; cortar a tossidinha; título "alzheimer" aprovado ("O título serve"); piano A; gravar as falas da avó e entregar o vídeo pronto; os 562 créditos do OpenArt foram dele; 2 por dia só se viralizar; estilos como tipos de produção separados; sem legendas no canal inteiro; os canais das referências.
