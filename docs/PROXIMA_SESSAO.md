@@ -1,13 +1,17 @@
 # Próxima sessão: o estado do projeto
 
-> Atualizado em 05/12/2026 (fim da sessão). Leia no início da sessão e atualize antes de encerrar. As decisões e as regras estão no `CLAUDE.md`. Os textos na íntegra (pedido original, descrições de voz, prompts de fala, comandos do ffmpeg, planos e as 5 ideias de tema) estão em `docs/detalhes-tecnicos.md`.
+> Atualizado em 05/12/2026 (respostas do "A confirmar"). Leia no início da sessão e atualize antes de encerrar. As decisões e as regras estão no `CLAUDE.md`. Os textos na íntegra (pedido original, descrições de voz, prompts de fala, comandos do ffmpeg, planos e as 5 ideias de tema) estão em `docs/detalhes-tecnicos.md`.
 
 ## Próximos passos, em ordem
 
-1. **[Claude] Regravar o título "Vou te esperar."** com a voz do Lucas (escolhida: "Lucas - 05"). Pedir o ok antes (custo perto de 30 créditos). Voz `GIuLCSVfgJaUuh7hYOY8`, `eleven_v4`, `language_code` "pt", texto `[clear voice, warm, tender, emotional, a soft promise] Vou te esperar.` (as mesmas marcas da tomada que ele ouviu). Cortar o som antes da fala (todas as tomadas desta sessão tiveram um, de 0 a 0,45 s; a fala começa perto de 1,1 s), igualar a −19 LUFS e conferir pela transcrição. Salvar em `producao/03-o-cachorro-que-esperou/vozes/titulo-lucas.mp3`.
-2. **[Claude] Escrever os prompts de movimento do OpenArt** (Vivix W1, em inglês) das 44 cenas em `producao/03-o-cachorro-que-esperou/prompts-de-movimento-openart.txt`, a partir da coluna "Movimento" do `plano-de-cenas.md` e no formato do vídeo 1 (`producao/01-a-avo-que-esqueceu/prompts-de-movimento-openart.txt`: ação + "Camera: ..." + "Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake."). As cenas I1, I2, 1, 2 e 3 da abertura já têm prompt em `abertura.md` (numeração antiga: I1 = cena 1, I2 = 2, 1 = 3, 2 = 4, 3 = 5).
+0. **[Claude] Aplicar as respostas de 05/12/2026 (quinta leva), com o ok do usuário para seguir:**
+   - Trocar a cena da introdução (cena 1 do plano; I1 no `abertura.md`) pela do hospital: o Theo sem vida na cama, o Caramelo chorando com o focinho na mão dele. Ajustar `plano-de-cenas.md`, `cenas-para-o-chatgpt.md`, `abertura.md`, `teste-de-estilos.md` e `roteiros/03-o-cachorro-que-esperou.md` (que ainda fala do portão na garoa e da voz da Lia). Conferir se a transição pelo olho (cenas 2 e 3) continua fazendo sentido saindo do hospital.
+   - Escrever o teste de 10 s ou mais em cada estilo (A e B): as imagens para o ChatGPT e os prompts de movimento do OpenArt. Não animar o vídeo inteiro nos dois estilos.
+   - Trazer opções de voz de criança da biblioteca para o Theo (a busca e as prévias da biblioteca não gastam crédito), sempre sem sopro.
+1. **[Claude] Regravar o título "Vou te esperar."** com a voz do Lucas (escolhida: "Lucas - 05"). Pedir o ok antes (custo perto de 30 créditos). Voz `GIuLCSVfgJaUuh7hYOY8`, `eleven_v4`, `language_code` "pt", texto `[clear voice, warm, tender, emotional, a soft promise] Vou te esperar.` (as mesmas marcas da tomada que ele ouviu). Cortar o som antes da fala (todas as tomadas desta sessão tiveram um, de 0 a 0,45 s; a fala começa perto de 1,1 s), igualar a −19 LUFS e conferir pela transcrição. Salvar em `producao/e1-03-o-cachorro-que-esperou/vozes/titulo-lucas.mp3`.
+2. **[Claude] Escrever os prompts de movimento do OpenArt** (Vivix W1, em inglês) das 44 cenas em `producao/e1-03-o-cachorro-que-esperou/prompts-de-movimento-openart.txt`, a partir da coluna "Movimento" do `plano-de-cenas.md` e no formato do vídeo 1 (`producao/01-a-avo-que-esqueceu/prompts-de-movimento-openart.txt`: ação + "Camera: ..." + "Keep characters, clothes, room and light exactly as in the image. No new objects, no text, no camera shake."). As cenas I1, I2, 1, 2 e 3 da abertura já têm prompt em `abertura.md` (numeração antiga: I1 = cena 1, I2 = 2, 1 = 3, 2 = 4, 3 = 5).
 3. **[Claude] Criar o padrão de criação** (pedido de 05/12/2026: "Todas as informações que forem decididas ou já decididas armazene. Crie um padrão de criação que automatize o desenvolvimento das nossas criações"). Ideia, ainda não feita: `docs/padrao-de-criacao.md` com as etapas na ordem (tema → base → aprovação → plano de cenas → prompts do ChatGPT → imagens conferidas → movimento no OpenArt → vozes → trilha → montagem → título e transição → mixagem → descrição, comentário fixado e capa), o que cada uma recebe e entrega, o que precisa de aprovação e os comandos; uma pasta-modelo `producao/_modelo/` com os arquivos vazios; e uma skill em `.claude/skills/` que aponte para o padrão. Mostrar ao usuário antes de adotar.
-4. **[Você] Gerar as imagens no ChatGPT** com `producao/03-o-cachorro-que-esperou/cenas-para-o-chatgpt.md` (escolher o estilo A ou B no PASSO 1; 3 fichas e 44 cenas) e mandar aqui. Se quiser comparar antes, o teste curto está em `teste-de-estilos.md` (8 imagens).
+4. **[Você] Gerar as imagens do teste de 10 s nos dois estilos** (passo 0), escolher o estilo e depois gerar as 44 cenas com `producao/e1-03-o-cachorro-que-esperou/cenas-para-o-chatgpt.md`.
 5. **[Claude] Conferir cada imagem que chegar** (9:16, sem bordas escuras, rosto igual à ficha, idade certa do Caramelo, sem texto; cena 1 com a metade de cima vazia; cenas 2 e 3 com o olho no centro). As erradas voltam com o pedido de correção pronto.
 6. **[Claude] Depois das imagens:** animar no OpenArt (25 créditos por cena, 44 cenas = 1.100; pedir o ok), compor a trilha (`guias/guia-de-musica.md`, o tema começando pelas 3 notas do assobio), gravar as 3 falas do Theo (voz a escolher; o ElevenLabs bloqueia voz de criança por descrição: usar voz da biblioteca), o "vush" da transição (ruído filtrado, nosso), o título "vou te esperar" (adaptar `ferramentas/titulo_2d.py`), montar (`ferramentas/montar.py --sem-legenda` + `transicao_olho.py` entre as cenas 2 e 3) e mixar (`producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`). Entregar com descrição e comentário fixado (TikTok e YouTube Shorts).
 7. **[Claude] Descrição e comentário fixado** do vídeo 1 para o YouTube Shorts e a receita do YouTube (o SEO feito é só do TikTok).
@@ -19,7 +23,7 @@
 
 ## O que está pronto
 
-- **"O cachorro que esperou" (05/12/2026), em `producao/03-o-cachorro-que-esperou/`:**
+- **"O cachorro que esperou" (05/12/2026), em `producao/e1-03-o-cachorro-que-esperou/`:**
   - `plano-de-cenas.md`: 44 cenas, 87 s + 3 s do último quadro parado. Parte 1: a descrição fixa do Theo, do Caramelo nas idades, da mãe, da corda, do portão e do assobio. Parte 2: a tabela de cenas (formato que o `montar.py` lê). Parte 3: cor e música por bloco. Falas: cena 1 NARRAÇÃO "Vou te esperar."; cena 13 THEO "Te vejo no portão, hein!"; cena 20 THEO "Me espera no portão. Eu volto."; cena 42 THEO "Desculpa a demora."
   - `cenas-para-o-chatgpt.md`: o arquivo para colar no ChatGPT, na íntegra: PASSO 1 com o estilo A (stop motion de boneco) e o B (3D de desenho animado), PASSO 2 com as fichas (Theo, com a versão do hospital; Caramelo em três idades; a mãe) e PASSO 3 com as 44 cenas no formato do Bloco 3.
   - `abertura.md`: o efeito medido, a abertura plano a plano, as vozes do título e os prompts das imagens e do movimento da abertura (numeração antiga I1, I2, 1, 2, 3 = cenas 1 a 5 do plano).
@@ -151,14 +155,9 @@
 
 ## A confirmar
 
-1. **"Doença terminal e cãopanheiro fiel":** onde vai cada uma? Entendi "doença terminal" no "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou" (na descrição e nas hashtags, já que o título na tela é "vou te esperar"). É isso?
-2. **Os nomes:** Theo e Caramelo ("O cachorro que esperou"); Davi e Pipoca ("O cachorro que deu a vida"). Ficam?
-3. **O estilo de imagem do "O cachorro que esperou":** A (stop motion de boneco) ou B (3D de desenho animado)? Ou o estilo do vídeo 1 (`guias/prompt-de-imagem.md`)?
-4. **A cena da introdução:** o Caramelo velho no portão, na garoa (escolha do Claude como "a cena mais impactante"). Serve?
-5. **O plano de 44 cenas e as falas do Theo** (`plano-de-cenas.md`): aprovados? (O texto de cada roteiro precisa da aprovação dele.)
-6. **A voz do Theo** (3 falas): qual? Voz de criança só da biblioteca.
-7. **Pasta dos vídeos novos:** o `CLAUDE.md` diz `producao/e1-NN-nome/` para o estilo 1, mas o vídeo novo foi criado em `producao/03-o-cachorro-que-esperou/` (e o estilo de imagem novo não é o do estilo 1). Manter assim ou renomear?
-8. **"Sem narrador" e o título narrado:** entendi que o título narrado é a única exceção. Confirmar.
+- Nada pendente. (As 8 perguntas foram respondidas em 05/12/2026; ver abaixo.)
+
+Respondido em 05/12/2026 (quinta leva, registrado no `CLAUDE.md`): (1) "doença terminal" no "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou": sim; (2) os nomes ficam (Theo e Caramelo; Davi e Pipoca); (3) "vou testar os dois. Não anime os dois vídeos na open art, gere o prompt para a criação de pelo menos 10 segundos de vídeo em cada um dos estilos"; (4) a introdução não é o Caramelo no portão: "Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção"; (5) plano de 44 cenas e falas do Theo aprovados; (6) voz do Theo: "traga opções. Tire sempre o sopro da voz"; (7) pasta: "renomeie" (agora `producao/e1-03-o-cachorro-que-esperou/`); (8) "não tem narrador".
 
 Respondido em 05/12/2026 (quarta leva, registrado no `CLAUDE.md`): imagens no ChatGPT e animação no OpenArt; o título é "vou te esperar"; a voz do título é o Lucas ("Lucas - 05"); criar o padrão de criação e guardar todas as decisões.
 

@@ -1,6 +1,6 @@
 # Vídeo 3: O cachorro que esperou (base da história, a aprovar)
 
-> Base v1, de 05/12/2026. **Aprovada em 05/12/2026:** "Aprovo as bases". É a próxima a ser feita ("Vamos fazer a segunda história que eu inventei"). O cachorro é golden retriever. Sem narrador. Teste de estilos de imagem: `producao/03-o-cachorro-que-esperou/teste-de-estilos.md`.
+> Base v1, de 05/12/2026. **Aprovada em 05/12/2026:** "Aprovo as bases". É a próxima a ser feita ("Vamos fazer a segunda história que eu inventei"). O cachorro é golden retriever. Sem narrador. Teste de estilos de imagem: `producao/e1-03-o-cachorro-que-esperou/teste-de-estilos.md`.
 > Pedido do usuário (05/12/2026): "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando. [...] Faz o cachorro repetir essa ação até ficar velho [...] Nas últimas cenas é o cachorro triste esperando para brincar de novo, mas o menino já não está mais lá. A cena final são eles se encontrando no céu." E: "Não precisa necessariamente ser o cachorro segurando o brinquedo na frente da porta. Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino".
 > Marcas: **[usuário]** veio dele; **[proposta]** é minha e espera o ok.
 
@@ -17,7 +17,7 @@ O Theo e o Caramelo têm um ritual todo fim de tarde, **mas** o Theo adoece e n�
 ## A base, bloco a bloco
 
 ### 1. Introdução e choque (0 a 10,5 s) — decidido em 05/12/2026
-Plano a plano em `producao/03-o-cachorro-que-esperou/abertura.md`.
+Plano a plano em `producao/e1-03-o-cachorro-que-esperou/abertura.md`.
 - **Introdução (0 a 3,5 s):** a cena mais forte: o Caramelo velho no portão, na garoa, com a corda gasta. O título "eu vou te esperar" grande e transparente no céu atrás dele, sumindo, e a voz da Lia dizendo o título. Close do olho dele.
 - **Transição pelo olho (3,5 a 4,5 s):** recuo rápido e a saída pelo olho do filhote (o efeito da referência que o usuário mandou).
 - **O começo de verdade (4,5 a 10,5 s):** em primeira pessoa, o Theo abre a caixa e o filhote pula no peito dele; a câmera se afasta e mostra a sala: o Theo no chão, rindo, o filhote lambendo o rosto dele.

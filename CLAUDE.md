@@ -1,6 +1,6 @@
 # Instruções para o Claude
 
-> Atualizado em 05/12/2026 (fim da sessão). Aqui fica só a versão final de cada decisão, com as palavras do usuário entre aspas. O estado exato e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
+> Atualizado em 05/12/2026 (respostas do "A confirmar"). Aqui fica só a versão final de cada decisão, com as palavras do usuário entre aspas. O estado exato e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
 
 ## O projeto
 
@@ -62,7 +62,7 @@
 
 ### Dois estilos de vídeo = dois tipos de produção
 
-- **Separados como tipos de produção diferentes** (05/12/2026): "Depois vamos desenvolver um vídeo no estilo 2. Separe os dois estilos como tipos de produção diferentes". E: "A identidade de conteúdo é igual, o que muda é a identidade visual. Estilo de imagem, velocidade de cenas... Você vai desmontar de acordo com o passo a passo já definido e vai entender as diferenças para recriar". Na prática: o roteiro segue o mesmo Manual de Roteiro; o visual, o ritmo, a fala e a montagem de cada estilo têm guia e pasta próprios. Vídeos novos: `producao/e1-NN-nome/` (estilo 1) e `producao/e2-NN-nome/` (estilo 2). O vídeo 1 fica onde está (`producao/01-a-avo-que-esqueceu/`, estilo 1).
+- **Separados como tipos de produção diferentes** (05/12/2026): "Depois vamos desenvolver um vídeo no estilo 2. Separe os dois estilos como tipos de produção diferentes". E: "A identidade de conteúdo é igual, o que muda é a identidade visual. Estilo de imagem, velocidade de cenas... Você vai desmontar de acordo com o passo a passo já definido e vai entender as diferenças para recriar". Na prática: o roteiro segue o mesmo Manual de Roteiro; o visual, o ritmo, a fala e a montagem de cada estilo têm guia e pasta próprios. Vídeos novos: `producao/e1-NN-nome/` (estilo 1) e `producao/e2-NN-nome/` (estilo 2). O vídeo 1 fica onde está (`producao/01-a-avo-que-esqueceu/`, estilo 1). O "O cachorro que esperou" foi renomeado para `producao/e1-03-o-cachorro-que-esperou/` ("renomeie", 05/12/2026).
 
 - "Vamos criar dois estilos de vídeos. Primeiro vamos concluir esse que já está em execução. Os dois estilos vão ter a mesma identidade de conteúdo. O que vai mudar é a identidade visual. Velocidade de cenas, estilo de imagens, velocidade da fala e outros."
 - **Estilo 1:** "baseado no que definimos analisando os vídeos do canal do drive, mudando o estilo de imagem". É o dos guias atuais e vem primeiro.
@@ -73,19 +73,24 @@
 ### Vídeos 2 e 3: o menino com câncer e o cachorro (05/12/2026)
 
 - **Tema do usuário:** "A morte vai pegar a vida de um menino com câncer e o cachorro da a vida por ele." Virou **2 histórias separadas**, com bases aprovadas ("Aprovo as bases"):
-  - **"O cachorro que esperou"** (`roteiros/03-o-cachorro-que-esperou.md`), **o que está em produção agora** ("Vamos fazer a segunda história que eu inventei"): "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando [...] até ficar velho [...] A cena final são eles se encontrando no céu." E: "Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino". Personagens: Theo e Caramelo; a ação dos dois: o assobio de 3 notas e o cabo de guerra com a corda de nó azul e branca (propostas do Claude, nomes ainda a confirmar).
+  - **"O cachorro que esperou"** (`roteiros/03-o-cachorro-que-esperou.md`), **o que está em produção agora** ("Vamos fazer a segunda história que eu inventei"): "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando [...] até ficar velho [...] A cena final são eles se encontrando no céu." E: "Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino". Personagens: Theo e Caramelo; a ação dos dois: o assobio de 3 notas e o cabo de guerra com a corda de nó azul e branca.
   - **"O cachorro que deu a vida"** (`roteiros/02-o-cachorro-que-deu-a-vida.md`), depois: "Na primeira o começo já é triste com o menino morto. O final também é sentimental quando o menino já homem vê o quadro para lembrar do cachorro". Cena 1: "Menino numa cama de hospital, os batimentos cardíacos dele são 0, ele está sem vida, o está cachorro muito triste e mexendo na mão do menino com o focinho pedindo carinho". A Morte: capa e capuz escuros, rosto na sombra, lanterna azul, calma ("sim").
 - **Personagens diferentes nos dois** ("Sim"). **O cachorro do "O cachorro que esperou" é golden retriever** ("Quero que o cachorro seja um golden retriver").
-- **Sem narrador** ("Sem narrador"); a única voz fora dos personagens é a do título (abaixo).
+- **Sem narrador** ("Sem narrador"; confirmado em 05/12/2026: "não tem narrador"); a única voz fora dos personagens é a do título (abaixo).
 - **Ordem:** primeiro "O cachorro que esperou"; o outro sai alguns dias depois ("Sim"). Motivo: não parecer vídeo em molde.
 - **Recursos técnicos sempre:** "Use sempre os recursos técnicos estudados ao longo desse projeto. Impacto é efeito das cores, música, expressão...". Todo roteiro diz como usa cor, música, expressão e ritmo dos guias.
-- **A abertura do "O cachorro que esperou":** "faça uma introdução rápida com a cena mais impactante da história. Desperte a curiosidade do espectador. Use o efeito do Ratatoulle que eu adicionei para fazer a transição da introdução para o início da história. Depois o vídeo começa de verdade. Título que aparece bem grande e transparente na tela. Use o efeito como se ele estivesse dentro do vídeo." O começo: "Visão 1 pessoa abrindo a caixa e o filhote pulando no peito dele. Câmera se afasta pega a visão ampla da sala. O menino no chão e o filhote lambendo o rosto dele. O menino está rindo". Plano: `producao/03-o-cachorro-que-esperou/abertura.md`. Transição: `ferramentas/transicao_olho.py` (do filme, só o jeito de cortar; nenhuma imagem nem som dele).
+- **A abertura do "O cachorro que esperou":** "faça uma introdução rápida com a cena mais impactante da história. Desperte a curiosidade do espectador. Use o efeito do Ratatoulle que eu adicionei para fazer a transição da introdução para o início da história. Depois o vídeo começa de verdade. Título que aparece bem grande e transparente na tela. Use o efeito como se ele estivesse dentro do vídeo." O começo: "Visão 1 pessoa abrindo a caixa e o filhote pulando no peito dele. Câmera se afasta pega a visão ampla da sala. O menino no chão e o filhote lambendo o rosto dele. O menino está rindo". Plano: `producao/e1-03-o-cachorro-que-esperou/abertura.md`. Transição: `ferramentas/transicao_olho.py` (do filme, só o jeito de cortar; nenhuma imagem nem som dele).
 - **O título é "vou te esperar"** ("Título - vou te esperar", a última versão; antes era "eu vou te esperar"), grande, branco e transparente, dentro da cena, sumindo.
 - **A voz do título é a do Lucas** ("Lucas - 05"): "Lucas - Deep & Profound Narrator", ID `GIuLCSVfgJaUuh7hYOY8`, da biblioteca do ElevenLabs. Ele pediu antes a voz da Lia e depois "outras vozes. Vozes de narrador/a que fazem introdução"; escolheu a 5 das 8. A gravação que existe diz "Eu vou te esperar": falta regravar "Vou te esperar."
-- **Imagens no ChatGPT, animação no OpenArt:** "Eu vou gerar as imagens no chat gpt. Só a animação fica pela open art". Prompts de todas as cenas: `producao/03-o-cachorro-que-esperou/cenas-para-o-chatgpt.md`.
+- **Imagens no ChatGPT, animação no OpenArt:** "Eu vou gerar as imagens no chat gpt. Só a animação fica pela open art". Prompts de todas as cenas: `producao/e1-03-o-cachorro-que-esperou/cenas-para-o-chatgpt.md`.
 - **Dois estilos de imagem novos em teste:** "Vou testar em 2 estilos de imagens novos. Um é do desenho estilo massinha stop Motion e o outro não sei definir qual é". A (stop motion de boneco) e B (3D de desenho animado). Referências: `referencias/estilos-de-imagem-novos/`. Das referências entra só o jeito de desenhar e iluminar (nada do corpo sensual de duas delas, nada de semelhança com pessoas reais).
 - **Padrão de criação:** "Todas as informações que forem decididas ou já decididas armazene. Crie um padrão de criação que automatize o desenvolvimento das nossas criações". Ainda não feito (ver `docs/PROXIMA_SESSAO.md`).
-- **Palavras do tema:** "Doença terminal e cãopanheiro fiel" (onde vai cada uma: "A confirmar").
+- **Palavras do tema:** "Doença terminal e cãopanheiro fiel". "Doença terminal" vai no "O cachorro que deu a vida"; "cãopanheiro fiel" vai no "O cachorro que esperou", na descrição e nas hashtags ("sim", 05/12/2026).
+- **Os nomes ficam** ("sim", 05/12/2026): Theo e Caramelo ("O cachorro que esperou"); Davi e Pipoca ("O cachorro que deu a vida").
+- **O plano de 44 cenas e as 3 falas do Theo estão aprovados** ("sim", 05/12/2026): "Te vejo no portão, hein!", "Me espera no portão. Eu volto." e "Desculpa a demora."
+- **Os dois estilos de imagem serão testados, sem animar os dois vídeos** (05/12/2026): "vou testar os dois. Não anime os dois vídeos na open art, gere o prompt para a criação de pelo menos 10 segundos de vídeo em cada um dos estilos." Na prática: um trecho de teste de 10 s ou mais em cada estilo (A e B); o vídeo inteiro só depois da escolha.
+- **A cena da introdução é a do hospital** (05/12/2026): "Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção." Substitui o Caramelo velho no portão, na garoa.
+- **A voz do Theo:** voz de criança da biblioteca do ElevenLabs; o Claude traz opções ("traga opções"). **Sempre sem sopro** ("Tire sempre o sopro da voz"): `[clear voice]`, nada de `[softly]`, `[whispering]` nem "breathy", em toda voz do canal.
 
 ### Vídeo 1 (estilo 1): "A avó que esqueceu"
 
@@ -112,7 +117,7 @@
 - `guias/` (lidos pelo usuário, "Nenhum ajuste", 05/12/2026): `guia-visual.md`, `prompt-de-imagem.md` (v1.1, o estilo do vídeo 1), `manual-de-roteiro.md`, `guia-de-musica.md`, `estilo-2-passo-a-passo.md`, `seo-tiktok.md` (aprovado).
 - `referencias/`: `biblioteca-visual.md` e `planos/` (as 5 referências plano a plano), `analise-das-referencias.md`, `metodo-labs.md`, `estilo-2/analise.md`.
 - `roteiros/`: um arquivo por vídeo. `personagens/`: as fichas aprovadas.
-- `producao/03-o-cachorro-que-esperou/`: o vídeo em produção. `plano-de-cenas.md` (44 cenas, 87 s + 3 s parado), `cenas-para-o-chatgpt.md` (estilos A e B, fichas e as 44 cenas), `abertura.md` (introdução, transição, vozes do título), `teste-de-estilos.md`, `vozes/` (título: Lia A/B e `narradores/` com as 8 vozes).
+- `producao/e1-03-o-cachorro-que-esperou/`: o vídeo em produção. `plano-de-cenas.md` (44 cenas, 87 s + 3 s parado), `cenas-para-o-chatgpt.md` (estilos A e B, fichas e as 44 cenas), `abertura.md` (introdução, transição, vozes do título), `teste-de-estilos.md`, `vozes/` (título: Lia A/B e `narradores/` com as 8 vozes).
 - `ferramentas/transicao_olho.py`: a transição pelo olho (`python3 ferramentas/transicao_olho.py DE.jpg PARA.jpg X Y SAIDA.mp4 [--antes 1.0] [--depois 1.5]`; X Y = centro da pupila na imagem PARA).
 - `roteiros/02-o-cachorro-que-deu-a-vida.md` e `roteiros/03-o-cachorro-que-esperou.md`: as bases aprovadas.
 - `producao/01-a-avo-que-esqueceu/`: tudo do vídeo 1.
@@ -139,6 +144,7 @@
 ## Onde paramos
 
 - Vídeo 1 ("A avó que esqueceu") aprovado e entregue; quem publica é o usuário. SEO aprovado; o nome do canal é Studio_Sunn.
-- Em produção: "O cachorro que esperou". Prontos: a base aprovada, a abertura, a transição pelo olho, o plano de 44 cenas e os prompts do ChatGPT (`producao/03-o-cachorro-que-esperou/`). O usuário vai gerar as imagens.
+- Em produção: "O cachorro que esperou". Prontos: a base aprovada, a abertura, a transição pelo olho, o plano de 44 cenas e os prompts do ChatGPT (`producao/e1-03-o-cachorro-que-esperou/`). O usuário vai gerar as imagens.
+- Novas decisões (05/12/2026): introdução com a cena do hospital, teste de 10 s em cada estilo (A e B) antes do vídeo inteiro, opções de voz de criança para o Theo.
 - Próximo passo: regravar o título "Vou te esperar." com a voz do Lucas (pedir o ok do custo, uns 30 créditos), escrever os prompts de movimento do OpenArt e o padrão de criação.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.
