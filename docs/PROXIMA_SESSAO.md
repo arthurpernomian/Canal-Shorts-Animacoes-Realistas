@@ -161,6 +161,8 @@
 
 ## A confirmar
 
+Respondido em 05/12/2026 (sexta leva): o estilo do livro é um **terceiro estilo** ("É um terceiro estilo."), mas "Ainda não crie"; "Me dê o vídeo completo do cachorro": montar e entregar o vídeo.
+
 - Nada pendente. (As 8 perguntas foram respondidas em 05/12/2026; ver abaixo.)
 
 Respondido em 05/12/2026 (quinta leva, registrado no `CLAUDE.md`): (1) "doença terminal" no "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou": sim; (2) os nomes ficam (Theo e Caramelo; Davi e Pipoca); (3) "vou testar os dois. Não anime os dois vídeos na open art, gere o prompt para a criação de pelo menos 10 segundos de vídeo em cada um dos estilos"; (4) a introdução não é o Caramelo no portão: "Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção"; (5) plano de 44 cenas e falas do Theo aprovados; (6) voz do Theo: "traga opções. Tire sempre o sopro da voz"; (7) pasta: "renomeie" (agora `producao/e1-03-o-cachorro-que-esperou/`); (8) "não tem narrador".
