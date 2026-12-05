@@ -1,6 +1,6 @@
 # Título 2D dentro da cena 1: transparente, some ao longo da cena (opacidade 1 -> 0 em 1,5 s).
 # Uso: rode na pasta que tem q/001.png... (os 45 quadros da cena 1, 1080x1920, 30 fps):
-#   python3 ferramentas/titulo_2d.py bloco|bloco-espalhado|script-alzheimer|script-branco|script-vermelho PASTA_SAIDA
+#   python3 ferramentas/titulo_2d.py bloco|bloco-espalhado|script-alzheimer|script-esperar|script-branco|script-vermelho PASTA_SAIDA
 # O título fica acima da cabeça da avó (y de 48 a 380), na frente do fundo e da Lia, e nunca é tapado.
 import glob, os, sys
 import numpy as np
@@ -35,6 +35,14 @@ elif estilo == "script-alzheimer":
     b = fz.getbbox("alzheimer")
     bloco(m, d, [("alzheimer", fz, (W - (b[2] - b[0])) // 2, 285 - (b[3] - b[1]))])
     cor = np.array([255, 255, 255.0]); opa = 0.5
+elif estilo == "script-esperar":
+    # vídeo 3 ("O cachorro que esperou"): "vou te esperar", mesma cursiva branca, na parede do hospital
+    F = os.path.join(FONTES, "PinyonScript-Regular.ttf"); txt = "vou te esperar"
+    fz = ImageFont.truetype(F, 100)
+    while fz.getbbox(txt)[2] - fz.getbbox(txt)[0] < 860: fz = ImageFont.truetype(F, fz.size + 2)
+    b = fz.getbbox(txt)
+    bloco(m, d, [(txt, fz, (W - (b[2] - b[0])) // 2, 330 - (b[3] - b[1]))])
+    cor = np.array([255, 255, 255.0]); opa = 0.6
 else:  # script, como o "Love Me"
     F = os.path.join(FONTES, "PinyonScript-Regular.ttf")
     fz = ImageFont.truetype(F, 100)
