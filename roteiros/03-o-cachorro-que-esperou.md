@@ -1,6 +1,6 @@
 # Vídeo 3: O cachorro que esperou (base da história, a aprovar)
 
-> Base v1, de 05/12/2026. **Não aprovada ainda.**
+> Base v1, de 05/12/2026. **Aprovada em 05/12/2026:** "Aprovo as bases". É a próxima a ser feita ("Vamos fazer a segunda história que eu inventei"). O cachorro é golden retriever. Sem narrador. Teste de estilos de imagem: `producao/03-o-cachorro-que-esperou/teste-de-estilos.md`.
 > Pedido do usuário (05/12/2026): "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando. [...] Faz o cachorro repetir essa ação até ficar velho [...] Nas últimas cenas é o cachorro triste esperando para brincar de novo, mas o menino já não está mais lá. A cena final são eles se encontrando no céu." E: "Não precisa necessariamente ser o cachorro segurando o brinquedo na frente da porta. Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino".
 > Marcas: **[usuário]** veio dele; **[proposta]** é minha e espera o ok.
 
@@ -9,7 +9,7 @@
 O Theo e o Caramelo têm um ritual todo fim de tarde, **mas** o Theo adoece e não volta do hospital; **portanto** o Caramelo espera no mesmo lugar, na mesma hora, todos os dias da vida dele, até o dia em que o assobio toca de novo.
 
 - **Duração:** perto de 90 s, de 38 a 42 cenas. Estilo 1. [proposta]
-- **Personagens:** o Theo (de 7 a 10 anos ao longo da história) e o Caramelo, vira-lata caramelo, de filhote a velho de focinho branco. A mãe aparece de leve. Outros personagens e outro cachorro do vídeo 2, para não parecer a mesma dupla morrendo duas vezes. [proposta]
+- **Personagens:** o Theo (de 7 a 10 anos ao longo da história) e o Caramelo, golden retriever ("Quero que o cachorro seja um golden retriver", 05/12/2026), de filhote a velho de focinho branco. A mãe aparece de leve. Outros personagens e outro cachorro do vídeo 2, para não parecer a mesma dupla morrendo duas vezes. [proposta]
 - **Cenários:** a casa e o portão, ao fim da tarde; o quintal; o hospital (pouco); o céu, um campo de luz dourada.
 - **O ritual (a ação dos dois)** [proposta]: todo fim de tarde o Theo chega da escola e, no portão, assobia 3 notas. O Caramelo corre com uma corda de nó (o brinquedo de cabo de guerra) e os dois brincam de puxar no quintal. **As 3 notas do assobio são o começo do tema da trilha**: o público aprende a melodia e, no fim, ouve o assobio antes de ver o menino.
   - Não uso bola vermelha (aparece na referência 1 do Drive) e não uso estação de trem.

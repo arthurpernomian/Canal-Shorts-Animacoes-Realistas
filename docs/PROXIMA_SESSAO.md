@@ -4,8 +4,8 @@
 
 ## Próximos passos, em ordem
 
-1. **[Você] Aprovar as bases** dos vídeos 2 e 3 (05/12/2026): `roteiros/02-o-cachorro-que-deu-a-vida.md` e `roteiros/03-o-cachorro-que-esperou.md`, e responder o que está em "A confirmar".
-2. **[Claude] Depois da aprovação:** o roteiro com tempos, o plano de cenas (`producao/02-...` e `03-...`), as fichas (Davi, Pipoca, a Morte, Davi adulto; Theo, Caramelo filhote/adulto/velho) e os prompts das imagens pelo `guias/prompt-de-imagem.md`. Nada de crédito antes do ok.
+1. **[Você] Gerar no ChatGPT o teste dos 2 estilos de imagem novos** (stop motion de boneco e 3D de desenho animado) para o "O cachorro que esperou": `producao/03-o-cachorro-que-esperou/teste-de-estilos.md` (8 imagens: 2 fichas e 2 cenas por estilo) e mandar aqui.
+2. **[Claude] Conferir as 8 imagens** (formato, rosto igual, expressão, cor) e comparar os estilos. Depois: o roteiro com tempos do "O cachorro que esperou" (`roteiros/03-...`, base aprovada), o plano de cenas e os prompts de todas as cenas no estilo escolhido. O "O cachorro que deu a vida" (`roteiros/02-...`, base aprovada) vem depois.
 3. **[Claude] Descrição e comentário fixado em todo vídeo** (pedido de 05/12/2026), para o TikTok e o YouTube Shorts. Fazer também a receita de título e descrição do YouTube Shorts (o SEO feito é só do TikTok) e preparar a descrição do vídeo 1 para o YouTube.
 4. **[Claude] Conferir se "Studio_Sunn" e o @ estão livres** no TikTok, YouTube e Instagram. Ajustar o nome/bio do `guias/seo-tiktok.md` para Studio_Sunn.
 5. **[Você] Publicar o vídeo 1** (aprovado em 05/12/2026) no TikTok e no YouTube Shorts, com o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)".
@@ -123,15 +123,12 @@
 
 ## A confirmar
 
-1. **Bases dos vídeos 2 e 3:** aprovadas? Mudanças?
-2. **Os nomes** (Davi e Pipoca no 2; Theo e Caramelo no 3) e **personagens diferentes nos dois vídeos** (proposta, para não parecer a mesma dupla).
-3. **A Morte do vídeo 2:** capa e capuz escuros, rosto na sombra, lanterna azul-fria, calma (proposta).
-4. **Vídeo 3, abertura:** A (começa direto feliz, com a caixa de presente) ou B (1,5 s do cachorro velho no portão e clarão para o presente; recomendação).
-5. **Vídeo 3, o ritual:** o assobio de 3 notas + cabo de guerra com a corda de nó (proposta).
-6. **Estilo 1 nos dois** (proposta) e **só falas dos personagens, sem narrador** (proposta).
-7. **A palavra do título na cena 1:** "câncer" nos dois, ou "cachorro" no 3?
-8. **No TikTok, "Studio_Sunn | Histórias"?**
-9. **Qual sai primeiro?** Sugestão: o 2, e o 3 alguns dias depois, para não parecer molde.
+1. **"O cachorro que esperou", a abertura:** A (começa direto feliz, com a caixa de presente se mexendo) ou B (1,5 s do Caramelo velho no portão e um clarão leva ao presente; recomendação).
+2. **"Doença terminal e cãopanheiro fiel":** entendi "doença terminal" no título do "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou". É isso, ou as duas juntas nos dois?
+3. **Os nomes:** Theo e Caramelo (golden) no que esperou; Davi e Pipoca no que deu a vida. Ficam?
+4. **O estilo de imagem:** depois do teste.
+
+Respondido em 05/12/2026 (terceira leva, registrado no `CLAUDE.md`): bases aprovadas; personagens diferentes, o cachorro é golden retriever; a Morte como proposta; sem narrador; nome do TikTok sem "| Histórias"; publicar um, e o outro alguns dias depois; fazer primeiro o "O cachorro que esperou"; testar 2 estilos de imagem novos.
 
 Respondido em 05/12/2026 (segunda leva, registrado no `CLAUDE.md`): vídeo 1 aprovado; SEO aprovado, com descrição e comentário fixado em todo vídeo; palavra-chave do tema nos primeiros segundos: sim; nome do canal: Studio_Sunn; vídeos do Instagram: ele manda depois; guias: nenhum ajuste; o vídeo 2 é o do menino com câncer e o cachorro, em 2 histórias; vai também para o YouTube Shorts.
 

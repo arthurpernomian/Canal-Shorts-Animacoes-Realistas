@@ -76,6 +76,10 @@
 - **Vira 2 histórias separadas** (05/12/2026), não 2 partes:
   - **Vídeo 2:** "Na primeira o começo já é triste com o menino morto. O final também é sentimental quando o menino já homem vê o quadro para lembrar do cachorro". Base: `roteiros/02-o-cachorro-que-deu-a-vida.md` (a aprovar).
   - **Vídeo 3:** "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando [...] até ficar velho [...] A cena final são eles se encontrando no céu." E: "Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino". Base: `roteiros/03-o-cachorro-que-esperou.md` (a aprovar).
+- **Bases aprovadas** (05/12/2026): "Aprovo as bases". Personagens diferentes nos dois vídeos ("Sim"); o cachorro do "O cachorro que esperou" é golden retriever ("Quero que o cachorro seja um golden retriver"). A Morte de capuz, rosto na sombra e lanterna azul: "sim". Sem narrador: "Sem narrador". Nome no TikTok sem "| Histórias": "Não".
+- **A ordem** (05/12/2026): primeiro "O cachorro que esperou" ("Vamos fazer a segunda história que eu inventei"), depois "O cachorro que deu a vida", com alguns dias entre os dois.
+- **Palavras do tema** (05/12/2026): "Doença terminal e cãopanheiro fiel" (resposta à pergunta da palavra do título na cena 1; onde vai cada uma está em "A confirmar").
+- **Dois estilos de imagem novos em teste** (05/12/2026): "Vou testar em 2 estilos de imagens novos. Um é do desenho estilo massinha stop Motion e o outro não sei definir qual é". Referências em `referencias/estilos-de-imagem-novos/`; prompts do teste em `producao/03-o-cachorro-que-esperou/teste-de-estilos.md`. Das referências entra só o jeito de desenhar e iluminar (nada do corpo sensual de duas delas, nada de semelhança com pessoas reais).
 - **Recursos técnicos sempre** (05/12/2026): "Use sempre os recursos técnicos estudados ao longo desse projeto. Impacto é efeito das cores, música, expressão...". Todo roteiro diz como usa cor, música, expressão e ritmo dos guias.
 - É o próximo vídeo: "A próxima história é a do menino com câncer". As ideias 2 a 5 (`docs/detalhes-tecnicos.md`) ficam para depois.
 
@@ -129,5 +133,5 @@
 
 - O vídeo 1 está pronto e foi entregue em 05/12/2026 ("Grave as falas da avó e me entregue o vídeo pronto"): 90,5 s, só Vivix, sem legendas, título "alzheimer" sumindo na cena 1, as vozes escolhidas e a valsa com o piano A. Como refazer: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`.
 - Também feito em 05/12/2026: o SEO do TikTok (`guias/seo-tiktok.md`) e a capa do vídeo 1 (cena 24). Vídeo 1, SEO e guias aprovados; nome do canal: Studio_Sunn.
-- Próximo passo: ele aprovar as bases dos vídeos 2 e 3 (`roteiros/02-...` e `03-...`); depois roteiro com tempos, plano de cenas, fichas e prompts.
+- Próximo passo: ele gerar no ChatGPT o teste dos 2 estilos novos (`producao/03-o-cachorro-que-esperou/teste-de-estilos.md`) para o "O cachorro que esperou"; eu confiro as imagens e faço o roteiro com tempos e o plano de cenas.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.

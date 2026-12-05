@@ -1,6 +1,6 @@
 # Vídeo 2: O cachorro que deu a vida (base da história, a aprovar)
 
-> Base v1, de 05/12/2026. **Não aprovada ainda.** Depois da aprovação: o roteiro com falas e tempos, o plano de cenas, as fichas e os prompts.
+> Base v1, de 05/12/2026. **Aprovada em 05/12/2026:** "Aprovo as bases". A Morte como proposta aqui: aprovada ("sim"). Sem narrador. Vai ser feito depois do "O cachorro que esperou". Depois da aprovação: o roteiro com falas e tempos, o plano de cenas, as fichas e os prompts.
 > Tema do usuário (05/12/2026): "A morte vai pegar a vida de um menino com câncer e o cachorro da a vida por ele." Cena 1 dele: "Menino numa cama de hospital, os batimentos cardíacos dele são 0, ele está sem vida, o está cachorro muito triste e mexendo na mão do menino com o focinho pedindo carinho". Fim dele: "o menino já homem vê o quadro para lembrar do cachorro".
 > Marcas: **[usuário]** veio dele; **[proposta]** é minha e espera o ok.
 
