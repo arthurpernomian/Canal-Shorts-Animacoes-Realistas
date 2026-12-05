@@ -1,6 +1,6 @@
 # Instruções para o Claude
 
-> Atualizado em 04/12/2026. Aqui fica só a versão final de cada decisão, com as palavras do usuário entre aspas. O estado exato e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
+> Atualizado em 05/12/2026. Aqui fica só a versão final de cada decisão, com as palavras do usuário entre aspas. O estado exato e os próximos passos estão no `docs/PROXIMA_SESSAO.md`.
 
 ## O projeto
 
@@ -40,18 +40,22 @@
 - **O tema:** "Vídeos com histórias muito emotivas. Precisa despertar a sensibilidade do espectador e fazer ele se emocionar com o vídeo". Motivo: é a proposta do canal.
 - **O público:** "Todos podem assistir. Principalmente jovens e adultos" e "O público jovem que eu falo é acima de 18 anos." Motivo: define o tom e o que pode aparecer.
 - **O formato:** "Shorts de 1 a 2 minutos de duração". **O tom:** "Narrativa envolvente e triste". **As falas:** "Falas em português".
-- **A frequência:** "Faça 2 videos por dia". O custo disso ainda não fecha (ver "A confirmar" no `docs/PROXIMA_SESSAO.md`).
+- **A frequência:** "Faça 2 videos por dia". O custo não fecha no plano Plus do OpenArt; a decisão (05/12/2026): "Se viralizar aumento o plano e posto mais". Até lá, o ritmo cabe no plano atual.
 - **Cada enredo é único:** "O enredo será desenvolvido individualmente". Motivo: não há série nem personagem fixo obrigatório.
 - **O conteúdo se apoia em teoria validada e em casos de sucesso:** "Estude teorias e conhecimentos validados na indústria cinematográfico para criar histórias que emocionem o público". Está em `guias/manual-de-roteiro.md`.
 - **O formato vem de vídeos virais:** "O roteiro bem feito não basta. Shorts são dinâmicos. Entenda o formato que vamos usar analisando vídeos virais e entendendo o porque eles viralizaram".
 - **O ritmo é um equilíbrio:** "Use o tempo de cena das referências que te mandei. Não troque o objetivo de construir a progressão emocional da história evidenciando as expressões e sentimentos pela dinâmica dos vídeos curtos. É um equilíbrio. Não gere cenas longas, demoradas que perca retenção e interesse no vídeo". Na prática: cenas de 1,5 a 3 s, e no máximo 4 s no clímax.
+- **Sem legendas no canal inteiro** (05/12/2026): "para o canal inteiro". Vale para os dois estilos.
+- **Os canais das referências do Drive** (05/12/2026): instagram.com/bysofia_ai, tiktok.com/@trendunova, tiktok.com/@dailysatisfyingai, instagram.com/animated.life.stories e instagram.com/catbabyai.
 - **A identidade visual é nossa:** "Vamos criar a identidade visual também". Os 5 vídeos do Drive "são parte da identidade visual" e estão desmontados em `referencias/biblioteca-visual.md`. Antes de planejar a imagem de um vídeo, confira esse arquivo (regra do método do Labs).
 - **No conteúdo, as referências são exemplo, e não limite:** "A identidade de conteúdo nao se prenda aos vídeos que te mandei. Use como exemplo, mas vá além."
 - **O vídeo do canal Labs** é o tutorial do método: "Sim. Tutorial de método e não referência visual". Está em `referencias/metodo-labs.md`.
 - **O estilo de imagem** é o da gravação que o usuário mandou (a menina de gorro de lã com a vela): "A partir do estilo de imagem anexado desenvolva o prompt completo para que o gpt consiga imitar e recriar esse tipo de estilo". O prompt, já testado, está em `guias/prompt-de-imagem.md`.
 - **A música:** "Vamos usar música livre ou criar a própria trilha sonora"; "A musica complementa a cena. Ela se adapta e se intensifica de acordo com o momento e com o sentimento que precisa ser expresso"; "A música é muito importante". As regras estão em `guias/guia-de-musica.md`. A trilha de cada vídeo é composta para os tempos do plano de cenas.
 
-### Dois estilos de vídeo
+### Dois estilos de vídeo = dois tipos de produção
+
+- **Separados como tipos de produção diferentes** (05/12/2026): "Depois vamos desenvolver um vídeo no estilo 2. Separe os dois estilos como tipos de produção diferentes". E: "A identidade de conteúdo é igual, o que muda é a identidade visual. Estilo de imagem, velocidade de cenas... Você vai desmontar de acordo com o passo a passo já definido e vai entender as diferenças para recriar". Na prática: o roteiro segue o mesmo Manual de Roteiro; o visual, o ritmo, a fala e a montagem de cada estilo têm guia e pasta próprios. Vídeos novos: `producao/e1-NN-nome/` (estilo 1) e `producao/e2-NN-nome/` (estilo 2). O vídeo 1 fica onde está (`producao/01-a-avo-que-esqueceu/`, estilo 1).
 
 - "Vamos criar dois estilos de vídeos. Primeiro vamos concluir esse que já está em execução. Os dois estilos vão ter a mesma identidade de conteúdo. O que vai mudar é a identidade visual. Velocidade de cenas, estilo de imagens, velocidade da fala e outros."
 - **Estilo 1:** "baseado no que definimos analisando os vídeos do canal do drive, mudando o estilo de imagem". É o dos guias atuais e vem primeiro.
@@ -65,10 +69,14 @@
 - **As personagens:** a Lia (`personagens/lia.png`) e a avó Nena (`personagens/avo-nena.png`). As 42 imagens estão em `producao/01-a-avo-que-esqueceu/imagens/`.
 - **A animação é no OpenArt, só com o Vivix W1:** "Quero fazer o teste com a open art" e "Use o vídeo com só o vivix". Motivo: ele viu as duas versões (só Vivix e misturada com o Kling 3.0) e escolheu essa. Custo: 25 créditos por cena, 1.050 por vídeo.
 - **O vídeo não tem legendas:** "Tire as legendas". No `montar.py`, use `--sem-legenda`. Se vale para o canal inteiro, está a confirmar.
+- **O piano da trilha** (05/12/2026): "Me dê outras opções. Até então esse está definido". O timbre sintetizado vale até ele escolher outro.
 - **A trilha é a valsa de piano, aprovada:** "Trilha sonora aprovada". Veio do pedido "Utilize a música do piano de UP altas aventuras. Se tiver direitos ou não puder ser usada procure uma faixa extremamente semelhante". A música do filme ("Married Life", de Michael Giacchino, da Disney) tem direitos e não pode ser usada: usamos o estilo (valsa lenta e nostálgica) com melodia nossa, nunca a do filme. Programa: `producao/01-a-avo-que-esqueceu/trilha.py`. Cópia pronta: `trilha-valsa-aprovada.mp3`, na mesma pasta.
 - **A voz da Lia:** "Lia - sem sopro um pouco mais fina". É a "Graziella - Children's Narrator" (ID `iTvRNZPNPS0EiSgOCQG0`), no eleven_v4, sem marcas de sussurro, e 1,5 semitom mais aguda pelo ffmpeg.
-- **A voz da avó (último pedido, ainda não feito):** "Una a voz da avó mais jovem 4 com a expressividade colocada na voz avó 7 perguntas A e tire o aspecto soproso". Ou seja: a voz da opção 4 (prévia `9eVtHX279pVakuIIFTAI`, ainda não salva na biblioteca), com as marcas de expressão da tomada "avó 7 perguntas A", e sem sopro. Antes disso ele tinha escolhido a opção 7 ("Avó 40 anos 7. Deixe mais expressiva nas perguntas"), que está salva na biblioteca como "Avó Nena - Shorts animações" (`autEuMEb9Oq2IEFOibl0`).
-- **O título é "A dor do alzheimer", dentro da cena:** "Faça o título como se ele estivesse dentro da cena. Entre a avó e a neta. Faça ele transparente. O estilo é o mesmo da foto anexada. O título é: A dor do alzheimer". A foto é `producao/01-a-avo-que-esqueceu/titulo/referencia-estilo-do-titulo.png` (letras largas, pesadas, borradas, com rastro azul para baixo, atrás do personagem). O pedido anterior era um título 3D que aparece rapidamente em cima da primeira cena ("De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D"); o "rapidamente" continua valendo, e o "3D" está a confirmar.
+- **A voz da avó: em decisão.** Em 05/12/2026 ele confirmou "Voz 4 com a expressão da tomada A. Gere um teste para mim" e, sobre gravar as falas, "A da avó ainda estou decidindo". A voz 4 foi salva na biblioteca como "Avó Nena 4 - Shorts animações" (`9eVtHX279pVakuIIFTAI`); o teste está em `vozes/avo-4-expressao-A1.mp3` e `A2.mp3`. A opção 7 continua salva ("Avó Nena - Shorts animações", `autEuMEb9Oq2IEFOibl0`).
+- **As falas da Lia estão liberadas:** "Pode gravar a voz da menina" (05/12/2026). Gravadas em 2 tomadas (`vozes/lia-falas-A-fina.mp3` e `B-fina.mp3`), com o cantarolar da cena 12.
+- **O título (05/12/2026): 2D, branco e transparente, nunca tapado.** "mantenha 2D. Deixe ele transparente/branco. Não azulado como está. O título está encoberto pela cadeira, ele precisa ser visto inteiro na tela." e "No teste deixe a letra 'A' maior". Depois de ver os testes: "Use o título da primeira mas com o efeito espalhado do modelo de exemplo" (a referência é `titulo/referencia-estilo-do-titulo-2.png`) e "Inverte" (o rastro escorre para baixo). Versão em teste: `ferramentas/titulo_2d.py bloco-espalhado` (Unbounded Black, o "A" grande ocupando as duas linhas, acima da cabeça da avó).
+- **O título fica a cena 1 inteira e some:** "A cena inteira, mas ele vai desaparecendo. No final da cena ele tem que ter desaparecido por completo" (05/12/2026). Na prática: opacidade de 100% a 0% ao longo de 1,5 s.
+- **O pedido anterior do título:** "A dor do alzheimer", dentro da cena: "Faça o título como se ele estivesse dentro da cena. Entre a avó e a neta. Faça ele transparente. O estilo é o mesmo da foto anexada. O título é: A dor do alzheimer". A foto é `producao/01-a-avo-que-esqueceu/titulo/referencia-estilo-do-titulo.png` (letras largas, pesadas, borradas, com rastro azul para baixo, atrás do personagem). O pedido anterior era um título 3D que aparece rapidamente em cima da primeira cena ("De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D"); o "rapidamente" continua valendo, e o "3D" está a confirmar.
 
 ## Arquivos importantes
 
@@ -82,7 +90,7 @@
   - `imagens/` (as 42 cenas), `clipes-openart.txt` (o ID de cada clipe no OpenArt, para baixar de novo), `prompts-de-movimento-openart.txt` (o prompt de vídeo de cada cena).
   - `trilha.py` (a valsa), `trilha_v1.py` (a primeira versão, descartada), `trilha-valsa-aprovada.mp3`.
   - `vozes/` (as amostras que valem) e `titulo/` (as referências e os testes do título).
-- `ferramentas/`: `montar.py` (monta o vídeo), `titulo.py` (título 3D antigo), `titulo_na_cena.py` (título dentro da cena, pela metade), `fontes/` (League Gothic e Unbounded, licença OFL).
+- `ferramentas/`: `montar.py` (monta o vídeo), `titulo.py` (título 3D antigo), `titulo_na_cena.py` (título dentro da cena, pela metade), `titulo_2d.py` (o título 2D que vale agora), `fontes/` (League Gothic, Unbounded e Pinyon Script, licença OFL).
 
 ## Como executar
 
@@ -97,7 +105,7 @@
 
 ## Onde paramos
 
-- O vídeo 1 está montado só com o Vivix, sem legendas e com a valsa aprovada (87 s), mas **sem voz** e **sem o título final**.
-- O título "A dor do alzheimer" dentro da cena está pela metade: o primeiro teste escondeu letras atrás da poltrona e não foi enviado.
-- Próximo passo: fazer a voz da avó como ele pediu (voz 4 + expressão da tomada A + sem sopro), terminar o título e, com o ok do custo, gravar as 10 falas e entregar o vídeo 1 completo.
+- O vídeo 1 está montado só com o Vivix, sem legendas e com a valsa aprovada (87 s). Faltam a voz da avó (ele está decidindo) e o título final.
+- Em 05/12/2026: a voz 4 da avó foi salva e testada; as falas da Lia foram gravadas; o título 2D foi testado em 4 versões, e ele escolheu o bloco com o efeito espalhado (rastro para baixo), que está em teste.
+- Próximo passo: ele aprovar o título espalhado e a voz da avó; depois, gravar as falas da avó e entregar o vídeo 1 completo (90,5 s).
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.
