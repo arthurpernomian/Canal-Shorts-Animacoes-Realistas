@@ -40,6 +40,21 @@ Depois, o ritual (o assobio de 3 notas e o cabo de guerra), como na base aprovad
 - **B:** `[clear voice, emotional, holding back tears, gentle] Eu vou te esperar.` → `vozes/titulo-B-fina-sem-tosse.mp3` (1,46 s).
 - As duas tinham um som antes da fala (até 0,3 s na A, até 0,4 s na B): cortados 0,95 s e 1,22 s. Transcrição confere: "Eu vou te esperar." Os arquivos originais estão na mesma pasta (`titulo-A.mp3`, `titulo-B.mp3`).
 
+## Outras vozes para o título: narradores da biblioteca (05/12/2026)
+
+Pedido do usuário: "Me de outras vozes. Vozes de narrador/a que fazem introdução". 8 vozes brasileiras da biblioteca do ElevenLabs (as mais usadas, de narração), `eleven_v4`, uma tomada cada, texto `[clear voice, warm, tender, emotional, a soft promise] Eu vou te esperar.` Custo: 8 × 32 = 256 créditos. Todas vieram com um som antes da fala (0 a 0,45 s): cortado 0,1 s antes da fala; volume igualado (−19 LUFS). Arquivos em `vozes/narradores/`.
+
+| # | Voz | ID | Como a biblioteca descreve |
+|---|---|---|---|
+| 1 | Carla - Children's Story Narrator | `oJebhZNaPllxk6W0LSBA` | Feminina, aveludada, tom grave, encantadora |
+| 2 | Yasmin Alves - Light, Clear and Musical | `lWq4KDY8znfkV0DrK8Vb` | Feminina, leve, suave e acolhedora |
+| 3 | Amanda Kelly - Sweet, Warm and Clear | `oi8rgjIfLgJRsQ6rbZh3` | Feminina, doce, jovem, calorosa |
+| 4 | Ana Dias - Engaging, Smooth and Forceful | `MZxV5lN3cv7hi1376O0m` | Feminina, um pouco grave, envolvente |
+| 5 | Lucas - Deep & Profound Narrator | `GIuLCSVfgJaUuh7hYOY8` | Masculina, grave, serena, de documentário |
+| 6 | Will - Dramatic, Expressive and Resonant | `luS7emxs7T0hCBde2NTQ` | Masculina, média-grave, dramática |
+| 7 | Elvis - Resonating, Deep and Engaging | `zNEsdgTUa3ndwKry8Xcq` | Masculina, grave, feita para Shorts e Reels |
+| 8 | Carlos - Resonant & Majestic Storyteller | `NFmEzNOony1UsEJGXLth` | Masculina, rica, épica |
+
 ## Os prompts das 6 imagens da abertura (Bloco 3, depois do Bloco 1 do estilo escolhido)
 
 ```

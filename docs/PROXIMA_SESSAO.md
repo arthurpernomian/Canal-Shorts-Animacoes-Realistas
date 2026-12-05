@@ -43,7 +43,7 @@
 
 ## O que foi testado e o que não foi
 
-- **Testado em 05/12/2026:** a transição pelo olho (`ferramentas/transicao_olho.py`) com as imagens 31 e 32 do vídeo 1, só para ver o movimento (3,2 s; o olho sai nítido do centro da pupila). Gasto no ElevenLabs nesta sessão: 60 créditos (o título, 2 tomadas). Saldo usado no plano: 121.185 de 241.000 antes do gasto.
+- **Testado em 05/12/2026:** a transição pelo olho (`ferramentas/transicao_olho.py`) com as imagens 31 e 32 do vídeo 1, só para ver o movimento (3,2 s; o olho sai nítido do centro da pupila). Gasto no ElevenLabs nesta sessão: 60 créditos (o título na voz da Lia, 2 tomadas) + 256 (o título com 8 narradores da biblioteca) = 316. Saldo usado no plano: 121.185 de 241.000 antes do gasto.
 
 - **Testado:** o vídeo 1 completo, com todas as falas e a música (níveis medidos; quem julga o som é ele); o prompt de imagem (42 cenas); a animação no Vivix W1 e no Kling 3.0; a montagem; a trilha (só duração e curva de volume, porque o Claude não ouve); as vozes da avó (voz 4) e da Lia num trecho de 7,5 s, com a valsa; o título 2D em movimento na cena 1.
 - **Não testado:** o estilo 2 inteiro (nenhuma imagem nem vídeo gerado).
@@ -126,7 +126,7 @@
 
 ## A confirmar
 
-1. **A voz do título:** tomada A (promessa terna) ou B (segurando o choro)?
+1. **A voz do título:** Lia A ou B, ou uma das 8 narradoras/narradores da biblioteca (`producao/03-o-cachorro-que-esperou/vozes/narradores/`, lista em `abertura.md`)?
 2. **A cena da introdução:** o Caramelo velho no portão, na garoa (minha escolha da "cena mais impactante"). Serve?
 3. **"Doença terminal e cãopanheiro fiel":** entendi "doença terminal" no título do "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou". É isso, ou as duas juntas nos dois?
 4. **Os nomes:** Theo e Caramelo (golden) no que esperou; Davi e Pipoca no que deu a vida. Ficam?
