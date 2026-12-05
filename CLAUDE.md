@@ -70,6 +70,8 @@
   - "Quero que inclua o corpo adulto e sexualizado". Limites do Claude: só personagem claramente adulta; sempre vestida, sem nudez e sem cena de sexo; personagem criança nunca tem esse desenho. O canal é marcado como "não é conteúdo para crianças".
   - "Vou adicionar vídeos no Drive como referência." Ainda não chegaram.
 
+- **Estilo novo, "o livro" (05/12/2026, ainda não desenvolvido):** "Vamos montar um segundo estilo de vídeo. Foco. Compensar as imagens estáticas com movimentos de câmera e ângulos. Esse vai ter narrador. Vai narrar a história de forma dinâmica e expressiva. Estilo leitura para criança. Sempre será um homem abrindo o livro e contando a história. Nas páginas do livro vão ficar as cenas que desenvolvem o roteiro. Coloque um vídeo do exemplo. O que muda. Identidade visual. Identidade de conteúdo continua igual". O exemplo que ele mandou é uma gravação de tela de um trecho de filme (o livro de aventuras de "Up", da Pixar): serve só para medir o jeito (close das páginas com fotos coladas, a mão virando a página, corte para o homem lendo na poltrona). Nada do filme entra (personagem, livro, desenho, som), e a gravação não vai para o git. Este é um estilo diferente do "estilo 2" (o dos canais catbabyai e dailysatisfyingai): perguntar se substitui ou se é um terceiro.
+
 ### Vídeos 2 e 3: o menino com câncer e o cachorro (05/12/2026)
 
 - **Tema do usuário:** "A morte vai pegar a vida de um menino com câncer e o cachorro da a vida por ele." Virou **2 histórias separadas**, com bases aprovadas ("Aprovo as bases"):
@@ -88,11 +90,12 @@
 - **Palavras do tema:** "Doença terminal e cãopanheiro fiel". "Doença terminal" vai no "O cachorro que deu a vida"; "cãopanheiro fiel" vai no "O cachorro que esperou", na descrição e nas hashtags ("sim", 05/12/2026).
 - **Os nomes ficam** ("sim", 05/12/2026): Theo e Caramelo ("O cachorro que esperou"); Davi e Pipoca ("O cachorro que deu a vida").
 - **O estilo de imagem do "O cachorro que esperou" é o A, stop motion de boneco** (05/12/2026): "Gostei mais do estilo de bonecos em stop Motion" e "Uso o estilo stop Motion". O B não foi gerado. Imagens do teste: `producao/e1-03-o-cachorro-que-esperou/imagens-teste-estilo-A/`.
+- **Animar o vídeo inteiro** (05/12/2026): "vídeo inteiro" (1.100 créditos), numa pasta nova do OpenArt ("Crie uma pasta": "O cachorro que esperou").
 - **O Theo é o da ficha inicial do estilo A** (05/12/2026): "Use o modelo inicial do menino" (`imagens-teste-estilo-A/A-personagem-Theo.jpg` e a do hospital). A versão mais fofa (`theo-v2-ficha.md`), pedida antes, foi descartada.
 - **O plano de 44 cenas e as 3 falas do Theo estão aprovados** ("sim", 05/12/2026): "Te vejo no portão, hein!", "Me espera no portão. Eu volto." e "Desculpa a demora."
 - **Os dois estilos de imagem serão testados, sem animar os dois vídeos; o teste será animado** (05/12/2026; animar o teste: "sim", 250 créditos): "vou testar os dois. Não anime os dois vídeos na open art, gere o prompt para a criação de pelo menos 10 segundos de vídeo em cada um dos estilos." Na prática: um trecho de teste de 10 s ou mais em cada estilo (A e B); o vídeo inteiro só depois da escolha.
 - **A cena da introdução é a do hospital** (05/12/2026): "Quero a cena do menino morto no hospital e o cachorro chorando com o focinho na mão dele. Eu sei que essa cena não vai existir nesse vídeo, mas é para chamar a atenção." Substitui o Caramelo velho no portão, na garoa.
-- **A voz do Theo é a voz 5, Leo, com sotaque de Portugal** (05/12/2026): "Voz 5" e, depois de ouvir a tomada com sotaque brasileiro: "A gravação atual saiu brasileira e eu quero de portugual". É a "Leo - Cute Energetic Young Kid" (`1tDEBGOo8EqEPApM49eJ`), no `eleven_v4` com `[European Portuguese accent from Lisbon, clear voice, ...]` em cada trecho. Falas: `producao/e1-03-o-cachorro-que-esperou/vozes/theo/`.
+- **A voz do Theo é a voz 5, Leo, com sotaque de Portugal** (05/12/2026; aprovada: "ficou bom"): "Voz 5" e, depois de ouvir a tomada com sotaque brasileiro: "A gravação atual saiu brasileira e eu quero de portugual". É a "Leo - Cute Energetic Young Kid" (`1tDEBGOo8EqEPApM49eJ`), no `eleven_v4` com `[European Portuguese accent from Lisbon, clear voice, ...]` em cada trecho. Falas: `producao/e1-03-o-cachorro-que-esperou/vozes/theo/`.
 
 ### Vídeo 1 (estilo 1): "A avó que esqueceu"
 

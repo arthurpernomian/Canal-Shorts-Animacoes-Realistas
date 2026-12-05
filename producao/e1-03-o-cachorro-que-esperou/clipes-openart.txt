@@ -1,0 +1,13 @@
+# Clipes do OpenArt, "O cachorro que esperou" (estilo A, Vivix W1, 5 s, 720p, 9:16, 25 créditos cada)
+# Projeto "Personal Project", pasta "O cachorro que esperou" (Bs6Ecgt6lcE49i2ngptI). Baixar de novo: openart_creation_get(ID) -> resources[0].url
+# cena | historyId
+01 | deCJkpPkSM7gbG81vCuZ
+02 | hRak5UExL0IBhQdmN47U
+03 | RYpe02EcI6J7wsNZ6uqf
+04 | rGpQjHXERtaxHt2sBQjv
+05 | xX2Z4qEMFqX89a8Q3wIN
+06 | 0FXdujxmlLvUA2He2Vv6
+07 | 324U4js3dXrpZyidk0Lc
+08 | Boorh68a55fyQxcYIa0R
+09 | KPEbc2thbTQ06oVzmuVT
+10 | 8Qt02wEVWvSgDRuyZ5Y0
