@@ -50,6 +50,11 @@
 - **A identidade visual é nossa:** "Vamos criar a identidade visual também". Os 5 vídeos do Drive "são parte da identidade visual" e estão desmontados em `referencias/biblioteca-visual.md`. Antes de planejar a imagem de um vídeo, confira esse arquivo (regra do método do Labs).
 - **No conteúdo, as referências são exemplo, e não limite:** "A identidade de conteúdo nao se prenda aos vídeos que te mandei. Use como exemplo, mas vá além."
 - **SEO do TikTok:** "Me ajude a fazer o SEO do meu canal do TikTok. Estude canais grandes que fazem um bom SEO e replique para mim" (05/12/2026). A receita (v1, a aprovar) está em `guias/seo-tiktok.md`: legenda com a frase do conflito e a palavra-chave no começo, 5 hashtags (3 fixas do canal + 2 do tema), capa com o título, selo de IA ligado.
+- **SEO aprovado e descrição em todo vídeo** (05/12/2026): "Sim. Todo vídeo que você gerar crie descrição e comentário fixado". Todo vídeo novo sai com a legenda/descrição e o comentário fixado prontos, pela receita de `guias/seo-tiktok.md` (agora aprovada).
+- **Palavra-chave do tema nos primeiros segundos** (05/12/2026): "Sim". Nos roteiros novos, a palavra-chave do tema aparece dita ou escrita (sem legenda: texto de título ou fala) nos primeiros segundos.
+- **O nome do canal** (05/12/2026): "Studio_Sunn". Falta conferir se o nome e o @ estão livres no TikTok, no YouTube e no Instagram.
+- **TikTok e YouTube Shorts** (05/12/2026): os vídeos vão também para o YouTube Shorts ("Sim"). Falta a receita de título e descrição do YouTube.
+- **Os guias** (05/12/2026): "Nenhum ajuste". Os guias v1 valem como estão.
 - **O vídeo do canal Labs** é o tutorial do método: "Sim. Tutorial de método e não referência visual". Está em `referencias/metodo-labs.md`.
 - **O estilo de imagem** é o da gravação que o usuário mandou (a menina de gorro de lã com a vela): "A partir do estilo de imagem anexado desenvolva o prompt completo para que o gpt consiga imitar e recriar esse tipo de estilo". O prompt, já testado, está em `guias/prompt-de-imagem.md`.
 - **A música:** "Vamos usar música livre ou criar a própria trilha sonora"; "A musica complementa a cena. Ela se adapta e se intensifica de acordo com o momento e com o sentimento que precisa ser expresso"; "A música é muito importante". As regras estão em `guias/guia-de-musica.md`. A trilha de cada vídeo é composta para os tempos do plano de cenas.
@@ -64,8 +69,16 @@
   - "Quero que inclua o corpo adulto e sexualizado". Limites do Claude: só personagem claramente adulta; sempre vestida, sem nudez e sem cena de sexo; personagem criança nunca tem esse desenho. O canal é marcado como "não é conteúdo para crianças".
   - "Vou adicionar vídeos no Drive como referência." Ainda não chegaram.
 
+### Vídeo 2: o menino com câncer e o cachorro (tema dado pelo usuário em 05/12/2026)
+
+- **O tema:** "A morte vai pegar a vida de um menino com câncer e o cachorro da a vida por ele."
+- **A cena 1, nas palavras dele:** "Menino numa cama de hospital, os batimentos cardíacos dele são 0, ele está sem vida, o está cachorro muito triste e mexendo na mão do menino com o focinho pedindo carinho".
+- **Vira 2 histórias (2 partes):** "Esse tema vai render 2 histórias. Em uma historia é apresentado a cena do cachorro" (a frase veio cortada; o resto está em "A confirmar" no `docs/PROXIMA_SESSAO.md`).
+- É o próximo vídeo: "A próxima história é a do menino com câncer". As ideias 2 a 5 (`docs/detalhes-tecnicos.md`) ficam para depois.
+
 ### Vídeo 1 (estilo 1): "A avó que esqueceu"
 
+- **Aprovado** (05/12/2026): "está aprovado". Quem publica é o usuário, com o crédito do piano.
 - **O tema e o texto estão aprovados:** "Perfeito. Vamos fazer essa ideia" e "Texto aprovado. Fica no abraço". Roteiro: `roteiros/01-a-avo-que-esqueceu.md`. Plano de 42 cenas, 87 s: `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
 - **As personagens:** a Lia (`personagens/lia.png`) e a avó Nena (`personagens/avo-nena.png`). As 42 imagens estão em `producao/01-a-avo-que-esqueceu/imagens/`.
 - **A animação é no OpenArt, só com o Vivix W1:** "Quero fazer o teste com a open art" e "Use o vídeo com só o vivix". Motivo: ele viu as duas versões (só Vivix e misturada com o Kling 3.0) e escolheu essa. Custo: 25 créditos por cena, 1.050 por vídeo.
@@ -112,6 +125,6 @@
 ## Onde paramos
 
 - O vídeo 1 está pronto e foi entregue em 05/12/2026 ("Grave as falas da avó e me entregue o vídeo pronto"): 90,5 s, só Vivix, sem legendas, título "alzheimer" sumindo na cena 1, as vozes escolhidas e a valsa com o piano A. Como refazer: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`.
-- Também feito em 05/12/2026: o SEO do TikTok (`guias/seo-tiktok.md`) e a capa do vídeo 1 (cena 24), as duas coisas esperando aprovação.
-- Próximo passo: ele aprovar o vídeo 1, a capa e o SEO, e publicar (com o crédito do piano). Depois: o nome do canal, o estilo 2 e o vídeo 2.
+- Também feito em 05/12/2026: o SEO do TikTok (`guias/seo-tiktok.md`) e a capa do vídeo 1 (cena 24). Vídeo 1, SEO e guias aprovados; nome do canal: Studio_Sunn.
+- Próximo passo: o vídeo 2 (menino com câncer e o cachorro, em 2 partes): fechar o que está em "A confirmar", depois a base da história e o roteiro para ele aprovar.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.

@@ -4,13 +4,14 @@
 
 ## Próximos passos, em ordem
 
-1. **[Você] Aprovar o vídeo 1** (entregue pelo chat em 05/12/2026: `video-01-a-dor-do-alzheimer-final.mp4`, 90,5 s; o arquivo não está no git) e publicar. Na descrição, o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)". Para ajustar som ou tempo, refaça pela receita: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md` (os clipes precisam ser baixados de novo; ver "Animação").
-2. **[Você] Aprovar o SEO do TikTok** (`guias/seo-tiktok.md`): a capa (`producao/01-a-avo-que-esqueceu/capa/capa-tiktok-a-dor-do-alzheimer.jpg`), a legenda, as 5 hashtags, a bio e o formato do nome. E responder: testar uma história em 2 partes? Pôr a palavra-chave do tema nos primeiros segundos dos próximos roteiros?
-3. **[Você] Escolher o nome do canal** (ideias em "Propostas esperando resposta"). **[Claude]** depois: conferir se o nome e o @ estão livres.
-4. **[Claude] Tirar a "legenda das falas"** do `roteiros/01-a-avo-que-esqueceu.md` (linha "Todas vão em legenda"), do `guias/guia-visual.md` e do `guias/estilo-2-passo-a-passo.md`, porque o canal inteiro é sem legendas (decisão de 05/12/2026). Ainda não foi feito.
-5. **[Claude] Desmontar as referências do estilo 2** pelo passo a passo já definido (`guias/estilo-2-passo-a-passo.md`, `referencias/metodo-labs.md`), com os canais que ele passou (lista no `CLAUDE.md`), e escrever as diferenças para o estilo 1. Depois, o primeiro vídeo do estilo 2, em `producao/e2-01-nome/`.
-6. **[Claude] Comparar Shorts que estouraram com os que não,** nos canais das referências, e ajustar o manual (etapa 2 do prompt 2A). Dados do TikTok já coletados em `referencias/seo-tiktok/`.
-7. **[Você] Ler os guias** e escolher o tema do vídeo 2 (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
+1. **[Você] Responder o que está em "A confirmar"** sobre o vídeo 2 (menino com câncer e o cachorro, em 2 partes).
+2. **[Claude] Base da história do vídeo 2** (as 2 partes) pelo `guias/manual-de-roteiro.md`, com a palavra-chave do tema nos primeiros segundos (aprovado em 05/12/2026). Depois o roteiro, o plano de cenas, as fichas dos personagens (menino, cachorro, a Morte) e os prompts das imagens. Tudo para ele aprovar antes de gastar crédito.
+3. **[Claude] Descrição e comentário fixado em todo vídeo** (pedido de 05/12/2026), para o TikTok e o YouTube Shorts. Fazer também a receita de título e descrição do YouTube Shorts (o SEO feito é só do TikTok) e preparar a descrição do vídeo 1 para o YouTube.
+4. **[Claude] Conferir se "Studio_Sunn" e o @ estão livres** no TikTok, YouTube e Instagram. Ajustar o nome/bio do `guias/seo-tiktok.md` para Studio_Sunn.
+5. **[Você] Publicar o vídeo 1** (aprovado em 05/12/2026) no TikTok e no YouTube Shorts, com o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)".
+6. **[Claude] Tirar a "legenda das falas"** do `roteiros/01-a-avo-que-esqueceu.md`, do `guias/guia-visual.md` e do `guias/estilo-2-passo-a-passo.md` (canal sem legendas). Ainda não foi feito.
+7. **[Você] Mandar pelo Drive vídeos dos 3 canais do Instagram** (bysofia_ai, animated.life.stories, catbabyai): "Posso. Depois faço".
+8. **[Claude] Estilo 2 e comparação de Shorts que estouraram com os que não** (como antes; depois do vídeo 2).
 
 ## O que está pronto
 
@@ -122,12 +123,12 @@
 
 ## A confirmar
 
-1. **O vídeo 1 está aprovado?** Pontos para ele ouvir: o volume do cantarolar (16,4–21,2 s, igualado às falas); o "Lia?" (78,6 s), só 5 dB acima da música, onde a valsa resolve; a música baixa nas falas e volta nas pausas.
-2. **O SEO do TikTok** (`guias/seo-tiktok.md`): capa, legenda, hashtags, bio. Testar história em 2 partes? Pôr a palavra-chave do tema na fala ou no texto dos primeiros segundos dos próximos roteiros (muda roteiro)?
-3. **O nome do canal.** No TikTok, o nome pode levar "| Histórias" para ser achado na busca.
-4. **Os 3 canais de referência do Instagram** não abrem daqui. Ele pode mandar vídeos deles pelo Drive?
-5. **Os guias:** ainda não leu (05/12/2026).
-6. **O tema do vídeo 2** (ideias 2 a 5 em `docs/detalhes-tecnicos.md`).
-7. **O vídeo 1 vai também para o YouTube Shorts?** O SEO feito foi só do TikTok.
+1. **A frase cortada:** "Em uma historia é apresentado a cena do cachorro..." O que vem na outra? Proposta do Claude: parte 1 termina no gancho (a Morte chega para levar o menino, e o cachorro se põe na frente); parte 2 mostra a troca e o depois.
+2. **Estilo 1 ou estilo 2** no vídeo 2? (O estilo 2 ainda não foi testado.)
+3. **A Morte aparece como personagem?** Se sim, como (figura de capuz, sombra, luz suave)?
+4. **No TikTok, o nome leva "| Histórias"** ("Studio_Sunn | Histórias") para ser achado na busca?
+5. **Uma pessoa vai narrar ou só há falas dos personagens?** (O vídeo 1 só teve falas.)
 
-Respondido em 05/12/2026 (registrado no `CLAUDE.md`): voz da avó = voz 4, tomada A1; Lia = tomada A; cortar a tossidinha; título "alzheimer" aprovado ("O título serve"); piano A; gravar as falas da avó e entregar o vídeo pronto; a capa é a cena 24; os 562 créditos do OpenArt foram dele; 2 por dia só se viralizar; estilos como tipos de produção separados; sem legendas no canal inteiro; os canais das referências.
+Respondido em 05/12/2026 (segunda leva, registrado no `CLAUDE.md`): vídeo 1 aprovado; SEO aprovado, com descrição e comentário fixado em todo vídeo; palavra-chave do tema nos primeiros segundos: sim; nome do canal: Studio_Sunn; vídeos do Instagram: ele manda depois; guias: nenhum ajuste; o vídeo 2 é o do menino com câncer e o cachorro, em 2 histórias; vai também para o YouTube Shorts.
+
+Respondido em 05/12/2026 (primeira leva): voz da avó = voz 4, tomada A1; Lia = tomada A; cortar a tossidinha; título "alzheimer" aprovado ("O título serve"); piano A; gravar as falas da avó e entregar o vídeo pronto; a capa é a cena 24; os 562 créditos do OpenArt foram dele; 2 por dia só se viralizar; estilos como tipos de produção separados; sem legendas no canal inteiro; os canais das referências.
