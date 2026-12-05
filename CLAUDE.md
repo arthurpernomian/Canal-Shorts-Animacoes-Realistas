@@ -69,7 +69,7 @@
 - **O tema e o texto estão aprovados:** "Perfeito. Vamos fazer essa ideia" e "Texto aprovado. Fica no abraço". Roteiro: `roteiros/01-a-avo-que-esqueceu.md`. Plano de 42 cenas, 87 s: `producao/01-a-avo-que-esqueceu/plano-de-cenas.md`.
 - **As personagens:** a Lia (`personagens/lia.png`) e a avó Nena (`personagens/avo-nena.png`). As 42 imagens estão em `producao/01-a-avo-que-esqueceu/imagens/`.
 - **A animação é no OpenArt, só com o Vivix W1:** "Quero fazer o teste com a open art" e "Use o vídeo com só o vivix". Motivo: ele viu as duas versões (só Vivix e misturada com o Kling 3.0) e escolheu essa. Custo: 25 créditos por cena, 1.050 por vídeo.
-- **O vídeo não tem legendas:** "Tire as legendas". No `montar.py`, use `--sem-legenda`. Se vale para o canal inteiro, está a confirmar.
+- **O vídeo não tem legendas:** "Tire as legendas". No `montar.py`, use `--sem-legenda`. Vale para o canal inteiro (ver "O canal").
 - **O piano da trilha é o A, Salamander Grand Piano** (05/12/2026): "Piano A". Arquivo: `producao/01-a-avo-que-esqueceu/pianos-opcoes/piano-A-salamander.mp3`. Licença CC BY 3.0: a descrição do vídeo precisa do crédito "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)". O `trilha.py` aceita o .sf2 como segundo argumento (o .sf2 vem de https://freepats.zenvoid.org/Piano/ e não vai para o git: 1,2 GB).
 - **A trilha é a valsa de piano, aprovada:** "Trilha sonora aprovada". Veio do pedido "Utilize a música do piano de UP altas aventuras. Se tiver direitos ou não puder ser usada procure uma faixa extremamente semelhante". A música do filme ("Married Life", de Michael Giacchino, da Disney) tem direitos e não pode ser usada: usamos o estilo (valsa lenta e nostálgica) com melodia nossa, nunca a do filme. Programa: `producao/01-a-avo-que-esqueceu/trilha.py`. Cópia pronta: `trilha-valsa-aprovada.mp3`, na mesma pasta.
 - **A voz da Lia:** "Lia - sem sopro um pouco mais fina". É a "Graziella - Children's Narrator" (ID `iTvRNZPNPS0EiSgOCQG0`), no eleven_v4, sem marcas de sussurro, e 1,5 semitom mais aguda pelo ffmpeg.
@@ -79,7 +79,7 @@
 - **A miniatura (capa) é a cena 24:** "A miniatura desse vídeo é a imagem da menina em pé chorando que já temos" (05/12/2026). Capa com "A DOR DO ALZHEIMER" em `producao/01-a-avo-que-esqueceu/capa/` (proposta, a aprovar).
 - **O título (05/12/2026): 2D, branco e transparente, sem tapar ninguém.** "mantenha 2D. Deixe ele transparente/branco. Não azulado como está. O título está encoberto pela cadeira, ele precisa ser visto inteiro na tela." Testes em ordem: bloco com o "A" maior; "Use o título da primeira mas com o efeito espalhado do modelo de exemplo" e "Inverte" (rastro para baixo); e o último pedido: "Faça o teste do título escrevendo apenas alzheimer no fundo da tela com a legenda do teste título script branco. Não tampe nenhum personagem. Aumente a transparência." Aprovado: "O título serve" (05/12/2026). Versão final: `ferramentas/titulo_2d.py script-alzheimer` (só "alzheimer", Pinyon Script branca, 50% de opacidade, na parede acima das duas). Entendi "no fundo da tela" como "no fundo da cena, atrás"; se ele quis dizer "embaixo", a parte de baixo da tela é toda da avó.
 - **O título fica a cena 1 inteira e some:** "A cena inteira, mas ele vai desaparecendo. No final da cena ele tem que ter desaparecido por completo" (05/12/2026). Na prática: opacidade de 100% a 0% ao longo de 1,5 s.
-- **O pedido anterior do título:** "A dor do alzheimer", dentro da cena: "Faça o título como se ele estivesse dentro da cena. Entre a avó e a neta. Faça ele transparente. O estilo é o mesmo da foto anexada. O título é: A dor do alzheimer". A foto é `producao/01-a-avo-que-esqueceu/titulo/referencia-estilo-do-titulo.png` (letras largas, pesadas, borradas, com rastro azul para baixo, atrás do personagem). O pedido anterior era um título 3D que aparece rapidamente em cima da primeira cena ("De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D"); o "rapidamente" continua valendo, e o "3D" está a confirmar.
+- **O pedido anterior do título:** "A dor do alzheimer", dentro da cena: "Faça o título como se ele estivesse dentro da cena. Entre a avó e a neta. Faça ele transparente. O estilo é o mesmo da foto anexada. O título é: A dor do alzheimer". A foto é `producao/01-a-avo-que-esqueceu/titulo/referencia-estilo-do-titulo.png` (letras largas, pesadas, borradas, com rastro azul para baixo, atrás do personagem). O pedido anterior era um título 3D que aparece rapidamente em cima da primeira cena ("De ideias de título que apareça em cima na primeira cena rapidamente. O título é 3D"); o "rapidamente" continua valendo; o "3D" caiu ("mantenha 2D").
 
 ## Arquivos importantes
 
@@ -92,8 +92,8 @@
   - `plano-de-cenas.md` (tempos, falas, movimento e prompt de cada imagem) e `cenas-para-o-chatgpt.md` (o arquivo único para colar no ChatGPT).
   - `imagens/` (as 42 cenas), `clipes-openart.txt` (o ID de cada clipe no OpenArt, para baixar de novo), `prompts-de-movimento-openart.txt` (o prompt de vídeo de cada cena).
   - `trilha.py` (a valsa), `trilha_v1.py` (a primeira versão, descartada), `trilha-valsa-aprovada.mp3`.
-  - `vozes/` (as amostras que valem) e `titulo/` (as referências e os testes do título).
-- `ferramentas/`: `montar.py` (monta o vídeo), `titulo.py` (título 3D antigo), `titulo_na_cena.py` (título dentro da cena, pela metade), `titulo_2d.py` (o título 2D que vale agora), `fontes/` (League Gothic, Unbounded e Pinyon Script, licença OFL).
+  - `vozes/` (as tomadas; as do vídeo final terminam em `-sem-tosse.mp3`), `titulo/` (referências e testes do título), `capa/` (a capa do TikTok), `pianos-opcoes/` (a valsa com 3 pianos; vale o A) e `mixagem/` (`LEIAME.md` e `falas.py`: como o vídeo final foi mixado).
+- `ferramentas/`: `montar.py` (monta o vídeo), `titulo.py` (título 3D antigo), `titulo_na_cena.py` (título com máscara do rembg, descartado), `titulo_2d.py` (o título 2D que vale: estilo `script-alzheimer`), `fontes/` (League Gothic, Unbounded e Pinyon Script, licença OFL).
 
 ## Como executar
 
@@ -104,10 +104,14 @@
 - **Drive das referências:** https://drive.google.com/drive/folders/1nAUzwcaNmpPmGXldBFgIs0hD_GGxvymK. **Drive do tutorial do Labs:** https://drive.google.com/drive/folders/1D7QxYUUJIXXsNH1fe2TsE5Mcr_7ITZ_B.
 - **TikTok:** `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" URL_DO_PERFIL`. O Instagram não abre daqui. YouTube: um pedido por vez, com pausas.
 - **Transcrição grátis:** `faster-whisper`, modelo "small", a partir de um wav de 16 kHz.
-- **Sessão nova:** o repositório é o `Canal-Shorts-Animacoes-Realistas`. Se a sessão abrir no `Canal-Filosofico01`, adicione este com `add_repo` e clone.
+- **Vozes sem o conector:** se as ferramentas do ElevenLabs não carregarem, use a API direto (o proxy põe a chave); comandos em `docs/PROXIMA_SESSAO.md`, seção "Vozes".
+- **Mixar um vídeo:** a receita do vídeo 1 está em `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md` (falas igualadas a −19 dB, música que baixa 13 dB nas falas, `loudnorm` a −16 LUFS).
+- **SEO do TikTok:** sugestões reais da busca: `https://www.tiktok.com/api/search/general/sug/?keyword=TERMO&aid=1988&region=BR` (o campo `sug_list`). Perfis: `yt-dlp --flat-playlist --print "%(view_count)s|%(description)s" https://www.tiktok.com/@PERFIL`.
+- **Sessão nova:** o repositório é o `Canal-Shorts-Animacoes-Realistas`, branch `main`. Se a sessão abrir em outro repositório (já abriu no `Canal-Filosofico01` e no `Canal-Historias-Roblox`), adicione este com `add_repo`, clone e trabalhe na `main`.
 
 ## Onde paramos
 
 - O vídeo 1 está pronto e foi entregue em 05/12/2026 ("Grave as falas da avó e me entregue o vídeo pronto"): 90,5 s, só Vivix, sem legendas, título "alzheimer" sumindo na cena 1, as vozes escolhidas e a valsa com o piano A. Como refazer: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`.
-- Próximo passo: ele aprovar e publicar (com o crédito do piano na descrição). Depois: o nome do canal, o estilo 2 e o vídeo 2.
+- Também feito em 05/12/2026: o SEO do TikTok (`guias/seo-tiktok.md`) e a capa do vídeo 1 (cena 24), as duas coisas esperando aprovação.
+- Próximo passo: ele aprovar o vídeo 1, a capa e o SEO, e publicar (com o crédito do piano). Depois: o nome do canal, o estilo 2 e o vídeo 2.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.
