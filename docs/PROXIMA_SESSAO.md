@@ -4,8 +4,8 @@
 
 ## Próximos passos, em ordem
 
-1. **[Você] Responder o que está em "A confirmar"** sobre o vídeo 2 (menino com câncer e o cachorro, em 2 partes).
-2. **[Claude] Base da história do vídeo 2** (as 2 partes) pelo `guias/manual-de-roteiro.md`, com a palavra-chave do tema nos primeiros segundos (aprovado em 05/12/2026). Depois o roteiro, o plano de cenas, as fichas dos personagens (menino, cachorro, a Morte) e os prompts das imagens. Tudo para ele aprovar antes de gastar crédito.
+1. **[Você] Aprovar as bases** dos vídeos 2 e 3 (05/12/2026): `roteiros/02-o-cachorro-que-deu-a-vida.md` e `roteiros/03-o-cachorro-que-esperou.md`, e responder o que está em "A confirmar".
+2. **[Claude] Depois da aprovação:** o roteiro com tempos, o plano de cenas (`producao/02-...` e `03-...`), as fichas (Davi, Pipoca, a Morte, Davi adulto; Theo, Caramelo filhote/adulto/velho) e os prompts das imagens pelo `guias/prompt-de-imagem.md`. Nada de crédito antes do ok.
 3. **[Claude] Descrição e comentário fixado em todo vídeo** (pedido de 05/12/2026), para o TikTok e o YouTube Shorts. Fazer também a receita de título e descrição do YouTube Shorts (o SEO feito é só do TikTok) e preparar a descrição do vídeo 1 para o YouTube.
 4. **[Claude] Conferir se "Studio_Sunn" e o @ estão livres** no TikTok, YouTube e Instagram. Ajustar o nome/bio do `guias/seo-tiktok.md` para Studio_Sunn.
 5. **[Você] Publicar o vídeo 1** (aprovado em 05/12/2026) no TikTok e no YouTube Shorts, com o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)".
@@ -123,11 +123,15 @@
 
 ## A confirmar
 
-1. **A frase cortada:** "Em uma historia é apresentado a cena do cachorro..." O que vem na outra? Proposta do Claude: parte 1 termina no gancho (a Morte chega para levar o menino, e o cachorro se põe na frente); parte 2 mostra a troca e o depois.
-2. **Estilo 1 ou estilo 2** no vídeo 2? (O estilo 2 ainda não foi testado.)
-3. **A Morte aparece como personagem?** Se sim, como (figura de capuz, sombra, luz suave)?
-4. **No TikTok, o nome leva "| Histórias"** ("Studio_Sunn | Histórias") para ser achado na busca?
-5. **Uma pessoa vai narrar ou só há falas dos personagens?** (O vídeo 1 só teve falas.)
+1. **Bases dos vídeos 2 e 3:** aprovadas? Mudanças?
+2. **Os nomes** (Davi e Pipoca no 2; Theo e Caramelo no 3) e **personagens diferentes nos dois vídeos** (proposta, para não parecer a mesma dupla).
+3. **A Morte do vídeo 2:** capa e capuz escuros, rosto na sombra, lanterna azul-fria, calma (proposta).
+4. **Vídeo 3, abertura:** A (começa direto feliz, com a caixa de presente) ou B (1,5 s do cachorro velho no portão e clarão para o presente; recomendação).
+5. **Vídeo 3, o ritual:** o assobio de 3 notas + cabo de guerra com a corda de nó (proposta).
+6. **Estilo 1 nos dois** (proposta) e **só falas dos personagens, sem narrador** (proposta).
+7. **A palavra do título na cena 1:** "câncer" nos dois, ou "cachorro" no 3?
+8. **No TikTok, "Studio_Sunn | Histórias"?**
+9. **Qual sai primeiro?** Sugestão: o 2, e o 3 alguns dias depois, para não parecer molde.
 
 Respondido em 05/12/2026 (segunda leva, registrado no `CLAUDE.md`): vídeo 1 aprovado; SEO aprovado, com descrição e comentário fixado em todo vídeo; palavra-chave do tema nos primeiros segundos: sim; nome do canal: Studio_Sunn; vídeos do Instagram: ele manda depois; guias: nenhum ajuste; o vídeo 2 é o do menino com câncer e o cachorro, em 2 histórias; vai também para o YouTube Shorts.
 

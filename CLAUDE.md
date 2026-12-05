@@ -73,7 +73,10 @@
 
 - **O tema:** "A morte vai pegar a vida de um menino com câncer e o cachorro da a vida por ele."
 - **A cena 1, nas palavras dele:** "Menino numa cama de hospital, os batimentos cardíacos dele são 0, ele está sem vida, o está cachorro muito triste e mexendo na mão do menino com o focinho pedindo carinho".
-- **Vira 2 histórias (2 partes):** "Esse tema vai render 2 histórias. Em uma historia é apresentado a cena do cachorro" (a frase veio cortada; o resto está em "A confirmar" no `docs/PROXIMA_SESSAO.md`).
+- **Vira 2 histórias separadas** (05/12/2026), não 2 partes:
+  - **Vídeo 2:** "Na primeira o começo já é triste com o menino morto. O final também é sentimental quando o menino já homem vê o quadro para lembrar do cachorro". Base: `roteiros/02-o-cachorro-que-deu-a-vida.md` (a aprovar).
+  - **Vídeo 3:** "A segunda começa feliz. Um menino ganha um cachorrinho. O menino morre de câncer e o cachorro fica esperando [...] até ficar velho [...] A cena final são eles se encontrando no céu." E: "Quero passar a ideia de que ele e o cachorro eram muito apegados, faziam uma ação juntos, e agora o cachorro espera todos os dias contando com a volta do menino". Base: `roteiros/03-o-cachorro-que-esperou.md` (a aprovar).
+- **Recursos técnicos sempre** (05/12/2026): "Use sempre os recursos técnicos estudados ao longo desse projeto. Impacto é efeito das cores, música, expressão...". Todo roteiro diz como usa cor, música, expressão e ritmo dos guias.
 - É o próximo vídeo: "A próxima história é a do menino com câncer". As ideias 2 a 5 (`docs/detalhes-tecnicos.md`) ficam para depois.
 
 ### Vídeo 1 (estilo 1): "A avó que esqueceu"
@@ -126,5 +129,5 @@
 
 - O vídeo 1 está pronto e foi entregue em 05/12/2026 ("Grave as falas da avó e me entregue o vídeo pronto"): 90,5 s, só Vivix, sem legendas, título "alzheimer" sumindo na cena 1, as vozes escolhidas e a valsa com o piano A. Como refazer: `producao/01-a-avo-que-esqueceu/mixagem/LEIAME.md`.
 - Também feito em 05/12/2026: o SEO do TikTok (`guias/seo-tiktok.md`) e a capa do vídeo 1 (cena 24). Vídeo 1, SEO e guias aprovados; nome do canal: Studio_Sunn.
-- Próximo passo: o vídeo 2 (menino com câncer e o cachorro, em 2 partes): fechar o que está em "A confirmar", depois a base da história e o roteiro para ele aprovar.
+- Próximo passo: ele aprovar as bases dos vídeos 2 e 3 (`roteiros/02-...` e `03-...`); depois roteiro com tempos, plano de cenas, fichas e prompts.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.
