@@ -16,13 +16,14 @@ O Theo e o Caramelo têm um ritual todo fim de tarde, **mas** o Theo adoece e n�
 
 ## A base, bloco a bloco
 
-### 1. Choque (0 a 3 s)
-Duas opções [proposta]:
-- **A (o seu pedido, começa feliz):** uma caixa de presente se mexe sozinha; o Theo abre, e o filhote põe a cabeça para fora. O gancho é a fofura e a surpresa.
-- **B (minha recomendação):** 1,5 s do Caramelo velho deitado no portão, ao entardecer, com a corda gasta na boca. Clarão dourado, e entra a caixa do presente. O vídeo continua começando feliz, mas o primeiro quadro já faz a pergunta "por que ele espera?". Motivo: o Manual (seção 4) e as 5 referências põem o conflito no primeiro quadro, e é a abertura que segura quem desliza.
-- **Palavra-chave no começo** (aprovado): o título no fundo da cena, que some: "câncer" ou "cachorro" [proposta].
+### 1. Introdução e choque (0 a 10,5 s) — decidido em 05/12/2026
+Plano a plano em `producao/03-o-cachorro-que-esperou/abertura.md`.
+- **Introdução (0 a 3,5 s):** a cena mais forte: o Caramelo velho no portão, na garoa, com a corda gasta. O título "eu vou te esperar" grande e transparente no céu atrás dele, sumindo, e a voz da Lia dizendo o título. Close do olho dele.
+- **Transição pelo olho (3,5 a 4,5 s):** recuo rápido e a saída pelo olho do filhote (o efeito da referência que o usuário mandou).
+- **O começo de verdade (4,5 a 10,5 s):** em primeira pessoa, o Theo abre a caixa e o filhote pula no peito dele; a câmera se afasta e mostra a sala: o Theo no chão, rindo, o filhote lambendo o rosto dele.
+- Isso substitui as opções A e B.
 
-### 2. Vínculo (3 a 20 s)
+### 2. Vínculo (10,5 a 24 s)
 Montagem rápida, cenas de 1 s, luz amarela de sol: o filhote dormindo no peito do Theo; o Theo ensinando o assobio; o portão, o assobio, o filhote correndo com a corda maior que ele; o cabo de guerra no quintal, os dois caindo na grama rindo. Repete crescendo: o menino maior, o cachorro maior, o mesmo ritual ("todo dia").
 > **THEO:** Te vejo no portão, hein!
 

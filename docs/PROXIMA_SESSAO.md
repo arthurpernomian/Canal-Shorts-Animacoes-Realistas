@@ -5,7 +5,8 @@
 ## Próximos passos, em ordem
 
 1. **[Você] Gerar no ChatGPT o teste dos 2 estilos de imagem novos** (stop motion de boneco e 3D de desenho animado) para o "O cachorro que esperou": `producao/03-o-cachorro-que-esperou/teste-de-estilos.md` (8 imagens: 2 fichas e 2 cenas por estilo) e mandar aqui.
-2. **[Claude] Conferir as 8 imagens** (formato, rosto igual, expressão, cor) e comparar os estilos. Depois: o roteiro com tempos do "O cachorro que esperou" (`roteiros/03-...`, base aprovada), o plano de cenas e os prompts de todas as cenas no estilo escolhido. O "O cachorro que deu a vida" (`roteiros/02-...`, base aprovada) vem depois.
+2. **[Você] Escolher a voz do título** ("Eu vou te esperar", voz da Lia): tomada A ou B (`producao/03-o-cachorro-que-esperou/vozes/titulo-?-fina-sem-tosse.mp3`). E gerar também as 5 imagens da abertura (prompts em `producao/03-o-cachorro-que-esperou/abertura.md`) no estilo que ganhar o teste.
+3. **[Claude] Conferir as 8 imagens** (formato, rosto igual, expressão, cor) e comparar os estilos. Depois: o roteiro com tempos do "O cachorro que esperou" (`roteiros/03-...`, base aprovada), o plano de cenas e os prompts de todas as cenas no estilo escolhido. O "O cachorro que deu a vida" (`roteiros/02-...`, base aprovada) vem depois.
 3. **[Claude] Descrição e comentário fixado em todo vídeo** (pedido de 05/12/2026), para o TikTok e o YouTube Shorts. Fazer também a receita de título e descrição do YouTube Shorts (o SEO feito é só do TikTok) e preparar a descrição do vídeo 1 para o YouTube.
 4. **[Claude] Conferir se "Studio_Sunn" e o @ estão livres** no TikTok, YouTube e Instagram. Ajustar o nome/bio do `guias/seo-tiktok.md` para Studio_Sunn.
 5. **[Você] Publicar o vídeo 1** (aprovado em 05/12/2026) no TikTok e no YouTube Shorts, com o crédito do piano: "Piano: Salamander Grand Piano, de Alexander Holm (CC BY 3.0)".
@@ -41,6 +42,8 @@
 - **Pianos (escolhido o A em 05/12/2026):** (A) Salamander Grand Piano, Yamaha C5 gravado, CC BY 3.0; (B) Upright Piano KW, CC0; (C) YDP Grand Piano, Yamaha Disklavier Pro, CC BY 3.0 ("YDP Grand Piano, FreePats/Zenph Studios"); (D) o antigo (FluidR3). Os .sf2: https://freepats.zenvoid.org/Piano/ (`SalamanderGrandPiano/SalamanderGrandPiano-SF2-V3+20200602.tar.xz`, `UprightPianoKW/UprightPianoKW-SF2-20220221.7z`, `YDP-GrandPiano/YDP-GrandPiano-SF2-20160804.tar.bz2`; o Salamander tem 1,2 GB). Ganho depois do `trilha.py` para igualar o volume médio a −24,6 dB: A +11 dB, B +2,5 dB, C +4,5 dB.
 
 ## O que foi testado e o que não foi
+
+- **Testado em 05/12/2026:** a transição pelo olho (`ferramentas/transicao_olho.py`) com as imagens 31 e 32 do vídeo 1, só para ver o movimento (3,2 s; o olho sai nítido do centro da pupila). Gasto no ElevenLabs nesta sessão: 60 créditos (o título, 2 tomadas). Saldo usado no plano: 121.185 de 241.000 antes do gasto.
 
 - **Testado:** o vídeo 1 completo, com todas as falas e a música (níveis medidos; quem julga o som é ele); o prompt de imagem (42 cenas); a animação no Vivix W1 e no Kling 3.0; a montagem; a trilha (só duração e curva de volume, porque o Claude não ouve); as vozes da avó (voz 4) e da Lia num trecho de 7,5 s, com a valsa; o título 2D em movimento na cena 1.
 - **Não testado:** o estilo 2 inteiro (nenhuma imagem nem vídeo gerado).
@@ -123,10 +126,11 @@
 
 ## A confirmar
 
-1. **"O cachorro que esperou", a abertura:** A (começa direto feliz, com a caixa de presente se mexendo) ou B (1,5 s do Caramelo velho no portão e um clarão leva ao presente; recomendação).
-2. **"Doença terminal e cãopanheiro fiel":** entendi "doença terminal" no título do "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou". É isso, ou as duas juntas nos dois?
-3. **Os nomes:** Theo e Caramelo (golden) no que esperou; Davi e Pipoca no que deu a vida. Ficam?
-4. **O estilo de imagem:** depois do teste.
+1. **A voz do título:** tomada A (promessa terna) ou B (segurando o choro)?
+2. **A cena da introdução:** o Caramelo velho no portão, na garoa (minha escolha da "cena mais impactante"). Serve?
+3. **"Doença terminal e cãopanheiro fiel":** entendi "doença terminal" no título do "O cachorro que deu a vida" e "cãopanheiro fiel" no "O cachorro que esperou". É isso, ou as duas juntas nos dois?
+4. **Os nomes:** Theo e Caramelo (golden) no que esperou; Davi e Pipoca no que deu a vida. Ficam?
+5. **O estilo de imagem:** depois do teste.
 
 Respondido em 05/12/2026 (terceira leva, registrado no `CLAUDE.md`): bases aprovadas; personagens diferentes, o cachorro é golden retriever; a Morte como proposta; sem narrador; nome do TikTok sem "| Histórias"; publicar um, e o outro alguns dias depois; fazer primeiro o "O cachorro que esperou"; testar 2 estilos de imagem novos.
 
