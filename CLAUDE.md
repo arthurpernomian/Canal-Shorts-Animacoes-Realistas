@@ -139,7 +139,7 @@
 - **Gerar a trilha:** `pip install mido`, `apt-get update && apt-get install -y fluidsynth fluid-soundfont-gm` e `python3 producao/01-a-avo-que-esqueceu/trilha.py SAIDA.wav`.
 - **Baixar os clipes de novo:** `openart_creation_get` com cada ID do `clipes-openart.txt`, e `curl` na URL do vídeo.
 - **Baixar do Google Drive:** `curl -L -o v.mp4 "https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t"`. Listar uma pasta: `gdown.download_folder(url=..., skip_download=True)`.
-- **Drive das referências:** https://drive.google.com/drive/folders/1nAUzwcaNmpPmGXldBFgIs0hD_GGxvymK. **Drive do tutorial do Labs:** https://drive.google.com/drive/folders/1D7QxYUUJIXXsNH1fe2TsE5Mcr_7ITZ_B.
+- **Drive das referências:** https://drive.google.com/drive/folders/1UjBeIEhM5rQiVzdIPyAH6umFz0DVziiK. **Drive do tutorial do Labs:** https://drive.google.com/drive/folders/1cMfANGIZmyAF0M8oBYlABE0yzHbHh1S1.
 - **TikTok:** `yt-dlp --flat-playlist --print "%(id)s|%(view_count)s|%(duration)s|%(title)s" URL_DO_PERFIL`. O Instagram não abre daqui. YouTube: um pedido por vez, com pausas.
 - **Transcrição grátis:** `faster-whisper`, modelo "small", a partir de um wav de 16 kHz.
 - **Vozes sem o conector:** se as ferramentas do ElevenLabs não carregarem, use a API direto (o proxy põe a chave); comandos em `docs/PROXIMA_SESSAO.md`, seção "Vozes".

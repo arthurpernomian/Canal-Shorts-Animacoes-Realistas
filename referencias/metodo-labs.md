@@ -1,7 +1,7 @@
 # O método do tutorial do canal Labs
 
 > Estudado em 04/12/2026. Vídeo: "Esqueça CLAUDE! Essa IA Cria Qualquer ESTILO de VÍDEO GRÁTIS" (YouTube `tmgwfcIcD0w`), 10 min 07 s.
-> Pasta: https://drive.google.com/drive/folders/1D7QxYUUJIXXsNH1fe2TsE5Mcr_7ITZ_B
+> Pasta: https://drive.google.com/drive/folders/1cMfANGIZmyAF0M8oBYlABE0yzHbHh1S1
 > Como foi estudado: o áudio inteiro transcrito (Whisper "small", local) e um quadro a cada 15 s. Os textos pequenos da tela não foram todos lidos.
 
 ## Os passos que ele ensina

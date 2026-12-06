@@ -1,6 +1,6 @@
 # Análise das 5 referências do Drive
 
-> Feita em 04/12/2026. Pasta: https://drive.google.com/drive/folders/1nAUzwcaNmpPmGXldBFgIs0hD_GGxvymK
+> Feita em 04/12/2026. Pasta: https://drive.google.com/drive/folders/1UjBeIEhM5rQiVzdIPyAH6umFz0DVziiK
 > Os vídeos não ficam no repositório. São de outros criadores e servem só para estudar o estilo.
 
 ## Como foi medido
