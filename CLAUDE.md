@@ -154,3 +154,7 @@
 - Feito (05/12/2026): estilo A escolhido; as cenas 1 a 5 prontas (as imagens do teste); as falas do Theo gravadas (voz 5, sotaque de Portugal); todos os prompts: `cenas-para-o-chatgpt-estilo-A.md` (cenas 6 a 44) e `prompts-de-movimento-openart.txt` (44 cenas). Esperando: as imagens 6 a 44; animar (aprovado o teste; o vídeo inteiro, 1.100 créditos, pedir o ok).
 - Próximo passo: regravar o título "Vou te esperar." com a voz do Lucas (pedir o ok do custo, uns 30 créditos), escrever os prompts de movimento do OpenArt e o padrão de criação.
 - Detalhes em docs/PROXIMA_SESSAO.md: leia no início da sessão e atualize antes de encerrar.
+
+## Duas sessões, um projeto
+
+Desde 16/12/2026 o projeto roda em duas sessões que conversam pelo repositório: **REALISTAS · PC** e **REALISTAS · NUVEM** ("Criar a sessão em ambiente local e na nuvem que conversem entre si" [usuário]). Ler o `COLABORACAO.md` no começo de toda sessão, logo depois deste arquivo.
