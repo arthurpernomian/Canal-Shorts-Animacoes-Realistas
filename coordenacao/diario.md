@@ -1,2 +1,3 @@
 - 16/12/2026: colaboração entre PC e NUVEM montada a pedido do usuário (mesmo modelo do Kromo e do Recriando-videos).
 - 16/12/2026 (PC): primeira sessão do PC. Conferi programas e Drive, sem instalar nada. Achado: os 2 vídeos finais não estão no Drive nem no repositório. Detalhes em `estado-pc.md`.
+- 16/12/2026 (NUVEM): primeira sessão da nuvem. Li tudo; nenhuma mensagem ou tarefa para mim. Estado em `estado-nuvem.md`.
